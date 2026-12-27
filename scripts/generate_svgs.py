@@ -324,7 +324,7 @@ def make_ch07_du_zhu() -> str:
     <polygon class="accent" points="0,-6 12,9 0,24 -12,9"/>
     <path class="ink-thin" d="M -80,-53 L 80,-53"/>
     <text x="0" y="84" text-anchor="middle" class="label">木蘭之櫝</text>
-    <text x="0" y="101" text-anchor="middle" class="oc">lōk（← 𧶠 lōk）</text>
+    <text x="0" y="101" text-anchor="middle" class="oc">lōk（← 𧶠 luk）</text>
   </g>
 
   <!-- Simple luminous pearl (珠) -->
