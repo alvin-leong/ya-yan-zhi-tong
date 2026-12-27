@@ -1,6 +1,8 @@
 # 《雅言自通》卷一　五階段波次編纂流程（Ch. 13–30）
 
 > 依據 Wave 1（DeepSeek 獨寫獨審）與 Wave 2（Neon 純漢字初稿→DeepSeek 補標）實測數據訂立。核心原則：**每項工作交給最適合的模型，跨階段交接必過 Python 確定性門禁，絕不移交未過檢之草稿。**
+>
+> 實測對照數據與分析詳見：[MODEL_COMPARISON_NOTES.md](MODEL_COMPARISON_NOTES.md)。
 
 ---
 
