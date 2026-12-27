@@ -644,7 +644,7 @@ def make_ch14() -> str:
     <path class="accent-line" d="M 0,-50 L 0,52"/>
     <path class="accent-line" d="M -8,-40 L 0,-50 L 8,-40 M -8,42 L 0,52 L 8,42"/>
     <text x="0" y="88" text-anchor="middle" class="label">百仞深澗</text>
-    <text x="0" y="105" text-anchor="middle" class="oc">krāns</text>
+    <text x="0" y="105" text-anchor="middle" class="oc">prāk nəns hləm krāns</text>
   </g>
   <!-- Right: Recurve bow & arrow (強弓・射) -->
   <g transform="translate(435, 148)">
@@ -652,8 +652,8 @@ def make_ch14() -> str:
     <line class="ink-thin" x1="-38" y1="-68" x2="-38" y2="68"/>
     <line class="accent-line" x1="-68" y1="0" x2="62" y2="0"/>
     <polygon fill="#8c3a2b" points="62,-5 78,0 62,5"/>
-    <text x="0" y="88" text-anchor="middle" class="label">三石強弓</text>
-    <text x="0" y="105" text-anchor="middle" class="oc">kwəng ・ laks</text>
+    <text x="0" y="88" text-anchor="middle" class="label">強弓與射</text>
+    <text x="0" y="105" text-anchor="middle" class="oc">gang kwəng ・ laks</text>
   </g>
 """
     return wrap_svg(600, 275, "石邑百仞深澗與齊宣王強弓", body)
@@ -954,6 +954,7 @@ def main():
         "cover_ch1-6.svg": make_cover_variant("卷一・試讀本", "第一至六課　虛詞築基・直讀雅言", "試讀", "一至六"),
         "cover_ch1-12.svg": make_cover_variant("卷一・第一至十二課", "虛詞築基・諧聲入門・先秦寓言", "卷一", "十二課"),
         "cover_ch1-14.svg": make_cover_variant("卷一・新鄭篇", "第一至十四課　直讀雅言・無注自通"),
+        "cover_ch1-30.svg": make_cover_variant("卷一・新鄭篇（全三十課）", "第一至三十課　虛詞築基・諧聲先秦・原典直讀", "新鄭", "三十課"),
         "cover_ch8-14.svg": make_cover_variant("卷一・續篇", "第八至十四課　韓非寓言與詩經原典", "雅言", "卷一"),
         "ch01_seven_states_ding.svg": make_ch01(),
         "ch02_tang_shi.svg": make_ch02_tang_shi(),

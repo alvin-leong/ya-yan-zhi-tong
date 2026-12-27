@@ -26,7 +26,7 @@
     <path class="accent-line" d="M 0,-50 L 0,52"/>
     <path class="accent-line" d="M -8,-40 L 0,-50 L 8,-40 M -8,42 L 0,52 L 8,42"/>
     <text x="0" y="88" text-anchor="middle" class="label">百仞深澗</text>
-    <text x="0" y="105" text-anchor="middle" class="oc">krāns</text>
+    <text x="0" y="105" text-anchor="middle" class="oc">prāk nəns hləm krāns</text>
   </g>
   <!-- Right: Recurve bow & arrow (強弓・射) -->
   <g transform="translate(435, 148)">
@@ -34,8 +34,8 @@
     <line class="ink-thin" x1="-38" y1="-68" x2="-38" y2="68"/>
     <line class="accent-line" x1="-68" y1="0" x2="62" y2="0"/>
     <polygon fill="#8c3a2b" points="62,-5 78,0 62,5"/>
-    <text x="0" y="88" text-anchor="middle" class="label">三石強弓</text>
-    <text x="0" y="105" text-anchor="middle" class="oc">kwəng ・ laks</text>
+    <text x="0" y="88" text-anchor="middle" class="label">強弓與射</text>
+    <text x="0" y="105" text-anchor="middle" class="oc">gang kwəng ・ laks</text>
   </g>
 
 </svg>
