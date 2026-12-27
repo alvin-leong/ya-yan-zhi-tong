@@ -6377,7 +6377,7 @@
 訪	*pʰaŋ-s	phangs	否	phangs(*pʰaŋ-s)	BS2014
 訬	*mewʔ	mew'	否	mew'(*mewʔ)	dphon-BS2015
 設	*ŋ̊et	hnget	否	hnget(*ŋ̊et)	BS2014
-許	*qʰˤaʔ	qhā'	否	qhā'(*qʰˤaʔ)；qhra'(*qʰ(r)aʔ)	BS2014
+許	*qʰ(r)aʔ	qhra'	否	qhra'(*qʰ(r)aʔ：動詞：答應、應允（別於伐木聲 qhā'）)；qhā'(*qʰˤaʔ)	override
 訴	*s-ŋˤak-s	sngāks	否	sngāks(*s-ŋˤak-s)	BS2014
 訶	*qʰˤaj	qhāj	否	qhāj(*qʰˤaj)	BS2014
 訹	*s-lut	slut	否	slut(*s-lut)	BS2014
@@ -7426,7 +7426,7 @@
 閎	*gʷˤrəŋ	gwrə̄ng	否	gwrə̄ng(*gʷˤrəŋ)	dphon-BS2015
 閏	*nu[n]-s	nuns	否	nuns(*nu[n]-s)	BS2014
 閑	*N-kˤre[n]	grēn	否	grēn(*N-kˤre[n])；grān(*[g]ˤra[n])	BS2014
-閒	*kˤren	krēn	否	krēn(*kˤren)；grēn(*N-kˤren)	dphon-BS2015
+閒	*N-kˤre[n]	grēn	否	grēn(*N-kˤre[n]：形容詞：空閒、閒暇（別於中間 krēn）)；krēn(*kˤren)	override
 間	*kˤre[n]	krēn	是	krēn(*kˤre[n]：名詞：中間、空隙)；krēns(*kˤre[n]-s：動詞：窺探、離間)；grēn(*N-kˤre[n]：形容詞：空閒)	poyin-curated
 閔	*mrə[n]ʔ	mrən'	否	mrən'(*mrə[n]ʔ)	BS2014
 閘	*ʔˤrep	'rēp	否	'rēp(*ʔˤrep)	dphon-BS2015

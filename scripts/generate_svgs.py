@@ -447,7 +447,7 @@ def make_ch08() -> str:
     <circle class="accent" cx="38" cy="-36" r="16"/>
     <text x="38" y="-31" text-anchor="middle" font-family="Noto Serif CJK TC, serif" font-size="13" fill="#fbf7ef" font-weight="bold">五十</text>
     <text x="0" y="92" text-anchor="middle" class="label">徙木予金</text>
-    <text x="0" y="109" text-anchor="middle" class="oc">saj' mōk</text>
+    <text x="0" y="109" text-anchor="middle" class="oc">saj' mōk ・ la' krəm</text>
   </g>
 """
     return wrap_svg(600, 275, "韓昭侯典衣典冠與商鞅徙木", body)
@@ -499,7 +499,7 @@ def make_ch09() -> str:
       <circle fill="#fbf7ef" cx="0" cy="0" r="4"/>
     </g>
     <text x="0" y="88" text-anchor="middle" class="label">桃夭灼華</text>
-    <text x="0" y="105" text-anchor="middle" class="oc">lāw 'raw ・ qwhrā</text>
+    <text x="0" y="105" text-anchor="middle" class="oc">lāw 'raw ・ tak qwhrā</text>
   </g>
 """
     return wrap_svg(600, 275, "齊竽、棘刺削鋒與桃夭", body)

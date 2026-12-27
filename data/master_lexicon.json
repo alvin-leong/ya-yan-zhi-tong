@@ -16271,22 +16271,22 @@
   },
   "許": {
     "char": "許",
-    "default_bs": "*qʰˤaʔ",
-    "default_oc": "qhā'",
+    "default_bs": "*qʰ(r)aʔ",
+    "default_oc": "qhra'",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*qʰ(r)aʔ",
+        "oc": "qhra'",
+        "note": "動詞：答應、應允（別於伐木聲 qhā'）"
+      },
       {
         "bs": "*qʰˤaʔ",
         "oc": "qhā'",
         "note": ""
-      },
-      {
-        "bs": "*qʰ(r)aʔ",
-        "oc": "qhra'",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "滸": {
     "char": "滸",
@@ -111355,22 +111355,22 @@
   },
   "閒": {
     "char": "閒",
-    "default_bs": "*kˤren",
-    "default_oc": "krēn",
+    "default_bs": "*N-kˤre[n]",
+    "default_oc": "grēn",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*N-kˤre[n]",
+        "oc": "grēn",
+        "note": "形容詞：空閒、閒暇（別於中間 krēn）"
+      },
       {
         "bs": "*kˤren",
         "oc": "krēn",
         "note": ""
-      },
-      {
-        "bs": "*N-kˤren",
-        "oc": "grēn",
-        "note": ""
       }
     ],
-    "source": "dphon-BS2015"
+    "source": "override"
   },
   "嫺": {
     "char": "嫺",
