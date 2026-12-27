@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 275" width="600" height="275" role="img" aria-label="齊竽、棘刺削鋒與桃夭">
+  <title>齊竽、棘刺削鋒與桃夭</title>
+  <style>
+  .bg { fill: #fbf7ef; stroke: #c9bca5; stroke-width: 2; }
+  .border-inner { fill: none; stroke: #8c7a62; stroke-width: 1; stroke-dasharray: 4,3; }
+  .ink { fill: none; stroke: #2c221e; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .ink-thin { fill: none; stroke: #2c221e; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .wash { fill: #e9dfd0; stroke: #2c221e; stroke-width: 2; stroke-linejoin: round; }
+  .accent { fill: #8c3a2b; stroke: #2c221e; stroke-width: 1.6; stroke-linejoin: round; }
+  .accent-line { fill: none; stroke: #8c3a2b; stroke-width: 2.2; stroke-linecap: round; }
+  .title { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 19px; fill: #2c221e; font-weight: bold; }
+  .label { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 15px; fill: #2c221e; }
+  .label-sm { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 13px; fill: #4d3d33; }
+  .oc { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 12px; fill: #7a2e1d; }
+  .oc-lg { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 15px; fill: #7a2e1d; }
+</style>
+  <rect class="bg" x="3" y="3" width="594" height="269" rx="6"/>
+  <rect class="border-inner" x="11" y="11" width="578" height="253" rx="3"/>
+  
+  <text x="300" y="38" text-anchor="middle" class="title">齊竽、棘刺削鋒與桃夭</text>
+  <!-- Left: Yu reed organ (竽) -->
+  <g transform="translate(135, 148)">
+    <path class="wash" d="M -32,12 C -46,16 -46,56 0,56 C 46,56 46,16 32,12 Z"/>
+    <path class="ink" d="M 30,36 L 64,22"/>
+    <rect class="wash" x="-26" y="-66" width="8" height="80" rx="2"/>
+    <rect class="wash" x="-15" y="-82" width="8" height="96" rx="2"/>
+    <rect class="wash" x="-4" y="-72" width="8" height="86" rx="2"/>
+    <rect class="wash" x="7" y="-86" width="8" height="100" rx="2"/>
+    <rect class="wash" x="18" y="-60" width="8" height="74" rx="2"/>
+    <text x="0" y="88" text-anchor="middle" class="label">竽</text>
+    <text x="0" y="105" text-anchor="middle" class="oc">Gwra</text>
+  </g>
+  <!-- Center: Thorn tip & carving knife (棘刺・削) -->
+  <g transform="translate(310, 148)">
+    <path class="ink" d="M -52,44 Q -10,16 24,-42"/>
+    <path class="accent-line" d="M 24,-42 L 42,-28"/>
+    <path class="wash" d="M -18,-62 L 6,-44 L -2,-36 L -26,-54 Z"/>
+    <path class="ink-thin" d="M -26,-54 L -54,-62 L -20,-42"/>
+    <circle class="accent" cx="24" cy="-42" r="5"/>
+    <text x="0" y="88" text-anchor="middle" class="label">棘刺與削</text>
+    <text x="0" y="105" text-anchor="middle" class="oc">krək tsheks ・ sewk</text>
+  </g>
+  <!-- Right: Peach blossom branch (桃夭) -->
+  <g transform="translate(480, 148)">
+    <path class="ink" d="M -56,50 C -26,18 14,-8 52,-46"/>
+    <path class="ink" d="M -10,10 C 8,16 28,22 46,16"/>
+    <g transform="translate(-8,-10)">
+      <circle class="accent" cx="0" cy="-10" r="7"/>
+      <circle class="accent" cx="9" cy="-3" r="7"/>
+      <circle class="accent" cx="6" cy="8" r="7"/>
+      <circle class="accent" cx="-6" cy="8" r="7"/>
+      <circle class="accent" cx="-9" cy="-3" r="7"/>
+      <circle fill="#fbf7ef" cx="0" cy="0" r="4"/>
+    </g>
+    <g transform="translate(32,-26) scale(0.8)">
+      <circle class="accent" cx="0" cy="-10" r="7"/>
+      <circle class="accent" cx="9" cy="-3" r="7"/>
+      <circle class="accent" cx="6" cy="8" r="7"/>
+      <circle class="accent" cx="-6" cy="8" r="7"/>
+      <circle class="accent" cx="-9" cy="-3" r="7"/>
+      <circle fill="#fbf7ef" cx="0" cy="0" r="4"/>
+    </g>
+    <text x="0" y="88" text-anchor="middle" class="label">桃夭灼華</text>
+    <text x="0" y="105" text-anchor="middle" class="oc">lāw 'raw ・ qwhrā</text>
+  </g>
+
+</svg>

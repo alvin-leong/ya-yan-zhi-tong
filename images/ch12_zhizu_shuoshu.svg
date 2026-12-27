@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 275" width="600" height="275" role="img" aria-label="吳起織組與碩鼠黍麥">
+  <title>吳起織組與碩鼠黍麥</title>
+  <style>
+  .bg { fill: #fbf7ef; stroke: #c9bca5; stroke-width: 2; }
+  .border-inner { fill: none; stroke: #8c7a62; stroke-width: 1; stroke-dasharray: 4,3; }
+  .ink { fill: none; stroke: #2c221e; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .ink-thin { fill: none; stroke: #2c221e; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .wash { fill: #e9dfd0; stroke: #2c221e; stroke-width: 2; stroke-linejoin: round; }
+  .accent { fill: #8c3a2b; stroke: #2c221e; stroke-width: 1.6; stroke-linejoin: round; }
+  .accent-line { fill: none; stroke: #8c3a2b; stroke-width: 2.2; stroke-linecap: round; }
+  .title { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 19px; fill: #2c221e; font-weight: bold; }
+  .label { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 15px; fill: #2c221e; }
+  .label-sm { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 13px; fill: #4d3d33; }
+  .oc { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 12px; fill: #7a2e1d; }
+  .oc-lg { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 15px; fill: #7a2e1d; }
+</style>
+  <rect class="bg" x="3" y="3" width="594" height="269" rx="6"/>
+  <rect class="border-inner" x="11" y="11" width="578" height="253" rx="3"/>
+  
+  <text x="300" y="38" text-anchor="middle" class="title">吳起織組與碩鼠黍麥</text>
+  <!-- Left: Woven silk band narrower than measure (織組・度) -->
+  <g transform="translate(165, 146)">
+    <rect class="wash" x="-88" y="-34" width="176" height="44" rx="2"/>
+    <path class="ink-thin" d="M -88,-20 L 88,-20 M -88,-4 L 88,-4 M -64,-34 L -64,10 M -32,-34 L -32,10 M 0,-34 L 0,10 M 32,-34 L 32,10 M 64,-34 L 64,10"/>
+    <!-- Ruler showing gap -->
+    <line class="accent-line" x1="-88" y1="26" x2="88" y2="26"/>
+    <line class="accent-line" x1="-88" y1="18" x2="-88" y2="34"/>
+    <line class="accent-line" x1="88" y1="18" x2="88" y2="34"/>
+    <text x="0" y="52" text-anchor="middle" class="label-sm">幅狹於度</text>
+    <text x="0" y="90" text-anchor="middle" class="label">織組與度</text>
+    <text x="0" y="107" text-anchor="middle" class="oc">tsā' ・ dāks</text>
+  </g>
+  <!-- Right: Large rat with millet/wheat stalks (碩鼠・黍麥) -->
+  <g transform="translate(435, 146)">
+    <!-- Wheat stalks -->
+    <path class="ink" d="M -72,56 C -66,12 -52,-32 -40,-58"/>
+    <path class="ink" d="M -52,56 C -48,16 -38,-22 -28,-48"/>
+    <ellipse class="wash" cx="-46" cy="-36" rx="7" ry="12" transform="rotate(-20 -46 -36)"/>
+    <ellipse class="wash" cx="-36" cy="-50" rx="6" ry="11" transform="rotate(15 -36 -50)"/>
+    <!-- Big rat -->
+    <path class="wash" d="M -18,22 C -12,-24 38,-26 62,4 C 78,24 68,48 40,52 C 12,56 -18,46 -18,22 Z"/>
+    <circle class="wash" cx="4" cy="-8" r="10"/>
+    <circle fill="#2c221e" cx="-6" cy="14" r="2.8"/>
+    <path class="ink-thin" d="M 68,30 C 86,26 98,42 84,54"/>
+    <text x="12" y="90" text-anchor="middle" class="label">碩鼠食麥</text>
+    <text x="12" y="107" text-anchor="middle" class="oc">hla' ・ mrə̄k</text>
+  </g>
+
+</svg>

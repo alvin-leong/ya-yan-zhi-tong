@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 270" width="600" height="270" role="img" aria-label="七國形勢與江河">
+  <title>七國形勢與江河</title>
+  <style>
+  .bg { fill: #fbf7ef; stroke: #c9bca5; stroke-width: 2; }
+  .border-inner { fill: none; stroke: #8c7a62; stroke-width: 1; stroke-dasharray: 4,3; }
+  .ink { fill: none; stroke: #2c221e; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .ink-thin { fill: none; stroke: #2c221e; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .wash { fill: #e9dfd0; stroke: #2c221e; stroke-width: 2; stroke-linejoin: round; }
+  .accent { fill: #8c3a2b; stroke: #2c221e; stroke-width: 1.6; stroke-linejoin: round; }
+  .accent-line { fill: none; stroke: #8c3a2b; stroke-width: 2.2; stroke-linecap: round; }
+  .title { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 19px; fill: #2c221e; font-weight: bold; }
+  .label { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 15px; fill: #2c221e; }
+  .label-sm { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 13px; fill: #4d3d33; }
+  .oc { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 12px; fill: #7a2e1d; }
+  .oc-lg { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 15px; fill: #7a2e1d; }
+</style>
+  <rect class="bg" x="3" y="3" width="594" height="264" rx="6"/>
+  <rect class="border-inner" x="11" y="11" width="578" height="248" rx="3"/>
+  
+  <text x="300" y="38" text-anchor="middle" class="title">七國形勢與江河</text>
+  <!-- Yellow River (河) -->
+  <path fill="none" stroke="#5a3e2b" stroke-width="3.2" stroke-dasharray="10,2" d="M 55,95 C 120,82 145,112 215,100 C 285,88 335,118 425,92"/>
+  <text x="150" y="79" class="label-sm">河</text>
+  <text x="172" y="79" class="oc">gāj</text>
+  <!-- Yangtze River (江) -->
+  <path fill="none" stroke="#5a3e2b" stroke-width="3.6" d="M 50,205 C 135,222 215,192 315,212 C 375,224 415,205 450,202"/>
+  <text x="148" y="232" class="label-sm">江</text>
+  <text x="170" y="232" class="oc">krōng</text>
+
+  <!-- Seven States circles -->
+  <g transform="translate(225, 148)">
+    <!-- 韓 center -->
+    <circle class="accent" cx="0" cy="0" r="24"/>
+    <text x="0" y="6" text-anchor="middle" font-family="Noto Serif CJK TC, serif" font-size="17" fill="#fbf7ef" font-weight="bold">韓</text>
+    <text x="0" y="38" text-anchor="middle" class="oc">新鄭</text>
+    <!-- 秦 west -->
+    <circle class="wash" cx="-125" cy="-12" r="20"/>
+    <text x="-125" y="-6" text-anchor="middle" class="label">秦</text>
+    <text x="-125" y="22" text-anchor="middle" class="oc">dzin</text>
+    <!-- 趙 north -->
+    <circle class="wash" cx="-25" cy="-76" r="19"/>
+    <text x="-25" y="-70" text-anchor="middle" class="label">趙</text>
+    <!-- 燕 northeast -->
+    <circle class="wash" cx="102" cy="-84" r="19"/>
+    <text x="102" y="-78" text-anchor="middle" class="label">燕</text>
+    <!-- 魏 north-east near center -->
+    <circle class="wash" cx="46" cy="-42" r="19"/>
+    <text x="46" y="-36" text-anchor="middle" class="label">魏</text>
+    <!-- 齊 east -->
+    <circle class="wash" cx="145" cy="-10" r="20"/>
+    <text x="145" y="-4" text-anchor="middle" class="label">齊</text>
+    <text x="145" y="24" text-anchor="middle" class="oc">dzə̄j</text>
+    <!-- 楚 south -->
+    <circle class="wash" cx="0" cy="68" r="21"/>
+    <text x="0" y="74" text-anchor="middle" class="label">楚</text>
+    <text x="34" y="74" class="oc">shra'</text>
+  </g>
+
+  <!-- Right side: Bronze weapon (兵/戈) & tripod -->
+  <line class="ink-thin" x1="455" y1="54" x2="455" y2="232"/>
+  <g transform="translate(525, 138)">
+    <!-- Ge halberd (兵) -->
+    <line class="ink" x1="-18" y1="-72" x2="-18" y2="74"/>
+    <path class="wash" d="M -24,-48 L 36,-54 L 48,-40 L 10,-32 L -10,-12 L -24,-14 Z"/>
+    <text x="0" y="102" text-anchor="middle" class="label">兵（戈）</text>
+    <text x="0" y="118" text-anchor="middle" class="oc">prang</text>
+  </g>
+
+</svg>

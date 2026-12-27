@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 275" width="600" height="275" role="img" aria-label="《外儲說左上》竹簡原典圖">
+  <title>《外儲說左上》竹簡原典圖</title>
+  <style>
+  .bg { fill: #fbf7ef; stroke: #c9bca5; stroke-width: 2; }
+  .border-inner { fill: none; stroke: #8c7a62; stroke-width: 1; stroke-dasharray: 4,3; }
+  .ink { fill: none; stroke: #2c221e; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .ink-thin { fill: none; stroke: #2c221e; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .wash { fill: #e9dfd0; stroke: #2c221e; stroke-width: 2; stroke-linejoin: round; }
+  .accent { fill: #8c3a2b; stroke: #2c221e; stroke-width: 1.6; stroke-linejoin: round; }
+  .accent-line { fill: none; stroke: #8c3a2b; stroke-width: 2.2; stroke-linecap: round; }
+  .title { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 19px; fill: #2c221e; font-weight: bold; }
+  .label { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 15px; fill: #2c221e; }
+  .label-sm { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 13px; fill: #4d3d33; }
+  .oc { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 12px; fill: #7a2e1d; }
+  .oc-lg { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 15px; fill: #7a2e1d; }
+</style>
+  <rect class="bg" x="3" y="3" width="594" height="269" rx="6"/>
+  <rect class="border-inner" x="11" y="11" width="578" height="253" rx="3"/>
+  
+  <text x="300" y="38" text-anchor="middle" class="title">《外儲說左上》竹簡原典</text>
+  <!-- Wide unrolled bamboo scroll -->
+  <g transform="translate(300, 144)">
+    <rect class="wash" x="-210" y="-66" width="38" height="132" rx="3"/>
+    <rect class="wash" x="-166" y="-66" width="38" height="132" rx="3"/>
+    <rect class="wash" x="-122" y="-66" width="38" height="132" rx="3"/>
+    <rect class="wash" x="-78" y="-66" width="38" height="132" rx="3"/>
+    <rect class="wash" x="-34" y="-66" width="38" height="132" rx="3"/>
+    <rect class="wash" x="10" y="-66" width="38" height="132" rx="3"/>
+    <rect class="wash" x="54" y="-66" width="38" height="132" rx="3"/>
+    <rect class="wash" x="98" y="-66" width="38" height="132" rx="3"/>
+    <rect class="wash" x="142" y="-66" width="38" height="132" rx="3"/>
+    <path class="accent-line" d="M -220,-42 L 190,-42"/>
+    <path class="accent-line" d="M -220,42 L 190,42"/>
+    <text x="-191" y="6" text-anchor="middle" class="label">經</text>
+    <text x="-147" y="6" text-anchor="middle" class="label">履</text>
+    <text x="-103" y="6" text-anchor="middle" class="label">櫝</text>
+    <text x="-59" y="6" text-anchor="middle" class="label">珠</text>
+    <text x="-15" y="6" text-anchor="middle" class="label">彘</text>
+    <text x="29" y="6" text-anchor="middle" class="label">棘</text>
+    <text x="73" y="6" text-anchor="middle" class="label">削</text>
+    <text x="117" y="6" text-anchor="middle" class="label">傳</text>
+    <text x="161" y="6" text-anchor="middle" class="label">信</text>
+    <text x="0" y="96" text-anchor="middle" class="label">原典合讀：經與傳</text>
+    <text x="0" y="113" text-anchor="middle" class="oc">klēng  ・  drons</text>
+  </g>
+
+</svg>

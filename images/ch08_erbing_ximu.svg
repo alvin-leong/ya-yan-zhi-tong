@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 275" width="600" height="275" role="img" aria-label="韓昭侯典衣典冠與商鞅徙木">
+  <title>韓昭侯典衣典冠與商鞅徙木</title>
+  <style>
+  .bg { fill: #fbf7ef; stroke: #c9bca5; stroke-width: 2; }
+  .border-inner { fill: none; stroke: #8c7a62; stroke-width: 1; stroke-dasharray: 4,3; }
+  .ink { fill: none; stroke: #2c221e; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .ink-thin { fill: none; stroke: #2c221e; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .wash { fill: #e9dfd0; stroke: #2c221e; stroke-width: 2; stroke-linejoin: round; }
+  .accent { fill: #8c3a2b; stroke: #2c221e; stroke-width: 1.6; stroke-linejoin: round; }
+  .accent-line { fill: none; stroke: #8c3a2b; stroke-width: 2.2; stroke-linecap: round; }
+  .title { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 19px; fill: #2c221e; font-weight: bold; }
+  .label { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 15px; fill: #2c221e; }
+  .label-sm { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 13px; fill: #4d3d33; }
+  .oc { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 12px; fill: #7a2e1d; }
+  .oc-lg { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 15px; fill: #7a2e1d; }
+</style>
+  <rect class="bg" x="3" y="3" width="594" height="269" rx="6"/>
+  <rect class="border-inner" x="11" y="11" width="578" height="253" rx="3"/>
+  
+  <text x="300" y="38" text-anchor="middle" class="title">二柄：典衣典冠與商鞅徙木</text>
+  <!-- Left: Official Cap (冠) and Garment (衣) -->
+  <g transform="translate(150, 142)">
+    <path class="wash" d="M -42,-42 C -34,-74 34,-74 42,-42 L 48,-24 L -48,-24 Z"/>
+    <line class="accent-line" x1="-56" y1="-34" x2="56" y2="-34"/>
+    <path class="wash" d="M -52,6 L -22,-8 L 0,10 L 22,-8 L 52,6 L 44,34 L 28,28 L 28,62 L -28,62 L -28,28 L -44,34 Z"/>
+    <path class="ink-thin" d="M -14,-2 L 10,34 M 14,-2 L 0,18"/>
+    <text x="0" y="92" text-anchor="middle" class="label">冠與衣</text>
+    <text x="0" y="109" text-anchor="middle" class="oc">k'ōr ・ 'rəj</text>
+  </g>
+  <!-- Center: Twin Handles (柄) -->
+  <g transform="translate(310, 142)">
+    <rect class="accent" x="-26" y="-58" width="14" height="106" rx="3"/>
+    <rect class="wash" x="12" y="-58" width="14" height="106" rx="3"/>
+    <path class="ink" d="M -40,-52 L -6,-52 L -12,-28 L -40,-34 Z"/>
+    <path class="ink" d="M 40,-52 L 6,-52 L 12,-28 L 40,-34 Z"/>
+    <text x="0" y="76" text-anchor="middle" class="label-sm">賞／刑</text>
+    <text x="0" y="92" text-anchor="middle" class="label">二柄</text>
+    <text x="0" y="109" text-anchor="middle" class="oc">prangs</text>
+  </g>
+  <!-- Right: Three-zhang timber pole (徙木) -->
+  <g transform="translate(475, 142)">
+    <rect class="wash" x="-10" y="-66" width="20" height="122" rx="2"/>
+    <path class="ink-thin" d="M -42,56 L 42,56"/>
+    <path class="accent-line" d="M -60,-10 L -22,-10 M -30,-18 L -22,-10 L -30,-2"/>
+    <circle class="accent" cx="38" cy="-36" r="16"/>
+    <text x="38" y="-31" text-anchor="middle" font-family="Noto Serif CJK TC, serif" font-size="13" fill="#fbf7ef" font-weight="bold">五十</text>
+    <text x="0" y="92" text-anchor="middle" class="label">徙木予金</text>
+    <text x="0" y="109" text-anchor="middle" class="oc">saj' mōk</text>
+  </g>
+
+</svg>
