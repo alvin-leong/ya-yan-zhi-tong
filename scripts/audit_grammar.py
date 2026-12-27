@@ -353,7 +353,7 @@ def audit_chapter(
         if ch_num >= rule["birthday"]:
             continue
         pat = rule["pattern"]
-        scan_target = nar_with_oc if ("\\{" in pat or "{" in pat) else nar_plain
+        scan_target = nar_with_oc if "\\{" in pat else nar_plain
         scan_target = remove_exempts(scan_target, rule.get("exempt_patterns", []))
         hits = list(re.finditer(pat, scan_target))
         if hits:
@@ -379,7 +379,7 @@ def audit_chapter(
 
     # 2. Birthday repetition floors
     for req in ch_spec.get("required_patterns", []):
-        target = nar_with_oc if ("\\{" in req["regex"] or "{" in req["regex"]) else nar_plain
+        target = nar_with_oc if "\\{" in req["regex"] else nar_plain
         cnt = len(re.findall(req["regex"], target))
         if cnt < req["min_count"]:
             errors.append(

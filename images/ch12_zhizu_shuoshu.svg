@@ -29,7 +29,7 @@
     <line class="accent-line" x1="88" y1="18" x2="88" y2="34"/>
     <text x="0" y="52" text-anchor="middle" class="label-sm">幅狹於度</text>
     <text x="0" y="90" text-anchor="middle" class="label">織組與度</text>
-    <text x="0" y="107" text-anchor="middle" class="oc">tsā' ・ dāks</text>
+    <text x="0" y="107" text-anchor="middle" class="oc">tək tsā' ・ dāks</text>
   </g>
   <!-- Right: Large rat with millet/wheat stalks (碩鼠・黍麥) -->
   <g transform="translate(435, 146)">
@@ -44,7 +44,7 @@
     <circle fill="#2c221e" cx="-6" cy="14" r="2.8"/>
     <path class="ink-thin" d="M 68,30 C 86,26 98,42 84,54"/>
     <text x="12" y="90" text-anchor="middle" class="label">碩鼠食麥</text>
-    <text x="12" y="107" text-anchor="middle" class="oc">hla' ・ mrə̄k</text>
+    <text x="12" y="107" text-anchor="middle" class="oc">dak hla' ・ lək mrə̄k</text>
   </g>
 
 </svg>
