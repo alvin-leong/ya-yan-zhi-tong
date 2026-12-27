@@ -39,7 +39,7 @@
     <path class="accent-line" d="M -88,-32 C -50,-56 50,-56 88,-32"/>
     <path class="ink-thin" d="M -88,-38 L -88,-22 M 88,-38 L 88,-22"/>
     <text x="0" y="98" text-anchor="middle" class="label">度（尺繩）</text>
-    <text x="0" y="115" text-anchor="middle" class="oc">dāks（← 度 dāk）</text>
+    <text x="0" y="115" text-anchor="middle" class="oc">dāks（度 dāk 之派生）</text>
   </g>
 
 </svg>

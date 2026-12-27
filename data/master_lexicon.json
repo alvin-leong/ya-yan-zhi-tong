@@ -528,7 +528,7 @@
       {
         "bs": "*[b]ˤrajʔ",
         "oc": "brāj'",
-        "note": ""
+        "note": "動詞：結束、散市"
       },
       {
         "bs": "*[b]raj",
@@ -536,7 +536,7 @@
         "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "霸": {
     "char": "霸",
@@ -1290,22 +1290,22 @@
   },
   "背": {
     "char": "背",
-    "default_bs": "*m-pˤək-s",
-    "default_oc": "bə̄ks",
-    "is_poyin": false,
+    "default_bs": "*pˤək-s",
+    "default_oc": "pə̄ks",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*m-pˤək-s",
-        "oc": "bə̄ks",
-        "note": ""
-      },
       {
         "bs": "*pˤək-s",
         "oc": "pə̄ks",
-        "note": ""
+        "note": "名詞：背部"
+      },
+      {
+        "bs": "*m-pˤək-s",
+        "oc": "bə̄ks",
+        "note": "動詞：背離、違背"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "偝": {
     "char": "偝",
@@ -1573,20 +1573,20 @@
     "char": "比",
     "default_bs": "*C.pijʔ",
     "default_oc": "pij'",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*C.pijʔ",
         "oc": "pij'",
-        "note": ""
+        "note": "動詞：比較"
       },
       {
         "bs": "*pij-s",
         "oc": "pijs",
-        "note": ""
+        "note": "動詞：結黨、比周、緊密相連"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "匕": {
     "char": "匕",
@@ -3324,22 +3324,22 @@
   },
   "倉": {
     "char": "倉",
-    "default_bs": "*[s.r̥]ˤaŋ",
-    "default_oc": "shrāng",
+    "default_bs": "*tsʰˤaŋ",
+    "default_oc": "tshāng",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*tsʰˤaŋ",
+        "oc": "tshāng",
+        "note": "名詞：糧倉（別於黃鸝 shrāng）"
+      },
       {
         "bs": "*[s.r̥]ˤaŋ",
         "oc": "shrāng",
         "note": ""
-      },
-      {
-        "bs": "*tsʰˤaŋ",
-        "oc": "tshāng",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "凔": {
     "char": "凔",
@@ -3373,20 +3373,20 @@
     "char": "藏",
     "default_bs": "*m-tsʰˤaŋ",
     "default_oc": "dzāng",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*m-tsʰˤaŋ",
         "oc": "dzāng",
-        "note": ""
+        "note": "動詞：收藏"
       },
       {
         "bs": "*m-tsʰˤaŋ-s",
         "oc": "dzāngs",
-        "note": ""
+        "note": "名詞：府藏"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "操": {
     "char": "操",
@@ -3554,22 +3554,22 @@
   },
   "曾": {
     "char": "曾",
-    "default_bs": "*[dz]ˤəŋ",
-    "default_oc": "dzə̄ng",
-    "is_poyin": false,
+    "default_bs": "*[ts]ˤəŋ",
+    "default_oc": "tsə̄ng",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*[dz]ˤəŋ",
-        "oc": "dzə̄ng",
-        "note": ""
-      },
       {
         "bs": "*[ts]ˤəŋ",
         "oc": "tsə̄ng",
-        "note": ""
+        "note": "姓氏：曾子"
+      },
+      {
+        "bs": "*[dz]ˤəŋ",
+        "oc": "dzə̄ng",
+        "note": "副詞：曾經"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "差": {
     "char": "差",
@@ -3887,22 +3887,22 @@
   },
   "單": {
     "char": "單",
-    "default_bs": "*dar",
-    "default_oc": "dar",
+    "default_bs": "*Cə.tˤar",
+    "default_oc": "tār",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*Cə.tˤar",
+        "oc": "tār",
+        "note": "形容詞：單獨、單純（別於單于 dar）"
+      },
       {
         "bs": "*dar",
         "oc": "dar",
         "note": ""
-      },
-      {
-        "bs": "*Cə.tˤar",
-        "oc": "tār",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "產": {
     "char": "產",
@@ -4667,20 +4667,20 @@
     "char": "盛",
     "default_bs": "*[d]eŋ",
     "default_oc": "deng",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*[d]eŋ",
         "oc": "deng",
-        "note": ""
+        "note": "動詞：盛裝"
       },
       {
         "bs": "*[d]eŋ-s",
         "oc": "dengs",
-        "note": ""
+        "note": "形容詞：茂盛、豐盛"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "乘": {
     "char": "乘",
@@ -5233,25 +5233,25 @@
     "char": "重",
     "default_bs": "*N-t<r>oŋʔ",
     "default_oc": "drong'",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*N-t<r>oŋʔ",
         "oc": "drong'",
-        "note": "形容詞／動詞：沉重、重視（重複讀 drong）"
+        "note": "形容詞／動詞：沉重、重視"
       },
       {
         "bs": "*[m]-troŋ",
         "oc": "drong",
-        "note": ""
+        "note": "動詞／副詞：重複、多層"
       },
       {
         "bs": "*N-t<r>oŋʔ-s",
         "oc": "drongs",
-        "note": ""
+        "note": "名詞：重量、威重"
       }
     ],
-    "source": "override"
+    "source": "poyin-curated"
   },
   "蟲": {
     "char": "蟲",
@@ -6503,20 +6503,20 @@
     "char": "刺",
     "default_bs": "*[tsʰ]ek-s",
     "default_oc": "tsheks",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*[tsʰ]ek-s",
         "oc": "tsheks",
-        "note": ""
+        "note": "名詞：荊刺、尖刺"
       },
       {
         "bs": "*[tsʰ]ek",
         "oc": "tshek",
-        "note": ""
+        "note": "動詞：刺擊、穿刺"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "蔥": {
     "char": "蔥",
@@ -6550,25 +6550,25 @@
     "char": "從",
     "default_bs": "*[dz]oŋ",
     "default_oc": "dzong",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*[dz]oŋ",
         "oc": "dzong",
-        "note": ""
-      },
-      {
-        "bs": "*tsoŋ",
-        "oc": "tsong",
-        "note": ""
+        "note": "動詞：跟隨、順從"
       },
       {
         "bs": "*[dz]oŋ-s",
         "oc": "dzongs",
-        "note": ""
+        "note": "名詞：隨從"
+      },
+      {
+        "bs": "*tsoŋ",
+        "oc": "tsong",
+        "note": "形容詞：縱向"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "叢": {
     "char": "叢",
@@ -6586,18 +6586,18 @@
   },
   "取": {
     "char": "取",
-    "default_bs": "*tsʰˤoʔ",
-    "default_oc": "tshō'",
+    "default_bs": "*tsʰoʔ",
+    "default_oc": "tsho'",
     "is_poyin": false,
     "variants": [
       {
-        "bs": "*tsʰˤoʔ",
-        "oc": "tshō'",
-        "note": ""
-      },
-      {
         "bs": "*tsʰoʔ",
         "oc": "tsho'",
+        "note": "動詞：拿取、取得（別於 tshō'）"
+      },
+      {
+        "bs": "*tsʰˤoʔ",
+        "oc": "tshō'",
         "note": ""
       },
       {
@@ -6606,7 +6606,7 @@
         "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "粗": {
     "char": "粗",
@@ -6685,10 +6685,15 @@
   },
   "衰": {
     "char": "衰",
-    "default_bs": "*[s.r̥]ˤruj",
-    "default_oc": "shrrūj",
+    "default_bs": "*sruj",
+    "default_oc": "sruj",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*sruj",
+        "oc": "sruj",
+        "note": "動詞：衰弱、衰退（別於喪服 shrrūj）"
+      },
       {
         "bs": "*[s.r̥]ˤruj",
         "oc": "shrrūj",
@@ -6698,14 +6703,9 @@
         "bs": "*[tsʰ]roj",
         "oc": "tshroj",
         "note": ""
-      },
-      {
-        "bs": "*sruj",
-        "oc": "sruj",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "催": {
     "char": "催",
@@ -7632,20 +7632,20 @@
     "char": "當",
     "default_bs": "*tˤaŋ",
     "default_oc": "tāng",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*tˤaŋ",
         "oc": "tāng",
-        "note": ""
+        "note": "動詞／助動詞：抵擋、相當、應當"
       },
       {
         "bs": "*tˤaŋ-s",
         "oc": "tāngs",
-        "note": ""
+        "note": "形容詞：恰當、合宜"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "黨": {
     "char": "黨",
@@ -7776,22 +7776,22 @@
   },
   "倒": {
     "char": "倒",
-    "default_bs": "*tˤawʔ",
-    "default_oc": "tāw'",
-    "is_poyin": false,
+    "default_bs": "*tˤawʔ-s",
+    "default_oc": "tāws",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*tˤawʔ",
-        "oc": "tāw'",
-        "note": ""
-      },
       {
         "bs": "*tˤawʔ-s",
         "oc": "tāws",
-        "note": ""
+        "note": "及物動詞：倒轉、傾倒"
+      },
+      {
+        "bs": "*tˤawʔ",
+        "oc": "tāw'",
+        "note": "不及物動詞：跌倒、傾覆"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "擣": {
     "char": "擣",
@@ -7926,22 +7926,22 @@
   },
   "登": {
     "char": "登",
-    "default_bs": "*k-tˤəŋ",
-    "default_oc": "ktə̄ng",
+    "default_bs": "*tˤəŋ",
+    "default_oc": "tə̄ng",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*tˤəŋ",
+        "oc": "tə̄ng",
+        "note": "動詞：登上（別於禮器 ktə̄ng）"
+      },
       {
         "bs": "*k-tˤəŋ",
         "oc": "ktə̄ng",
         "note": ""
-      },
-      {
-        "bs": "*tˤəŋ",
-        "oc": "tə̄ng",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "鐙": {
     "char": "鐙",
@@ -9295,27 +9295,27 @@
   },
   "斷": {
     "char": "斷",
-    "default_bs": "*N-tˤo[n]ʔ",
-    "default_oc": "dōn'",
-    "is_poyin": false,
+    "default_bs": "*tˤo[n]ʔ",
+    "default_oc": "tōn'",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*N-tˤo[n]ʔ",
-        "oc": "dōn'",
-        "note": ""
-      },
       {
         "bs": "*tˤo[n]ʔ",
         "oc": "tōn'",
-        "note": ""
+        "note": "及物動詞：砍斷、截斷"
+      },
+      {
+        "bs": "*N-tˤo[n]ʔ",
+        "oc": "dōn'",
+        "note": "不及物動詞：斷裂"
       },
       {
         "bs": "*tˤo[n]ʔ-s",
         "oc": "tōns",
-        "note": ""
+        "note": "動詞：決斷"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "段": {
     "char": "段",
@@ -10013,22 +10013,22 @@
   },
   "爾": {
     "char": "爾",
-    "default_bs": "*nˤ[ə][r]ʔ",
-    "default_oc": "nə̄r'",
+    "default_bs": "*n[ə][r]ʔ",
+    "default_oc": "nər'",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*n[ə][r]ʔ",
+        "oc": "nər'",
+        "note": "代詞：你、你們"
+      },
       {
         "bs": "*nˤ[ə][r]ʔ",
         "oc": "nə̄r'",
         "note": ""
-      },
-      {
-        "bs": "*n[ə][r]ʔ",
-        "oc": "nər'",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "耳": {
     "char": "耳",
@@ -10598,22 +10598,22 @@
   },
   "放": {
     "char": "放",
-    "default_bs": "*paŋʔ",
-    "default_oc": "pang'",
+    "default_bs": "*paŋ-s",
+    "default_oc": "pangs",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*paŋ-s",
+        "oc": "pangs",
+        "note": "動詞：放開、縱放（別於仿效 pang'）"
+      },
       {
         "bs": "*paŋʔ",
         "oc": "pang'",
         "note": ""
-      },
-      {
-        "bs": "*paŋ-s",
-        "oc": "pangs",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "昉": {
     "char": "昉",
@@ -11264,22 +11264,22 @@
   },
   "夫": {
     "char": "夫",
-    "default_bs": "*p(r)a",
-    "default_oc": "pra",
-    "is_poyin": false,
+    "default_bs": "*[b]a",
+    "default_oc": "ba",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*p(r)a",
-        "oc": "pra",
-        "note": ""
-      },
       {
         "bs": "*[b]a",
         "oc": "ba",
-        "note": ""
+        "note": "發語詞／指示代詞：那（別於男子 pra）"
+      },
+      {
+        "bs": "*p(r)a",
+        "oc": "pra",
+        "note": "名詞：男子、匹夫、大夫"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "膚": {
     "char": "膚",
@@ -11588,22 +11588,22 @@
   },
   "幅": {
     "char": "幅",
-    "default_bs": "*p<r>ək",
-    "default_oc": "prək",
+    "default_bs": "*pək",
+    "default_oc": "pək",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*pək",
+        "oc": "pək",
+        "note": "名詞：布帛之寬度"
+      },
       {
         "bs": "*p<r>ək",
         "oc": "prək",
         "note": ""
-      },
-      {
-        "bs": "*pək",
-        "oc": "pək",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "弗": {
     "char": "弗",
@@ -12792,22 +12792,22 @@
   },
   "合": {
     "char": "合",
-    "default_bs": "*kˤop",
-    "default_oc": "kōp",
-    "is_poyin": false,
+    "default_bs": "*m-kˤop",
+    "default_oc": "gōp",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*kˤop",
-        "oc": "kōp",
-        "note": ""
-      },
       {
         "bs": "*m-kˤop",
         "oc": "gōp",
-        "note": ""
+        "note": "不及物動詞：符合、合適"
+      },
+      {
+        "bs": "*kˤop",
+        "oc": "kōp",
+        "note": "及物動詞：併合、會合"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "箇": {
     "char": "箇",
@@ -13306,10 +13306,15 @@
   },
   "句": {
     "char": "句",
-    "default_bs": "*[k]ˤ(r)o",
-    "default_oc": "krō",
+    "default_bs": "*[k](r)o-s",
+    "default_oc": "kros",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[k](r)o-s",
+        "oc": "kros",
+        "note": "名詞：句子、語句（別於彎曲 krō）"
+      },
       {
         "bs": "*[k]ˤ(r)o",
         "oc": "krō",
@@ -13319,14 +13324,9 @@
         "bs": "*[k]ˤ(r)ok-s",
         "oc": "krōks",
         "note": ""
-      },
-      {
-        "bs": "*[k](r)o-s",
-        "oc": "kros",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "溝": {
     "char": "溝",
@@ -14256,22 +14256,22 @@
   },
   "貫": {
     "char": "貫",
-    "default_bs": "*kˤo[n]",
-    "default_oc": "kōn",
-    "is_poyin": false,
+    "default_bs": "*kˤon-s",
+    "default_oc": "kōns",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*kˤo[n]",
-        "oc": "kōn",
-        "note": ""
-      },
       {
         "bs": "*kˤon-s",
         "oc": "kōns",
-        "note": ""
+        "note": "動詞：侍奉、貫穿"
+      },
+      {
+        "bs": "*kˤo[n]",
+        "oc": "kōn",
+        "note": "動詞：穿過"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "雚": {
     "char": "雚",
@@ -15441,22 +15441,22 @@
   },
   "荷": {
     "char": "荷",
-    "default_bs": "*[g]ˤaj",
-    "default_oc": "gāj",
-    "is_poyin": false,
+    "default_bs": "*[g]ˤajʔ",
+    "default_oc": "gāj'",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*[g]ˤaj",
-        "oc": "gāj",
-        "note": ""
-      },
       {
         "bs": "*[g]ˤajʔ",
         "oc": "gāj'",
-        "note": ""
+        "note": "動詞：扛荷、肩負"
+      },
+      {
+        "bs": "*[g]ˤaj",
+        "oc": "gāj",
+        "note": "名詞：荷花"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "盍": {
     "char": "盍",
@@ -15565,20 +15565,20 @@
     "char": "和",
     "default_bs": "*[ɢ]ˤoj",
     "default_oc": "Gōj",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*[ɢ]ˤoj",
         "oc": "Gōj",
-        "note": ""
+        "note": "形容詞：和諧、和平"
       },
       {
         "bs": "*[ɢ]ˤoj-s",
         "oc": "Gōjs",
-        "note": ""
+        "note": "動詞：唱和、應和"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "賀": {
     "char": "賀",
@@ -15915,17 +15915,22 @@
   },
   "侯": {
     "char": "侯",
-    "default_bs": "*[g]ˤ(r)o",
-    "default_oc": "grō",
+    "default_bs": "*[g]ˤo",
+    "default_oc": "gō",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[g]ˤo",
+        "oc": "gō",
+        "note": "爵位：諸侯"
+      },
       {
         "bs": "*[g]ˤ(r)o",
         "oc": "grō",
         "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "喉": {
     "char": "喉",
@@ -18175,22 +18180,22 @@
   },
   "奇": {
     "char": "奇",
-    "default_bs": "*[k](r)aj",
-    "default_oc": "kraj",
+    "default_bs": "*N-k(r)aj",
+    "default_oc": "graj",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*N-k(r)aj",
+        "oc": "graj",
+        "note": "形容詞：奇異、奇妙（別於奇數 kraj）"
+      },
       {
         "bs": "*[k](r)aj",
         "oc": "kraj",
         "note": ""
-      },
-      {
-        "bs": "*N-k(r)aj",
-        "oc": "graj",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "羈": {
     "char": "羈",
@@ -19432,20 +19437,25 @@
     "char": "間",
     "default_bs": "*kˤre[n]",
     "default_oc": "krēn",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*kˤre[n]",
         "oc": "krēn",
-        "note": ""
+        "note": "名詞：中間、空隙"
+      },
+      {
+        "bs": "*kˤre[n]-s",
+        "oc": "krēns",
+        "note": "動詞：窺探、離間"
       },
       {
         "bs": "*N-kˤre[n]",
         "oc": "grēn",
-        "note": ""
+        "note": "形容詞：空閒"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "𡏳": {
     "char": "𡏳",
@@ -19575,22 +19585,22 @@
   },
   "漸": {
     "char": "漸",
-    "default_bs": "*[ts]am",
-    "default_oc": "tsam",
+    "default_bs": "*[dz]amʔ",
+    "default_oc": "dzam'",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[dz]amʔ",
+        "oc": "dzam'",
+        "note": "副詞：漸漸、逐步"
+      },
       {
         "bs": "*[ts]am",
         "oc": "tsam",
         "note": ""
-      },
-      {
-        "bs": "*[dz]amʔ",
-        "oc": "dzam'",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "熸": {
     "char": "熸",
@@ -20073,20 +20083,20 @@
     "char": "將",
     "default_bs": "*[ts]aŋ",
     "default_oc": "tsang",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*[ts]aŋ",
         "oc": "tsang",
-        "note": ""
+        "note": "副詞／動詞：將要、持拿"
       },
       {
         "bs": "*[ts]aŋ-s",
         "oc": "tsangs",
-        "note": ""
+        "note": "動詞／名詞：率領、將領"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "漿": {
     "char": "漿",
@@ -20148,20 +20158,20 @@
     "char": "降",
     "default_bs": "*kˤruŋ-s",
     "default_oc": "krūngs",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*kˤruŋ-s",
         "oc": "krūngs",
-        "note": ""
+        "note": "動詞：降落"
       },
       {
         "bs": "*m-kˤru[ŋ]",
         "oc": "grūng",
-        "note": ""
+        "note": "動詞：降服"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "醬": {
     "char": "醬",
@@ -20242,20 +20252,20 @@
     "char": "教",
     "default_bs": "*s.[k]ˤraw",
     "default_oc": "skrāw",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*s.[k]ˤraw",
         "oc": "skrāw",
-        "note": ""
+        "note": "動詞：教導"
       },
       {
         "bs": "*s.kˤraw-s",
         "oc": "skrāws",
-        "note": ""
+        "note": "名詞：教化、政教"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "徼": {
     "char": "徼",
@@ -20866,20 +20876,20 @@
     "char": "解",
     "default_bs": "*kˤreʔ",
     "default_oc": "krē'",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*kˤreʔ",
         "oc": "krē'",
-        "note": ""
+        "note": "動詞：剖開、解開"
       },
       {
         "bs": "*N-kˤreʔ",
         "oc": "grē'",
-        "note": ""
+        "note": "動詞：懂得、理解"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "犗": {
     "char": "犗",
@@ -21220,22 +21230,22 @@
   },
   "盡": {
     "char": "盡",
-    "default_bs": "*tsi[n]ʔ",
-    "default_oc": "tsin'",
+    "default_bs": "*m-tsi[n]ʔ",
+    "default_oc": "dzin'",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*m-tsi[n]ʔ",
+        "oc": "dzin'",
+        "note": "副詞／動詞：全都、窮盡"
+      },
       {
         "bs": "*tsi[n]ʔ",
         "oc": "tsin'",
         "note": ""
-      },
-      {
-        "bs": "*m-tsi[n]ʔ",
-        "oc": "dzin'",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "燼": {
     "char": "燼",
@@ -21543,22 +21553,22 @@
   },
   "頸": {
     "char": "頸",
-    "default_bs": "*m-[k]eŋ",
-    "default_oc": "geng",
+    "default_bs": "*C.keŋʔ",
+    "default_oc": "keng'",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*C.keŋʔ",
+        "oc": "keng'",
+        "note": "名詞：脖頸"
+      },
       {
         "bs": "*m-[k]eŋ",
         "oc": "geng",
         "note": ""
-      },
-      {
-        "bs": "*[k]eŋʔ",
-        "oc": "keng'",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "剄": {
     "char": "剄",
@@ -22179,22 +22189,22 @@
   },
   "且": {
     "char": "且",
-    "default_bs": "*tsa",
-    "default_oc": "tsa",
-    "is_poyin": false,
+    "default_bs": "*[tsʰ]Aʔ",
+    "default_oc": "tsha'",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*tsa",
-        "oc": "tsa",
-        "note": ""
-      },
       {
         "bs": "*[tsʰ]Aʔ",
         "oc": "tsha'",
-        "note": ""
+        "note": "副詞／連詞：將要、況且"
+      },
+      {
+        "bs": "*tsa",
+        "oc": "tsa",
+        "note": "語氣詞"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "娵": {
     "char": "娵",
@@ -23322,18 +23332,18 @@
   },
   "康": {
     "char": "康",
-    "default_bs": "*[kʰ]ˤaŋ",
-    "default_oc": "khāng",
+    "default_bs": "*k-r̥ˤaŋ",
+    "default_oc": "khrāng",
     "is_poyin": false,
     "variants": [
       {
-        "bs": "*[kʰ]ˤaŋ",
-        "oc": "khāng",
-        "note": ""
-      },
-      {
         "bs": "*k-r̥ˤaŋ",
         "oc": "khrāng",
+        "note": "形容詞：安康、安寧（別於空虛 khāng）"
+      },
+      {
+        "bs": "*[kʰ]ˤaŋ",
+        "oc": "khāng",
         "note": ""
       },
       {
@@ -23342,7 +23352,7 @@
         "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "抗": {
     "char": "抗",
@@ -24412,22 +24422,22 @@
   },
   "闊": {
     "char": "闊",
-    "default_bs": "*[k]ʰˤot",
-    "default_oc": "khōt",
+    "default_bs": "*[k]ʷʰˤat",
+    "default_oc": "kwhāt",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[k]ʷʰˤat",
+        "oc": "kwhāt",
+        "note": "形容詞：寬闊、開闊"
+      },
       {
         "bs": "*[k]ʰˤot",
         "oc": "khōt",
         "note": ""
-      },
-      {
-        "bs": "*[k]ʷʰˤat",
-        "oc": "kwhāt",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "臘": {
     "char": "臘",
@@ -25091,10 +25101,15 @@
   },
   "率": {
     "char": "率",
-    "default_bs": "*[r]ut-s",
-    "default_oc": "ruts",
+    "default_bs": "*s-rut-s",
+    "default_oc": "sruts",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*s-rut-s",
+        "oc": "sruts",
+        "note": "動詞：率領（別於鳥網 ruts）"
+      },
       {
         "bs": "*[r]ut-s",
         "oc": "ruts",
@@ -25106,17 +25121,12 @@
         "note": ""
       },
       {
-        "bs": "*s-rut-s",
-        "oc": "sruts",
-        "note": ""
-      },
-      {
         "bs": "*s-rut",
         "oc": "srut",
         "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "儽": {
     "char": "儽",
@@ -25974,20 +25984,20 @@
     "char": "量",
     "default_bs": "*[r]aŋ",
     "default_oc": "rang",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*[r]aŋ",
         "oc": "rang",
-        "note": ""
+        "note": "動詞：丈量、衡量"
       },
       {
         "bs": "*[r]aŋ-s",
         "oc": "rangs",
-        "note": ""
+        "note": "名詞：度量、容量"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "糧": {
     "char": "糧",
@@ -26781,22 +26791,22 @@
   },
   "魯": {
     "char": "魯",
-    "default_bs": "*[r]ˤaʔ",
-    "default_oc": "rā'",
+    "default_bs": "*r.ŋˤaʔ",
+    "default_oc": "rngā'",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*r.ŋˤaʔ",
+        "oc": "rngā'",
+        "note": "國名：魯國（別於愚魯 rā'）"
+      },
       {
         "bs": "*[r]ˤaʔ",
         "oc": "rā'",
         "note": ""
-      },
-      {
-        "bs": "*r.ŋˤaʔ",
-        "oc": "rngā'",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "櫓": {
     "char": "櫓",
@@ -30179,18 +30189,18 @@
   },
   "能": {
     "char": "能",
-    "default_bs": "*nˤə",
-    "default_oc": "nə̄",
+    "default_bs": "*nˤəŋ",
+    "default_oc": "nə̄ng",
     "is_poyin": false,
     "variants": [
       {
-        "bs": "*nˤə",
-        "oc": "nə̄",
-        "note": ""
+        "bs": "*nˤəŋ",
+        "oc": "nə̄ng",
+        "note": "動詞：能夠（別於熊名 nə̄）"
       },
       {
-        "bs": "*nˤə(ŋ)",
-        "oc": "nə̄ng",
+        "bs": "*nˤə",
+        "oc": "nə̄",
         "note": ""
       },
       {
@@ -30199,7 +30209,7 @@
         "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "麑": {
     "char": "麑",
@@ -30217,22 +30227,22 @@
   },
   "泥": {
     "char": "泥",
-    "default_bs": "*C.nˤ[əj]",
-    "default_oc": "nə̄j",
-    "is_poyin": false,
+    "default_bs": "*nˤər(ʔ)-s",
+    "default_oc": "nə̄rs",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*C.nˤ[əj]",
-        "oc": "nə̄j",
-        "note": ""
-      },
       {
         "bs": "*nˤər(ʔ)-s",
         "oc": "nə̄rs",
-        "note": ""
+        "note": "動詞：拘泥、執泥"
+      },
+      {
+        "bs": "*C.nˤ[əj]",
+        "oc": "nə̄j",
+        "note": "名詞：泥土"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "臡": {
     "char": "臡",
@@ -30250,10 +30260,15 @@
   },
   "尼": {
     "char": "尼",
-    "default_bs": "*nˤərʔ",
-    "default_oc": "nə̄r'",
+    "default_bs": "*nr[əj]",
+    "default_oc": "nrəj",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*nr[əj]",
+        "oc": "nrəj",
+        "note": "人名：仲尼"
+      },
       {
         "bs": "*nˤərʔ",
         "oc": "nə̄r'",
@@ -30263,14 +30278,9 @@
         "bs": "*nˤərʔ-s",
         "oc": "nə̄rs",
         "note": ""
-      },
-      {
-        "bs": "*nr[əj]",
-        "oc": "nrəj",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "倪": {
     "char": "倪",
@@ -31784,22 +31794,22 @@
   },
   "平": {
     "char": "平",
-    "default_bs": "*[b]en",
-    "default_oc": "ben",
+    "default_bs": "*breŋ",
+    "default_oc": "breng",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*breŋ",
+        "oc": "breng",
+        "note": "形容詞／動詞：平坦、公平（別於 ben）"
+      },
       {
         "bs": "*[b]en",
         "oc": "ben",
         "note": ""
-      },
-      {
-        "bs": "*breŋ",
-        "oc": "breng",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "片": {
     "char": "片",
@@ -34017,22 +34027,22 @@
   },
   "請": {
     "char": "請",
-    "default_bs": "*m-tsʰeŋ",
-    "default_oc": "dzeng",
+    "default_bs": "*[tsʰ]eŋʔ",
+    "default_oc": "tsheng'",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[tsʰ]eŋʔ",
+        "oc": "tsheng'",
+        "note": "動詞：請求、請問"
+      },
       {
         "bs": "*m-tsʰeŋ",
         "oc": "dzeng",
         "note": ""
-      },
-      {
-        "bs": "*[tsʰ]eŋʔ",
-        "oc": "tsheng'",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "謦": {
     "char": "謦",
@@ -34528,20 +34538,20 @@
     "char": "去",
     "default_bs": "*[k]ʰ(r)ap-s",
     "default_oc": "khraps",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*[k]ʰ(r)ap-s",
         "oc": "khraps",
-        "note": "動詞：離去"
+        "note": "動詞：離開"
       },
       {
         "bs": "*[kʰ](r)aʔ",
         "oc": "khra'",
-        "note": ""
+        "note": "動詞：除去、去除"
       }
     ],
-    "source": "override"
+    "source": "poyin-curated"
   },
   "闃": {
     "char": "闃",
@@ -35940,22 +35950,22 @@
   },
   "喪": {
     "char": "喪",
-    "default_bs": "*s-mˤaŋ",
-    "default_oc": "smāng",
-    "is_poyin": false,
+    "default_bs": "*s-mˤaŋ-s",
+    "default_oc": "smāngs",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*s-mˤaŋ",
-        "oc": "smāng",
-        "note": ""
-      },
       {
         "bs": "*s-mˤaŋ-s",
         "oc": "smāngs",
-        "note": ""
+        "note": "動詞：喪失、亡失"
+      },
+      {
+        "bs": "*s-mˤaŋ",
+        "oc": "smāng",
+        "note": "名詞：喪事、居喪"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "顙": {
     "char": "顙",
@@ -36348,22 +36358,22 @@
   },
   "壇": {
     "char": "壇",
-    "default_bs": "*[d]anʔ",
-    "default_oc": "dan'",
+    "default_bs": "*[d]ˤan",
+    "default_oc": "dān",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[d]ˤan",
+        "oc": "dān",
+        "note": "名詞：祭壇（別於 dan'）"
+      },
       {
         "bs": "*[d]anʔ",
         "oc": "dan'",
         "note": ""
-      },
-      {
-        "bs": "*[d]ˤan",
-        "oc": "dān",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "善": {
     "char": "善",
@@ -36677,22 +36687,22 @@
   },
   "召": {
     "char": "召",
-    "default_bs": "*[d]awʔ",
-    "default_oc": "daw'",
+    "default_bs": "*[d]raw-s",
+    "default_oc": "draws",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[d]raw-s",
+        "oc": "draws",
+        "note": "動詞：召喚（別於地名 daw'）"
+      },
       {
         "bs": "*[d]awʔ",
         "oc": "daw'",
         "note": ""
-      },
-      {
-        "bs": "*[d]raw-s",
-        "oc": "draws",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "邵": {
     "char": "邵",
@@ -36818,22 +36828,22 @@
   },
   "舍": {
     "char": "舍",
-    "default_bs": "*l̥Aʔ",
-    "default_oc": "hla'",
-    "is_poyin": false,
+    "default_bs": "*[l̥]Ak-s",
+    "default_oc": "hlaks",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*l̥Aʔ",
-        "oc": "hla'",
-        "note": ""
-      },
       {
         "bs": "*[l̥]Ak-s",
         "oc": "hlaks",
-        "note": ""
+        "note": "名詞：館舍、屋舍"
+      },
+      {
+        "bs": "*l̥Aʔ",
+        "oc": "hla'",
+        "note": "動詞：捨棄、放下"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "捨": {
     "char": "捨",
@@ -38926,22 +38936,22 @@
   },
   "樹": {
     "char": "樹",
-    "default_bs": "*m-toʔ",
-    "default_oc": "do'",
-    "is_poyin": false,
+    "default_bs": "*m-toʔ-s",
+    "default_oc": "dos",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*m-toʔ",
-        "oc": "do'",
-        "note": ""
-      },
       {
         "bs": "*m-toʔ-s",
         "oc": "dos",
-        "note": ""
+        "note": "名詞：樹木"
+      },
+      {
+        "bs": "*m-toʔ",
+        "oc": "do'",
+        "note": "動詞：種植、樹立"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "尌": {
     "char": "尌",
@@ -41649,20 +41659,20 @@
     "char": "聽",
     "default_bs": "*l̥ˤeŋ",
     "default_oc": "hlēng",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*l̥ˤeŋ",
         "oc": "hlēng",
-        "note": ""
+        "note": "動詞：聽聞"
       },
       {
         "bs": "*l̥ˤeŋ-s",
         "oc": "hlēngs",
-        "note": ""
+        "note": "動詞：聽從、聽政"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "汀": {
     "char": "汀",
@@ -43183,22 +43193,22 @@
   },
   "魏": {
     "char": "魏",
-    "default_bs": "*N-qʰuj",
-    "default_oc": "Guj",
+    "default_bs": "*N-qʰuj-s",
+    "default_oc": "Gujs",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*N-qʰuj-s",
+        "oc": "Gujs",
+        "note": "國名：魏國"
+      },
       {
         "bs": "*N-qʰuj",
         "oc": "Guj",
         "note": ""
-      },
-      {
-        "bs": "*N-qʰuj-s",
-        "oc": "Gujs",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "嵬": {
     "char": "嵬",
@@ -43492,17 +43502,22 @@
   },
   "衛": {
     "char": "衛",
-    "default_bs": "*[ɢ]ʷ(r)a[t]-s",
-    "default_oc": "Gwrats",
+    "default_bs": "*[ɢ]ʷat-s",
+    "default_oc": "Gwats",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[ɢ]ʷat-s",
+        "oc": "Gwats",
+        "note": "國名：衛國"
+      },
       {
         "bs": "*[ɢ]ʷ(r)a[t]-s",
         "oc": "Gwrats",
         "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "位": {
     "char": "位",
@@ -43906,20 +43921,20 @@
     "char": "無",
     "default_bs": "*ma",
     "default_oc": "ma",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*ma",
         "oc": "ma",
-        "note": "動詞／副詞：無有"
+        "note": "動詞：沒有"
       },
       {
         "bs": "*mo",
         "oc": "mo",
-        "note": ""
+        "note": "禁止副詞：不要、勿（通毋）"
       }
     ],
-    "source": "override"
+    "source": "poyin-curated"
   },
   "无": {
     "char": "无",
@@ -45662,22 +45677,22 @@
   },
   "獻": {
     "char": "獻",
-    "default_bs": "*s-ŋˤar",
-    "default_oc": "sngār",
+    "default_bs": "*ŋ̊ar-s",
+    "default_oc": "hngars",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*ŋ̊ar-s",
+        "oc": "hngars",
+        "note": "動詞：進獻、呈獻（別於濾酒 sngār）"
+      },
       {
         "bs": "*s-ŋˤar",
         "oc": "sngār",
         "note": ""
-      },
-      {
-        "bs": "*ŋ̊ar-s",
-        "oc": "hngars",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "霰": {
     "char": "霰",
@@ -45749,20 +45764,20 @@
     "char": "相",
     "default_bs": "*[s]aŋ",
     "default_oc": "sang",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*[s]aŋ",
         "oc": "sang",
-        "note": ""
+        "note": "副詞：互相"
       },
       {
         "bs": "*[s]aŋ-s",
         "oc": "sangs",
-        "note": ""
+        "note": "動詞／名詞：輔助、相貌、相國"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "襄": {
     "char": "襄",
@@ -48568,22 +48583,22 @@
   },
   "殷": {
     "char": "殷",
-    "default_bs": "*ʔˤrə[r]",
-    "default_oc": "'rə̄r",
+    "default_bs": "*ʔər",
+    "default_oc": "'ər",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*ʔər",
+        "oc": "'ər",
+        "note": "朝代名：殷商（別於暗紅 'rə̄r）"
+      },
       {
         "bs": "*ʔˤrə[r]",
         "oc": "'rə̄r",
         "note": ""
-      },
-      {
-        "bs": "*ʔə[r]",
-        "oc": "'ər",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "烟": {
     "char": "烟",
@@ -49477,22 +49492,22 @@
   },
   "養": {
     "char": "養",
-    "default_bs": "*[ɢ](r)aŋʔ",
-    "default_oc": "Grang'",
+    "default_bs": "*[ɢ]aŋʔ",
+    "default_oc": "Gang'",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[ɢ]aŋʔ",
+        "oc": "Gang'",
+        "note": "動詞：奉養、養育（別於思念 Grang'）"
+      },
       {
         "bs": "*[ɢ](r)aŋʔ",
         "oc": "Grang'",
         "note": ""
-      },
-      {
-        "bs": "*[ɢ]aŋʔ",
-        "oc": "Gang'",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "羕": {
     "char": "羕",
@@ -49734,22 +49749,22 @@
   },
   "約": {
     "char": "約",
-    "default_bs": "*[q]ewk-s",
-    "default_oc": "qewks",
+    "default_bs": "*[q](r)ewk",
+    "default_oc": "qrewk",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[q](r)ewk",
+        "oc": "qrewk",
+        "note": "動詞／形容詞：約束、簡約"
+      },
       {
         "bs": "*[q]ewk-s",
         "oc": "qewks",
         "note": ""
-      },
-      {
-        "bs": "*[q](r)ewk",
-        "oc": "qrewk",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "藥": {
     "char": "藥",
@@ -51148,20 +51163,20 @@
     "char": "易",
     "default_bs": "*lek-s",
     "default_oc": "leks",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*lek-s",
         "oc": "leks",
-        "note": "形容詞：容易（變易讀 lek）"
+        "note": "形容詞：容易"
       },
       {
         "bs": "*lek",
         "oc": "lek",
-        "note": ""
+        "note": "動詞：改變、交換"
       }
     ],
-    "source": "override"
+    "source": "poyin-curated"
   },
   "勩": {
     "char": "勩",
@@ -53214,22 +53229,22 @@
   },
   "御": {
     "char": "御",
-    "default_bs": "*m-[qʰ](r)aʔ",
-    "default_oc": "Gra'",
+    "default_bs": "*[ŋ](r)a-s",
+    "default_oc": "ngras",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[ŋ](r)a-s",
+        "oc": "ngras",
+        "note": "動詞／官名：駕馭、統御、右御"
+      },
       {
         "bs": "*m-[qʰ](r)aʔ",
         "oc": "Gra'",
         "note": ""
-      },
-      {
-        "bs": "*[ŋ](r)a-s",
-        "oc": "ngras",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "禦": {
     "char": "禦",
@@ -55887,22 +55902,22 @@
   },
   "輒": {
     "char": "輒",
-    "default_bs": "*t-nˤep",
-    "default_oc": "tnēp",
+    "default_bs": "*[t]rep",
+    "default_oc": "trep",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*[t]rep",
+        "oc": "trep",
+        "note": "副詞：立即、每每（別於 tnēp）"
+      },
       {
         "bs": "*t-nˤep",
         "oc": "tnēp",
         "note": ""
-      },
-      {
-        "bs": "*[t]rep",
-        "oc": "trep",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "乇": {
     "char": "乇",
@@ -57309,22 +57324,22 @@
   },
   "質": {
     "char": "質",
-    "default_bs": "*[t]<r>ip-s",
-    "default_oc": "trips",
+    "default_bs": "*t-lit",
+    "default_oc": "tlit",
     "is_poyin": false,
     "variants": [
+      {
+        "bs": "*t-lit",
+        "oc": "tlit",
+        "note": "名詞：質地、本質（別於人質 trips）"
+      },
       {
         "bs": "*[t]<r>ip-s",
         "oc": "trips",
         "note": ""
-      },
-      {
-        "bs": "*t-lit",
-        "oc": "tlit",
-        "note": ""
       }
     ],
-    "source": "BS2014"
+    "source": "override"
   },
   "致": {
     "char": "致",
@@ -57681,20 +57696,20 @@
     "char": "種",
     "default_bs": "*k.toŋʔ",
     "default_oc": "ktong'",
-    "is_poyin": false,
+    "is_poyin": true,
     "variants": [
       {
         "bs": "*k.toŋʔ",
         "oc": "ktong'",
-        "note": ""
+        "note": "名詞：種子"
       },
       {
         "bs": "*(mə-)toŋʔ-s",
         "oc": "tongs",
-        "note": ""
+        "note": "動詞：種植"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "腫": {
     "char": "腫",
@@ -59372,22 +59387,22 @@
   },
   "卒": {
     "char": "卒",
-    "default_bs": "*[ts]ut",
-    "default_oc": "tsut",
-    "is_poyin": false,
+    "default_bs": "*[ts]ˤut",
+    "default_oc": "tsūt",
+    "is_poyin": true,
     "variants": [
-      {
-        "bs": "*[ts]ut",
-        "oc": "tsut",
-        "note": ""
-      },
       {
         "bs": "*[ts]ˤut",
         "oc": "tsūt",
-        "note": ""
+        "note": "名詞：士卒、兵卒"
+      },
+      {
+        "bs": "*[ts]ut",
+        "oc": "tsut",
+        "note": "副詞／動詞：終於、終結"
       }
     ],
-    "source": "BS2014"
+    "source": "poyin-curated"
   },
   "阻": {
     "char": "阻",

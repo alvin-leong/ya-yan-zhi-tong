@@ -1,0 +1,711 @@
+{
+  "version": 2,
+  "title": "雅言自通（卷一・新鄭篇）三十課雙軌大綱",
+  "total_chapters": 30,
+  "parts": [
+    {
+      "part": 1,
+      "name": "第一部：虛詞築基與音感浸潤",
+      "chapters": [1, 10],
+      "taper_tier": 1,
+      "ruby_policy": "全字注音（100%）",
+      "allow_xiesheng": false
+    },
+    {
+      "part": 2,
+      "name": "第二部：諧聲入門與先秦寓言",
+      "chapters": [11, 20],
+      "taper_tier": 2,
+      "ruby_policy": "第11–12課全字注音；第13–20課漸減注音",
+      "allow_xiesheng": true
+    },
+    {
+      "part": 3,
+      "name": "第三部：修辭被動與經史詩選",
+      "chapters": [21, 26],
+      "taper_tier": 2,
+      "ruby_policy": "漸減注音（新字首二見、破音、諧聲、韻腳）",
+      "allow_xiesheng": true
+    },
+    {
+      "part": 4,
+      "name": "第四部：原典直讀（未刪改《韓非子》）",
+      "chapters": [27, 30],
+      "taper_tier": 3,
+      "ruby_policy": "極簡注音（罕字、關鍵破音、諧聲、韻腳）",
+      "allow_xiesheng": true
+    }
+  ],
+  "particle_birthdays": [
+    { "id": "ch02_zhi", "label": "之", "birthday": 2, "pattern": "之", "exempt_patterns": [], "description": "領屬「之」（第2課）；賓語「之」（第3課）；主謂間名物化（第16課）；「之子」（第19課）；動詞「往」（第20課）" },
+    { "id": "ch02_hu", "label": "乎", "birthday": 2, "pattern": "乎", "exempt_patterns": [], "description": "句末疑問助詞「乎」" },
+    { "id": "ch02_zai", "label": "哉", "birthday": 2, "pattern": "哉", "exempt_patterns": [], "description": "句末感歎助詞「哉」" },
+    { "id": "ch02_er", "label": "而", "birthday": 2, "pattern": "而", "exempt_patterns": [], "description": "並列、順承連詞「而」" },
+
+    { "id": "ch03_wu", "label": "吾", "birthday": 3, "pattern": "吾", "exempt_patterns": [], "description": "第一人稱代詞「吾」" },
+    { "id": "ch03_wo", "label": "我", "birthday": 3, "pattern": "我", "exempt_patterns": [], "description": "第一人稱代詞「我」" },
+    { "id": "ch03_ru", "label": "汝", "birthday": 3, "pattern": "汝", "exempt_patterns": [], "description": "第二人稱代詞「汝」" },
+    { "id": "ch03_er2", "label": "爾", "birthday": 3, "pattern": "爾", "exempt_patterns": [], "description": "第二人稱代詞「爾」" },
+    { "id": "ch03_ci", "label": "此", "birthday": 3, "pattern": "此", "exempt_patterns": [], "description": "近指代詞「此」（這個）" },
+    { "id": "ch03_shi", "label": "是", "birthday": 3, "pattern": "是", "exempt_patterns": [], "description": "指示代詞「是」（這）或形容詞「對」（非今判斷詞「是」）" },
+    { "id": "ch03_bi", "label": "彼", "birthday": 3, "pattern": "彼", "exempt_patterns": [], "description": "遠指代詞「彼」（那）" },
+    { "id": "ch03_qi", "label": "其", "birthday": 3, "pattern": "其", "exempt_patterns": [], "description": "領屬代詞「其」（第3課）；語氣副詞「其」（第16課）" },
+
+    { "id": "ch04_yi", "label": "矣", "birthday": 4, "pattern": "矣", "exempt_patterns": [], "description": "狀態變化助詞「矣」" },
+    { "id": "ch04_wu_prohib", "label": "勿", "birthday": 4, "pattern": "勿", "exempt_patterns": [], "description": "禁止副詞「勿」（不要）" },
+    { "id": "ch04_wu_prohib2", "label": "毋", "birthday": 4, "pattern": "毋", "exempt_patterns": [], "description": "禁止副詞「毋」（不要）" },
+    { "id": "ch04_he", "label": "何", "birthday": 4, "pattern": "何", "exempt_patterns": [], "description": "疑問代詞「何」（第4課；「何以／何為／何不」第8課；「何自／何其」第16課）" },
+    { "id": "ch04_shei", "label": "誰", "birthday": 4, "pattern": "誰", "exempt_patterns": [], "description": "疑問代詞「誰」" },
+
+    { "id": "ch05_ruo", "label": "若", "birthday": 5, "pattern": "若", "exempt_patterns": [], "description": "假設連詞「若」（如果）" },
+    { "id": "ch05_ze", "label": "則", "birthday": 5, "pattern": "則", "exempt_patterns": [], "description": "條件連詞「則」（就、那麼）" },
+    { "id": "ch05_gu", "label": "故", "birthday": 5, "pattern": "故", "exempt_patterns": ["故意"], "description": "因果連詞「故」（所以、因此；第4課「故意」若出現須加⚠️，且不可作因果連詞）" },
+    { "id": "ch05_yi", "label": "以", "birthday": 5, "pattern": "以", "exempt_patterns": [], "description": "工具介詞「以」（用、拿）；「以……為……」與原因「以」（第17課）" },
+    { "id": "ch05_wei_only", "label": "唯", "birthday": 5, "pattern": "唯", "exempt_patterns": [], "description": "限定副詞「唯」（只、唯有）" },
+
+    { "id": "ch06_fu", "label": "夫", "birthday": 6, "pattern": "夫", "exempt_patterns": [], "description": "發語詞／遠指「夫{ba}」對比男子「夫{pra}」（第6課首授，先前禁用）" },
+    { "id": "ch06_ran", "label": "然", "birthday": 6, "pattern": "然", "exempt_patterns": [], "description": "轉折「然」（但是）與應對「然／不然」（對、這樣）" },
+    { "id": "ch06_sui", "label": "雖", "birthday": 6, "pattern": "雖", "exempt_patterns": [], "description": "讓步連詞「雖」（雖然、即使）" },
+    { "id": "ch06_gu_adv", "label": "固（副詞）", "birthday": 6, "pattern": "固", "exempt_patterns": ["堅固", "城郭固", "固守"], "description": "副詞「固」（本來、確實；別於「堅固」）" },
+    { "id": "ch06_cheng", "label": "誠", "birthday": 6, "pattern": "誠", "exempt_patterns": [], "description": "副詞「誠」（確實、的確）" },
+    { "id": "ch06_feibu", "label": "非不（雙重否定）", "birthday": 6, "pattern": "非不", "exempt_patterns": [], "description": "雙重否定「非不」（Ch1–5禁用；Ch6「非不知禮，多由…」為顯性對比）" },
+
+    { "id": "ch07_ji", "label": "既", "birthday": 7, "pattern": "既", "exempt_patterns": [], "description": "時間副詞「既」（已經、……之後）" },
+    { "id": "ch07_nai", "label": "乃", "birthday": 7, "pattern": "乃", "exempt_patterns": [], "description": "承接副詞「乃」（於是、這才）" },
+    { "id": "ch07_yin", "label": "因", "birthday": 7, "pattern": "因", "exempt_patterns": [], "description": "承接介詞／副詞「因」（乘機、於是、順著）" },
+    { "id": "ch07_sui2", "label": "遂", "birthday": 7, "pattern": "遂", "exempt_patterns": [], "description": "承接副詞「遂」（於是、結果就）" },
+    { "id": "ch07_ji2", "label": "及", "birthday": 7, "pattern": "及", "exempt_patterns": [], "description": "時間介詞「及」（等到、到了……時）" },
+
+    { "id": "ch08_heyi", "label": "何以", "birthday": 8, "pattern": "何以", "exempt_patterns": [], "description": "賓語前置「何以」（用什麼、憑什麼）" },
+    { "id": "ch08_hewei", "label": "何為", "birthday": 8, "pattern": "何為", "exempt_patterns": [], "description": "賓語前置「何為」（做什麼、為何）" },
+    { "id": "ch08_hebu", "label": "何不", "birthday": 8, "pattern": "何不", "exempt_patterns": [], "description": "反問建議「何不」（為什麼不）" },
+    { "id": "ch08_ning", "label": "寧", "birthday": 8, "pattern": "寧", "exempt_patterns": [], "description": "選擇副詞「寧」（寧願、難道）" },
+    { "id": "ch08_wu_mo", "label": "無{mo}", "birthday": 8, "pattern": "無\\{mo\\}", "exempt_patterns": [], "description": "禁止副詞「無{mo}」（不要，通「毋」）" },
+    { "id": "ch08_fan", "label": "反", "birthday": 8, "pattern": "反", "exempt_patterns": [], "description": "動詞「反」（返回）；副詞「反而」（第14課）" },
+
+    { "id": "ch09_zhe", "label": "者", "birthday": 9, "pattern": "者", "exempt_patterns": [], "description": "名物化助詞「者」（……的人／事物）" },
+    { "id": "ch09_suo", "label": "所", "birthday": 9, "pattern": "所", "exempt_patterns": [], "description": "名物化代詞「所」（所 V 之物）" },
+    { "id": "ch09_fu_again", "label": "復", "birthday": 9, "pattern": "復", "exempt_patterns": [], "description": "「復」（bruk 返回／bruks 再、又）" },
+    { "id": "ch09_fang", "label": "方", "birthday": 9, "pattern": "方", "exempt_patterns": ["四方", "遠方", "東方", "西方", "南方", "北方", "他方", "地方", "方形"], "description": "時間副詞「方」（正在）" },
+    { "id": "ch09_jiang", "label": "將", "birthday": 9, "pattern": "將", "exempt_patterns": [], "description": "時間副詞「將」（將要）" },
+
+    { "id": "ch10_suoyi", "label": "所以", "birthday": 10, "pattern": "所以", "exempt_patterns": [], "description": "「所以」（……的原因／憑藉，非現代「因此」）" },
+    { "id": "ch10_shiyi", "label": "是以", "birthday": 10, "pattern": "是以", "exempt_patterns": [], "description": "「是以」（因此，相當於現代「所以」）" },
+    { "id": "ch10_wei", "label": "為", "birthday": 10, "pattern": "為", "exempt_patterns": ["何為"], "description": "動詞／介詞「為」（Gwraj 做、成為；Gwrajs 為了）" },
+    { "id": "ch10_you", "label": "猶", "birthday": 10, "pattern": "猶", "exempt_patterns": [], "description": "副詞「猶」（仍然；好像）" },
+    { "id": "ch10_tu", "label": "徒", "birthday": 10, "pattern": "徒", "exempt_patterns": [], "description": "副詞「徒」（只是、白白）" },
+    { "id": "ch10_bing_ju", "label": "並／俱", "birthday": 10, "pattern": "[並俱]", "exempt_patterns": [], "description": "副詞「並／俱」（一同、都）" },
+
+    { "id": "ch11_huo", "label": "或", "birthday": 11, "pattern": "或", "exempt_patterns": [], "description": "不定代詞「或」（有人、有的，非「或者」）" },
+    { "id": "ch11_mo", "label": "莫", "birthday": 11, "pattern": "莫", "exempt_patterns": [], "description": "否定無定代詞「莫」（沒有人）" },
+    { "id": "ch11_fu_neg", "label": "弗", "birthday": 11, "pattern": "弗", "exempt_patterns": [], "description": "融合否定詞「弗」（put = 不＋之）" },
+
+    { "id": "ch12_er_final", "label": "耳", "birthday": 12, "pattern": "耳", "exempt_patterns": ["以耳", "耳聽", "雙耳", "耳聞"], "description": "句末限制語氣詞「耳」（罷了、而已，非耳朵）" },
+    { "id": "ch12_eryi", "label": "而已", "birthday": 12, "pattern": "而已", "exempt_patterns": [], "description": "「而已」（「耳」之來源）" },
+    { "id": "ch12_yan", "label": "焉", "birthday": 12, "pattern": "焉", "exempt_patterns": [], "description": "兼詞／語氣詞「焉」（於此、於是）" },
+    { "id": "ch12_an_interr", "label": "安（疑問）", "birthday": 12, "pattern": "安(?:能|得|在|可|知|有|敢|足|肯)", "exempt_patterns": [], "description": "疑問副詞「安」（怎麼、哪裡，非平安）" },
+
+    { "id": "ch13_wei_notyet", "label": "未", "birthday": 13, "pattern": "未", "exempt_patterns": [], "description": "否定副詞「未」（尚未、還沒有）" },
+    { "id": "ch14_qie", "label": "且", "birthday": 14, "pattern": "且", "exempt_patterns": [], "description": "連詞「且」（況且、而且；第22課「將要」）" },
+    { "id": "ch15_shi_caus", "label": "使", "birthday": 15, "pattern": "使", "exempt_patterns": [], "description": "使令兼語動詞「使」（讓、派遣）" },
+    { "id": "ch15_ling_caus", "label": "令", "birthday": 15, "pattern": "令", "exempt_patterns": ["命令", "家令", "法令", "禁令"], "description": "使令兼語動詞「令」（讓、命令）" },
+    { "id": "ch15_chang", "label": "嘗", "birthday": 15, "pattern": "嘗", "exempt_patterns": [], "description": "副詞「嘗」（曾經）" },
+    { "id": "ch15_du", "label": "獨", "birthday": 15, "pattern": "獨", "exempt_patterns": [], "description": "副詞「獨」（只、單單）" },
+    { "id": "ch15_kewei", "label": "可謂", "birthday": 15, "pattern": "可謂", "exempt_patterns": [], "description": "評斷固定式「可謂」（可以說是）" },
+    { "id": "ch16_hezi", "label": "何自", "birthday": 16, "pattern": "何自", "exempt_patterns": [], "description": "疑問前置「何自」（從哪裡）" },
+    { "id": "ch16_heqi", "label": "何其", "birthday": 16, "pattern": "何其", "exempt_patterns": [], "description": "感歎句「何其……也」（多麼……啊）" },
+    { "id": "ch17_yiwei", "label": "以為／以…為…", "birthday": 17, "pattern": "以(?:為|[^。！？，；]{1,6}為)", "exempt_patterns": ["所以", "是以", "何以為"], "description": "「以為／以 X 為 Y」（認為、把……當作）" },
+    { "id": "ch18_zhe_adv", "label": "輒", "birthday": 18, "pattern": "輒", "exempt_patterns": [], "description": "副詞「輒」（立即、往往）" },
+    { "id": "ch19_suowei", "label": "所謂", "birthday": 19, "pattern": "所謂", "exempt_patterns": [], "description": "框式結構「所謂」" },
+    { "id": "ch20_gai", "label": "蓋", "birthday": 20, "pattern": "蓋", "exempt_patterns": [], "description": "發語／因果詞「蓋」（大概、因為）" },
+    { "id": "ch20_gou", "label": "苟", "birthday": 20, "pattern": "苟", "exempt_patterns": [], "description": "假設連詞「苟」（如果）" },
+    { "id": "ch20_si", "label": "斯", "birthday": 20, "pattern": "斯", "exempt_patterns": [], "description": "承接詞「斯」（就、於是）" },
+    { "id": "ch20_shi_go", "label": "適", "birthday": 20, "pattern": "適", "exempt_patterns": [], "description": "「適」（剛巧、前往、適合）" },
+    { "id": "ch20_xran", "label": "X然（狀態詞尾）", "birthday": 20, "pattern": "[喧恍偶居果忽默悄慨喟欣悵淡寂茫勃赫煥]然", "exempt_patterns": [], "description": "狀態描寫詞尾「X然」（第20課起漸入；不含不然／誠然／亦然／雖然）" },
+    { "id": "ch21_ranze", "label": "然則", "birthday": 21, "pattern": "然則", "exempt_patterns": [], "description": "推論連詞「然則」（既然如此，那麼）" },
+    { "id": "ch22_kuang", "label": "況", "birthday": 22, "pattern": "況", "exempt_patterns": [], "description": "遞進反詰「況……乎」（何況……呢）" },
+    { "id": "ch23_fan_all", "label": "凡", "birthday": 23, "pattern": "凡", "exempt_patterns": [], "description": "總括詞「凡……者」（凡是……的）" },
+    { "id": "ch24_weisuopass", "label": "為…所", "birthday": 24, "pattern": "為[^。！？，；]{1,8}所", "exempt_patterns": [], "description": "被動句「為 X 所 V」" },
+    { "id": "ch24_xi", "label": "奚", "birthday": 24, "pattern": "奚", "exempt_patterns": [], "description": "疑問代詞「奚」（什麼、為什麼）" },
+    { "id": "ch24_shu", "label": "孰", "birthday": 24, "pattern": "孰", "exempt_patterns": [], "description": "疑問代詞「孰」（誰、哪一個）" },
+    { "id": "ch25_qi_rhet", "label": "豈", "birthday": 25, "pattern": "豈", "exempt_patterns": [], "description": "反詰副詞「豈」（難道）" },
+    { "id": "ch25_ranhou", "label": "然後", "birthday": 25, "pattern": "然後", "exempt_patterns": [], "description": "承接連詞「然後」（那樣之後才）" },
+    { "id": "ch26_ruofu", "label": "若夫", "birthday": 26, "pattern": "若夫", "exempt_patterns": [], "description": "轉提話題「若夫」（至於）" },
+    { "id": "ch26_qiefu", "label": "且夫", "birthday": 26, "pattern": "且夫", "exempt_patterns": [], "description": "遞進發語「且夫」（況且、再說）" },
+    { "id": "ch26_yuan", "label": "爰", "birthday": 26, "pattern": "爰", "exempt_patterns": [], "description": "連詞「爰」（於是、就在那裡）" },
+    { "id": "ch27_wuchai", "label": "吾儕", "birthday": 27, "pattern": "吾儕", "exempt_patterns": [], "description": "古雅自稱「吾儕」（我們這輩人）" },
+    { "id": "ban_yuanlai", "label": "原來（白話詞）", "birthday": 99, "pattern": "原來", "exempt_patterns": [], "description": "現代白話「原來」（全書禁用）" }
+  ],
+  "chapters": [
+    {
+      "chapter": 1,
+      "wave": 1,
+      "title": "第一課　天下與七國",
+      "part": 1,
+      "taper_tier": 1,
+      "char_range": [480, 780],
+      "allow_xiesheng": false,
+      "svg": "images/ch01_seven_states_ding.svg",
+      "required_patterns": [
+        { "label": "判斷句「也」", "regex": "也[。！]", "min_count": 10 },
+        { "label": "否定判斷「非」", "regex": "非", "min_count": 6 },
+        { "label": "存在「有」", "regex": "有", "min_count": 6 },
+        { "label": "存在否定「無」", "regex": "無", "min_count": 4 },
+        { "label": "方位「在／於」", "regex": "[在於]", "min_count": 10 },
+        { "label": "「亦」", "regex": "亦", "min_count": 5 },
+        { "label": "「皆」", "regex": "皆", "min_count": 4 }
+      ],
+      "required_false_friends": ["河", "江", "野"]
+    },
+    {
+      "chapter": 2,
+      "wave": 1,
+      "title": "第二課　新鄭公孫氏",
+      "part": 1,
+      "taper_tier": 1,
+      "char_range": [480, 780],
+      "allow_xiesheng": false,
+      "svg": "images/ch02_tang_shi.svg",
+      "required_patterns": [
+        { "label": "領屬「之」", "regex": "之", "min_count": 10 },
+        { "label": "疑問「乎」", "regex": "乎", "min_count": 6 },
+        { "label": "感歎「哉」", "regex": "哉", "min_count": 4 },
+        { "label": "並列順承「而」", "regex": "而", "min_count": 6 }
+      ],
+      "required_false_friends": ["室", "書", "兵"]
+    },
+    {
+      "chapter": 3,
+      "wave": 1,
+      "title": "第三課　我與汝、此與彼",
+      "part": 1,
+      "taper_tier": 1,
+      "char_range": [480, 780],
+      "allow_xiesheng": false,
+      "svg": "images/ch03_family_dialogue.svg",
+      "required_patterns": [
+        { "label": "「吾／我」", "regex": "[吾我]", "min_count": 10 },
+        { "label": "「汝／爾」", "regex": "[汝爾]", "min_count": 8 },
+        { "label": "「此」", "regex": "此", "min_count": 6 },
+        { "label": "「是」（這／對）", "regex": "是", "min_count": 6 },
+        { "label": "「彼」", "regex": "彼", "min_count": 6 },
+        { "label": "領屬「其」", "regex": "其", "min_count": 6 },
+        { "label": "賓語「之」", "regex": "之[。！，？；]", "min_count": 5 }
+      ],
+      "required_false_friends": ["大人", "是", "聞", "對"]
+    },
+    {
+      "chapter": 4,
+      "wave": 1,
+      "title": "第四課　陶盆折矣！",
+      "part": 1,
+      "taper_tier": 1,
+      "char_range": [480, 780],
+      "allow_xiesheng": false,
+      "svg": "images/ch04_taopen_kuzhi.svg",
+      "required_patterns": [
+        { "label": "變化「矣」", "regex": "矣", "min_count": 8 },
+        { "label": "禁止「勿／毋」", "regex": "[勿毋]", "min_count": 5 },
+        { "label": "疑問「何／誰」", "regex": "[何誰]", "min_count": 5 },
+        { "label": "清濁「折」", "regex": "折", "min_count": 6 },
+        { "label": "清濁「敗」", "regex": "敗", "min_count": 4 },
+        { "label": "清濁「別」", "regex": "別", "min_count": 4 }
+      ],
+      "required_false_friends": ["疾走", "去", "實", "故意"]
+    },
+    {
+      "chapter": 5,
+      "wave": 1,
+      "title": "第五課　王天下與好惡",
+      "part": 1,
+      "taper_tier": 1,
+      "char_range": [480, 780],
+      "allow_xiesheng": false,
+      "svg": "images/ch05_city_wall_rope.svg",
+      "required_patterns": [
+        { "label": "條件「若」", "regex": "若", "min_count": 5 },
+        { "label": "承接「則」", "regex": "則", "min_count": 5 },
+        { "label": "因果「故」", "regex": "故", "min_count": 5 },
+        { "label": "工具「以」", "regex": "以", "min_count": 8 },
+        { "label": "限定「唯」", "regex": "唯", "min_count": 5 },
+        { "label": "「王」兩讀", "regex": "王", "min_count": 6 },
+        { "label": "「好」兩讀", "regex": "好", "min_count": 6 },
+        { "label": "「惡」兩讀", "regex": "惡", "min_count": 6 },
+        { "label": "「度」兩讀", "regex": "度", "min_count": 6 }
+      ],
+      "required_false_friends": ["情", "師", "格", "足"]
+    },
+    {
+      "chapter": 6,
+      "wave": 1,
+      "title": "第六課　夫與然：辯論之始",
+      "part": 1,
+      "taper_tier": 1,
+      "char_range": [580, 920],
+      "allow_xiesheng": false,
+      "svg": "images/ch06_hall_debate.svg",
+      "required_patterns": [
+        { "label": "發語／遠指「夫{ba}」", "regex": "夫\\{ba\\}", "min_count": 5 },
+        { "label": "男子「夫{pra}」", "regex": "夫\\{pra\\}", "min_count": 2 },
+        { "label": "「然」（轉折＋應對）", "regex": "然", "min_count": 10 },
+        { "label": "「雖」", "regex": "雖", "min_count": 5 },
+        { "label": "「固」", "regex": "固", "min_count": 5 },
+        { "label": "「誠」", "regex": "誠", "min_count": 5 },
+        { "label": "「治」兩讀", "regex": "治", "min_count": 5 },
+        { "label": "「過」兩讀", "regex": "過", "min_count": 5 },
+        { "label": "「分」兩讀", "regex": "分", "min_count": 5 }
+      ],
+      "required_false_friends": ["夫", "然", "固", "辨"]
+    },
+    {
+      "chapter": 7,
+      "wave": 2,
+      "title": "第七課　西市買盆履",
+      "part": 1,
+      "taper_tier": 1,
+      "char_range": [580, 920],
+      "allow_xiesheng": false,
+      "svg": "images/ch07_xishi_taopen.svg",
+      "required_patterns": [
+        { "label": "既", "regex": "既", "min_count": 4 },
+        { "label": "乃", "regex": "乃", "min_count": 5 },
+        { "label": "因", "regex": "因", "min_count": 4 },
+        { "label": "遂", "regex": "遂", "min_count": 4 },
+        { "label": "及", "regex": "及", "min_count": 4 },
+        { "label": "買", "regex": "買", "min_count": 5 },
+        { "label": "賣", "regex": "賣", "min_count": 4 },
+        { "label": "賈", "regex": "賈", "min_count": 5 },
+        { "label": "坐", "regex": "坐", "min_count": 3 }
+      ],
+      "required_false_friends": ["賈", "坐", "直", "信"]
+    },
+    {
+      "chapter": 8,
+      "wave": 2,
+      "title": "第八課　鄭人買履",
+      "part": 1,
+      "taper_tier": 1,
+      "char_range": [580, 920],
+      "allow_xiesheng": false,
+      "svg": "images/ch03_lv_duchi.svg",
+      "required_patterns": [
+        { "label": "何以", "regex": "何以", "min_count": 3 },
+        { "label": "何為", "regex": "何為", "min_count": 2 },
+        { "label": "何不", "regex": "何不", "min_count": 3 },
+        { "label": "寧", "regex": "寧", "min_count": 4 },
+        { "label": "無{mo}", "regex": "無\\{mo\\}", "min_count": 2 },
+        { "label": "反", "regex": "反", "min_count": 6 },
+        { "label": "度", "regex": "度", "min_count": 8 }
+      ],
+      "required_false_friends": ["履", "操", "罷", "反", "哂"]
+    },
+    {
+      "chapter": 9,
+      "wave": 2,
+      "title": "第九課　巡野與守株",
+      "part": 1,
+      "taper_tier": 1,
+      "char_range": [580, 920],
+      "allow_xiesheng": false,
+      "svg": "images/ch04_lei_zhu_tu.svg",
+      "required_patterns": [
+        { "label": "者", "regex": "者", "min_count": 6 },
+        { "label": "所", "regex": "所", "min_count": 5 },
+        { "label": "復", "regex": "復", "min_count": 5 },
+        { "label": "方", "regex": "方", "min_count": 4 },
+        { "label": "將", "regex": "將", "min_count": 4 },
+        { "label": "株", "regex": "株", "min_count": 6 },
+        { "label": "兔", "regex": "兔", "min_count": 5 }
+      ],
+      "required_false_friends": ["株", "釋", "荷", "勸", "榮"]
+    },
+    {
+      "chapter": 10,
+      "wave": 2,
+      "title": "第十課　所以與是以",
+      "part": 1,
+      "taper_tier": 1,
+      "char_range": [580, 920],
+      "allow_xiesheng": false,
+      "svg": "images/ch10_suoyi_shiyi.svg",
+      "required_patterns": [
+        { "label": "所以", "regex": "所以", "min_count": 5 },
+        { "label": "是以", "regex": "是以", "min_count": 5 },
+        { "label": "為", "regex": "為", "min_count": 6 },
+        { "label": "猶", "regex": "猶", "min_count": 4 },
+        { "label": "徒", "regex": "徒", "min_count": 4 },
+        { "label": "並／俱", "regex": "[並俱]", "min_count": 3 },
+        { "label": "不亦", "regex": "不亦", "min_count": 2 }
+      ],
+      "required_false_friends": ["所以", "是以", "徒", "替"]
+    },
+    {
+      "chapter": 11,
+      "wave": 2,
+      "title": "第十一課　百工與矛盾",
+      "part": 2,
+      "taper_tier": 1,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch05_mao_dun.svg",
+      "required_patterns": [
+        { "label": "或", "regex": "或", "min_count": 5 },
+        { "label": "莫", "regex": "莫", "min_count": 5 },
+        { "label": "弗", "regex": "弗", "min_count": 5 },
+        { "label": "莫之", "regex": "莫之", "min_count": 2 },
+        { "label": "譽", "regex": "譽", "min_count": 5 },
+        { "label": "應", "regex": "應", "min_count": 4 },
+        { "label": "矛", "regex": "矛", "min_count": 5 },
+        { "label": "盾", "regex": "盾", "min_count": 5 }
+      ],
+      "required_false_friends": ["或", "弗", "譽", "陷", "當", "有司"]
+    },
+    {
+      "chapter": 12,
+      "wave": 2,
+      "title": "第十二課　耳與焉：語氣之妙",
+      "part": 2,
+      "taper_tier": 1,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch12_baigong_gugou.svg",
+      "required_patterns": [
+        { "label": "而已", "regex": "而已", "min_count": 3 },
+        { "label": "耳", "regex": "耳", "min_count": 5 },
+        { "label": "焉", "regex": "焉", "min_count": 6 },
+        { "label": "安（疑問）", "regex": "安(?:能|得|在|可|知|有|敢|足|肯)", "min_count": 4 },
+        { "label": "數", "regex": "數", "min_count": 4 },
+        { "label": "良久", "regex": "良久", "min_count": 2 }
+      ],
+      "required_false_friends": ["耳", "焉", "安", "數", "息"]
+    },
+    {
+      "chapter": 13,
+      "wave": 3,
+      "title": "第十三課　寒雨得疾與使動",
+      "part": 2,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch06_tangyu_zhenshi.svg",
+      "required_patterns": [
+        { "label": "未", "regex": "未", "min_count": 5 },
+        { "label": "湯", "regex": "湯", "min_count": 4 },
+        { "label": "疾", "regex": "疾", "min_count": 5 },
+        { "label": "愈", "regex": "愈", "min_count": 3 },
+        { "label": "卻", "regex": "卻", "min_count": 3 }
+      ],
+      "required_false_friends": ["湯", "疾", "戰", "卻", "愈"]
+    },
+    {
+      "chapter": 14,
+      "wave": 3,
+      "title": "第十四課　扁鵲見蔡桓公",
+      "part": 2,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch06_tangyu_zhenshi.svg",
+      "required_patterns": [
+        { "label": "且", "regex": "且", "min_count": 4 },
+        { "label": "居", "regex": "居", "min_count": 4 },
+        { "label": "益", "regex": "益", "min_count": 3 },
+        { "label": "果", "regex": "果", "min_count": 2 },
+        { "label": "腠理", "regex": "腠理", "min_count": 2 },
+        { "label": "疾", "regex": "疾", "min_count": 5 },
+        { "label": "醫", "regex": "醫", "min_count": 3 }
+      ],
+      "required_false_friends": ["居", "索", "益", "果", "腠理"]
+    },
+    {
+      "chapter": 15,
+      "wave": 3,
+      "title": "第十五課　買櫝還珠",
+      "part": 2,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch07_du_zhu.svg",
+      "required_patterns": [
+        { "label": "使", "regex": "使", "min_count": 4 },
+        { "label": "令", "regex": "令", "min_count": 3 },
+        { "label": "嘗", "regex": "嘗", "min_count": 3 },
+        { "label": "獨", "regex": "獨", "min_count": 3 },
+        { "label": "櫝", "regex": "櫝", "min_count": 5 },
+        { "label": "珠", "regex": "珠", "min_count": 5 },
+        { "label": "鬻", "regex": "鬻", "min_count": 2 }
+      ],
+      "required_false_friends": ["玫瑰", "櫝", "鬻", "延", "工"]
+    },
+    {
+      "chapter": 16,
+      "wave": 3,
+      "title": "第十六課　宋人酤酒與「其」之妙用",
+      "part": 2,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch07_jiuzhi_huweng.svg",
+      "required_patterns": [
+        { "label": "酤", "regex": "酤", "min_count": 4 },
+        { "label": "售", "regex": "售", "min_count": 3 },
+        { "label": "何自", "regex": "何自", "min_count": 2 },
+        { "label": "何其", "regex": "何其", "min_count": 2 },
+        { "label": "其", "regex": "其", "min_count": 8 },
+        { "label": "犬", "regex": "犬", "min_count": 4 },
+        { "label": "酒", "regex": "酒", "min_count": 5 }
+      ],
+      "required_false_friends": ["酤", "售", "升概", "遇", "所知", "爵"]
+    },
+    {
+      "chapter": 17,
+      "wave": 4,
+      "title": "第十七課　韓昭侯醉寢",
+      "part": 2,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch08_erbing_ximu.svg",
+      "required_patterns": [
+        { "label": "以為", "regex": "以為", "min_count": 4 },
+        { "label": "非不", "regex": "非不", "min_count": 2 },
+        { "label": "典", "regex": "典", "min_count": 4 },
+        { "label": "寢", "regex": "寢", "min_count": 3 },
+        { "label": "衣", "regex": "衣", "min_count": 4 },
+        { "label": "冠", "regex": "冠", "min_count": 4 },
+        { "label": "罪", "regex": "罪", "min_count": 3 }
+      ],
+      "required_false_friends": ["柄", "典", "寢", "左右", "析薪"]
+    },
+    {
+      "chapter": 18,
+      "wave": 4,
+      "title": "第十八課　商鞅徙木",
+      "part": 2,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch08_erbing_ximu.svg",
+      "required_patterns": [
+        { "label": "輒", "regex": "輒", "min_count": 4 },
+        { "label": "徙", "regex": "徙", "min_count": 5 },
+        { "label": "予", "regex": "予", "min_count": 4 },
+        { "label": "令", "regex": "令", "min_count": 4 },
+        { "label": "信", "regex": "信", "min_count": 4 },
+        { "label": "木", "regex": "木", "min_count": 4 }
+      ],
+      "required_false_friends": ["具", "布", "徙", "予", "守"]
+    },
+    {
+      "chapter": 19,
+      "wave": 4,
+      "title": "第十九課　桃夭與濫竽",
+      "part": 2,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch09_yu_jici_taoyao.svg",
+      "required_patterns": [
+        { "label": "所謂", "regex": "所謂", "min_count": 3 },
+        { "label": "桃之夭夭", "regex": "桃之夭夭", "min_count": 3 },
+        { "label": "之子于歸", "regex": "之子于歸", "min_count": 3 },
+        { "label": "竽", "regex": "竽", "min_count": 4 },
+        { "label": "聽", "regex": "聽", "min_count": 3 }
+      ],
+      "required_false_friends": ["華", "實", "形名", "解", "祿"]
+    },
+    {
+      "chapter": 20,
+      "wave": 4,
+      "title": "第二十課　棘刺母猴",
+      "part": 2,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch09_yu_jici_taoyao.svg",
+      "required_patterns": [
+        { "label": "蓋", "regex": "蓋", "min_count": 3 },
+        { "label": "苟", "regex": "苟", "min_count": 3 },
+        { "label": "斯", "regex": "斯", "min_count": 3 },
+        { "label": "適", "regex": "適", "min_count": 3 },
+        { "label": "母猴", "regex": "母猴", "min_count": 4 },
+        { "label": "削", "regex": "削", "min_count": 4 }
+      ],
+      "required_false_friends": ["母猴", "舍", "雨霽", "理", "發"]
+    },
+    {
+      "chapter": 21,
+      "wave": 5,
+      "title": "第二十一課　曾子殺彘",
+      "part": 3,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch10_zhi_zibo.svg",
+      "required_patterns": [
+        { "label": "然則", "regex": "然則", "min_count": 3 },
+        { "label": "彘", "regex": "彘", "min_count": 5 },
+        { "label": "女{na'}", "regex": "女\\{na'\\}", "min_count": 2 },
+        { "label": "特", "regex": "特", "min_count": 2 },
+        { "label": "欺", "regex": "欺", "min_count": 3 },
+        { "label": "教", "regex": "教", "min_count": 3 }
+      ],
+      "required_false_friends": ["子", "女", "顧反", "特"]
+    },
+    {
+      "chapter": 22,
+      "wave": 5,
+      "title": "第二十二課　齊桓公好服紫",
+      "part": 3,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch10_zhi_zibo.svg",
+      "required_patterns": [
+        { "label": "況", "regex": "況", "min_count": 3 },
+        { "label": "服", "regex": "服", "min_count": 5 },
+        { "label": "紫", "regex": "紫", "min_count": 6 },
+        { "label": "諾", "regex": "諾", "min_count": 2 },
+        { "label": "莫", "regex": "莫", "min_count": 3 }
+      ],
+      "required_false_friends": ["郎中", "國中", "服", "諾"]
+    },
+    {
+      "chapter": 23,
+      "wave": 5,
+      "title": "第二十三課　彌子瑕與愛憎之變",
+      "part": 3,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch11_yutao_sheshu.svg",
+      "required_patterns": [
+        { "label": "凡", "regex": "凡", "min_count": 4 },
+        { "label": "桃", "regex": "桃", "min_count": 3 },
+        { "label": "君", "regex": "君", "min_count": 5 },
+        { "label": "矯", "regex": "矯", "min_count": 2 },
+        { "label": "愛", "regex": "愛", "min_count": 4 }
+      ],
+      "required_false_friends": ["大夫", "色衰", "賢", "矯"]
+    },
+    {
+      "chapter": 24,
+      "wave": 5,
+      "title": "第二十四課　社鼠之患",
+      "part": 3,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch11_yutao_sheshu.svg",
+      "required_patterns": [
+        { "label": "為…所", "regex": "為[^。！？，；]{1,8}所", "min_count": 2 },
+        { "label": "奚", "regex": "奚", "min_count": 3 },
+        { "label": "孰", "regex": "孰", "min_count": 3 },
+        { "label": "社鼠", "regex": "社鼠", "min_count": 4 },
+        { "label": "患", "regex": "患", "min_count": 3 }
+      ],
+      "required_false_friends": ["間", "比周", "塗", "不得"]
+    },
+    {
+      "chapter": 25,
+      "wave": 5,
+      "title": "第二十五課　直躬證父與吳起出妻",
+      "part": 3,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch12_zhizu_shuoshu.svg",
+      "required_patterns": [
+        { "label": "豈", "regex": "豈", "min_count": 4 },
+        { "label": "然後", "regex": "然後", "min_count": 3 },
+        { "label": "公", "regex": "公", "min_count": 4 },
+        { "label": "私", "regex": "私", "min_count": 4 },
+        { "label": "直", "regex": "直", "min_count": 3 }
+      ],
+      "required_false_friends": ["報", "經", "毋幾", "用其命"]
+    },
+    {
+      "chapter": 26,
+      "wave": 5,
+      "title": "第二十六課　《詩經・碩鼠》與若夫且夫",
+      "part": 3,
+      "taper_tier": 2,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch12_zhizu_shuoshu.svg",
+      "required_patterns": [
+        { "label": "若夫", "regex": "若夫", "min_count": 2 },
+        { "label": "且夫", "regex": "且夫", "min_count": 2 },
+        { "label": "爰", "regex": "爰", "min_count": 3 },
+        { "label": "碩鼠", "regex": "碩鼠", "min_count": 6 },
+        { "label": "樂土／樂國／樂郊", "regex": "樂土|樂國|樂郊", "min_count": 6 }
+      ],
+      "required_false_friends": ["貫", "適", "所", "永號"]
+    },
+    {
+      "chapter": 27,
+      "wave": 6,
+      "title": "第二十七課　〈外儲說左上〉（一）：買履與還珠",
+      "part": 4,
+      "taper_tier": 3,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch13_waichushuo_jian.svg",
+      "required_patterns": [
+        { "label": "鄭人有且置履者", "regex": "鄭人有且置履者", "min_count": 1 },
+        { "label": "木蘭之櫝", "regex": "木蘭之櫝", "min_count": 1 },
+        { "label": "吾儕", "regex": "吾儕", "min_count": 1 }
+      ],
+      "required_false_friends": ["身體", "辯", "道", "置", "直", "媵"]
+    },
+    {
+      "chapter": 28,
+      "wave": 6,
+      "title": "第二十八課　〈外儲說左上〉（二）：殺彘與母猴",
+      "part": 4,
+      "taper_tier": 3,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch13_waichushuo_jian.svg",
+      "required_patterns": [
+        { "label": "曾子之妻之市", "regex": "曾子之妻之市", "min_count": 1 },
+        { "label": "棘刺之端為母猴", "regex": "棘刺之端為母猴", "min_count": 1 },
+        { "label": "一曰", "regex": "一曰", "min_count": 1 }
+      ],
+      "required_false_friends": ["一曰"]
+    },
+    {
+      "chapter": 29,
+      "wave": 6,
+      "title": "第二十九課　〈內儲說上・七術〉（一）：必罰明威",
+      "part": 4,
+      "taper_tier": 3,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch14_shenjian_qiangong.svg",
+      "required_patterns": [
+        { "label": "主之所用也七術", "regex": "主之所用也七術", "min_count": 1 },
+        { "label": "董閼于", "regex": "董閼于", "min_count": 1 },
+        { "label": "棄灰", "regex": "棄灰", "min_count": 2 }
+      ],
+      "required_false_friends": ["公道", "行", "掩", "關", "無有"]
+    },
+    {
+      "chapter": 30,
+      "wave": 6,
+      "title": "第三十課　〈內儲說上・七術〉（二）：一聽責下與總結",
+      "part": 4,
+      "taper_tier": 3,
+      "char_range": [650, 1020],
+      "allow_xiesheng": true,
+      "svg": "images/ch14_shenjian_qiangong.svg",
+      "required_patterns": [
+        { "label": "一聽則愚智不紛", "regex": "一聽則愚智不紛", "min_count": 1 },
+        { "label": "吹竽", "regex": "吹竽", "min_count": 2 },
+        { "label": "三石", "regex": "三石", "min_count": 1 },
+        { "label": "九石", "regex": "九石", "min_count": 1 }
+      ],
+      "required_false_friends": ["不下", "引", "一聽", "責下", "不參"]
+    }
+  ]
+}

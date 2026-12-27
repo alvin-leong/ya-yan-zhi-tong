@@ -32,6 +32,9 @@ SVG_REF_RE = re.compile(r"images/([A-Za-z0-9_.-]+\.svg)")
 CN_NUMS = {
     1: "一", 2: "二", 3: "三", 4: "四", 5: "五", 6: "六", 7: "七",
     8: "八", 9: "九", 10: "十", 11: "十一", 12: "十二", 13: "十三", 14: "十四",
+    15: "十五", 16: "十六", 17: "十七", 18: "十八", 19: "十九", 20: "二十",
+    21: "二十一", 22: "二十二", 23: "二十三", 24: "二十四", 25: "二十五",
+    26: "二十六", 27: "二十七", 28: "二十八", 29: "二十九", 30: "三十",
 }
 
 BOOK_CSS = """@charset "UTF-8";
@@ -365,26 +368,37 @@ def build_lexicon_backmatter(chapters: list, start_ch: int, end_ch: int):
 
 def chapter_taper_md(ch: dict) -> str:
     cn = ch["chapter"]
-    if cn <= 6:
-        label = "第一部全注音"
+    if cn <= 10:
+        label = "第一部全字注音（虛詞築基，無諧聲表）"
     elif cn <= 12:
-        label = f"第二部漸減注音——新字、諧聲、破音與韻腳注音，舊字直讀（注音率 {ch['ruby_pct']}%）"
+        label = "第二部全字注音（諧聲入門）"
+    elif cn <= 20:
+        label = f"第二部漸減注音——新字首二見、諧聲、破音與韻腳注音（注音率 {ch['ruby_pct']}%）"
+    elif cn <= 26:
+        label = f"第三部漸減注音——新字首二見、諧聲、破音與韻腳注音（注音率 {ch['ruby_pct']}%）"
     else:
-        label = f"第三部先秦原典直讀——僅標罕字、關鍵破音、諧聲與韻腳（注音率 {ch['ruby_pct']}%）"
+        label = f"第四部先秦原典直讀——僅標罕字、關鍵破音、諧聲與韻腳（注音率 {ch['ruby_pct']}%）"
     return f"（本課正文：{label}，共 {ch['narrative_chars']} 字｜新字 {ch['new_chars']} 字）"
 
 
 def chapter_taper_epub(ch: dict) -> str:
     cn = ch["chapter"]
-    if cn <= 6:
-        return f"第一部・全字注音｜正文 {ch['narrative_chars']} 字｜新字 {ch['new_chars']} 字"
+    if cn <= 10:
+        return f"第一部・全字注音（虛詞築基）｜正文 {ch['narrative_chars']} 字｜新字 {ch['new_chars']} 字"
     if cn <= 12:
+        return f"第二部・全字注音（諧聲入門）｜正文 {ch['narrative_chars']} 字｜新字 {ch['new_chars']} 字"
+    if cn <= 20:
         return (
             f"第二部・漸減注音（新字、諧聲、破音與韻腳注音）｜"
             f"正文 {ch['narrative_chars']} 字｜新字 {ch['new_chars']} 字｜注音率 {ch['ruby_pct']}%"
         )
+    if cn <= 26:
+        return (
+            f"第三部・漸減注音（新字、諧聲、破音與韻腳注音）｜"
+            f"正文 {ch['narrative_chars']} 字｜新字 {ch['new_chars']} 字｜注音率 {ch['ruby_pct']}%"
+        )
     return (
-        f"第三部・先秦原典直讀（僅標罕字、關鍵破音、諧聲與韻腳）｜"
+        f"第四部・先秦原典直讀（僅標罕字、關鍵破音、諧聲與韻腳）｜"
         f"正文 {ch['narrative_chars']} 字｜新字 {ch['new_chars']} 字｜注音率 {ch['ruby_pct']}%"
     )
 
@@ -607,6 +621,74 @@ def build_edition(start_ch: int, end_ch: int, stem: str, cover_name: str, title_
 
 
 def main():
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--preview-ch1-6", action="store_true", help="Build only Wave 1 preview (Ch. 1-6)")
+    parser.add_argument("--preview-ch1-12", action="store_true", help="Build only Wave 1+2 preview (Ch. 1-12)")
+    parser.add_argument("--max-ch", type=int, default=None, help="Build cumulative v2 preview Ch. 1..N")
+    parser.add_argument("--range", nargs=2, type=int, metavar=("START", "END"), help="Build custom chapter range START END")
+    parser.add_argument("--stem", type=str, default=None, help="Output file stem for --max-ch or --range")
+    args = parser.parse_args()
+
+    if args.range:
+        start_ch, end_ch = args.range
+        stem = args.stem or f"yayan_zitong_vol1_ch{start_ch}-{end_ch}_preview"
+        cand_cover = f"cover_ch{start_ch}-{end_ch}.svg"
+        cover_name = cand_cover if (IMG_DIR / cand_cover).exists() else ("cover_ch1-12.svg" if end_ch <= 12 and (IMG_DIR / "cover_ch1-12.svg").exists() else "cover.svg")
+        cn_range = f"第{CN_NUMS.get(start_ch, str(start_ch))}至{CN_NUMS.get(end_ch, str(end_ch))}課"
+        build_edition(
+            start_ch=start_ch,
+            end_ch=end_ch,
+            stem=stem,
+            cover_name=cover_name,
+            title_full=f"雅言自通（卷一・試讀本：{cn_range}）",
+            cover_alt=f"雅言自通 卷一 {cn_range} 試讀本 封面",
+            book_id=f"urn:uuid:yayan-zitong-vol1-ch{start_ch}-{end_ch}-preview-2026",
+            subtitle_md=f"白一平・沙加爾上古音系校訂本｜新版試讀：{cn_range}　直讀雅言・循序漸進",
+        )
+        return
+    if args.max_ch is not None:
+        n = args.max_ch
+        stem = args.stem or f"yayan_zitong_vol1_ch1-{n}_preview"
+        cand_cover = f"cover_ch1-{n}.svg"
+        cover_name = cand_cover if (IMG_DIR / cand_cover).exists() else ("cover_ch1-12.svg" if n <= 12 and (IMG_DIR / "cover_ch1-12.svg").exists() else "cover.svg")
+        cn_range = f"第一至{CN_NUMS.get(n, str(n))}課"
+        build_edition(
+            start_ch=1,
+            end_ch=n,
+            stem=stem,
+            cover_name=cover_name,
+            title_full=f"雅言自通（卷一・試讀本：{cn_range}）",
+            cover_alt=f"雅言自通 卷一 {cn_range} 試讀本 封面",
+            book_id=f"urn:uuid:yayan-zitong-vol1-ch1-{n}-preview-2026",
+            subtitle_md=f"白一平・沙加爾上古音系校訂本｜新版試讀：{cn_range}　直讀雅言・循序漸進",
+        )
+        return
+    if args.preview_ch1_6:
+        build_edition(
+            start_ch=1,
+            end_ch=6,
+            stem="yayan_zitong_vol1_ch1-6_preview",
+            cover_name="cover_ch1-6.svg",
+            title_full="雅言自通（卷一・試讀本：第一至六課）",
+            cover_alt="雅言自通 卷一 第一至六課 試讀本 封面",
+            book_id="urn:uuid:yayan-zitong-vol1-ch1-6-preview-2026",
+            subtitle_md="白一平・沙加爾上古音系校訂本｜新版試讀：第一至六課　零跳躍虛詞築基・直讀雅言",
+        )
+        return
+    if args.preview_ch1_12:
+        build_edition(
+            start_ch=1,
+            end_ch=12,
+            stem="yayan_zitong_vol1_ch1-12_preview",
+            cover_name="cover_ch1-12.svg",
+            title_full="雅言自通（卷一・試讀本：第一至十二課）",
+            cover_alt="雅言自通 卷一 第一至十二課 試讀本 封面",
+            book_id="urn:uuid:yayan-zitong-vol1-ch1-12-preview-2026",
+            subtitle_md="白一平・沙加爾上古音系校訂本｜新版試讀：第一至十二課　虛詞築基・諧聲入門・先秦寓言",
+        )
+        return
+
     build_edition(
         start_ch=1,
         end_ch=7,

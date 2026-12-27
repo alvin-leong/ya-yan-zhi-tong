@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 278" width="600" height="278" role="img" aria-label="外堂與內室平面圖">
+  <title>外堂與內室平面圖</title>
+  <style>
+  .bg { fill: #fbf7ef; stroke: #c9bca5; stroke-width: 2; }
+  .border-inner { fill: none; stroke: #8c7a62; stroke-width: 1; stroke-dasharray: 4,3; }
+  .ink { fill: none; stroke: #2c221e; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .ink-thin { fill: none; stroke: #2c221e; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .wash { fill: #e9dfd0; stroke: #2c221e; stroke-width: 2; stroke-linejoin: round; }
+  .accent { fill: #8c3a2b; stroke: #2c221e; stroke-width: 1.6; stroke-linejoin: round; }
+  .accent-line { fill: none; stroke: #8c3a2b; stroke-width: 2.2; stroke-linecap: round; }
+  .title { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 19px; fill: #2c221e; font-weight: bold; }
+  .label { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 15px; fill: #2c221e; }
+  .label-sm { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 13px; fill: #4d3d33; }
+  .oc { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 12px; fill: #7a2e1d; }
+  .oc-lg { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 15px; fill: #7a2e1d; }
+</style>
+  <rect class="bg" x="3" y="3" width="594" height="272" rx="6"/>
+  <rect class="border-inner" x="11" y="11" width="578" height="256" rx="3"/>
+  
+  <text x="300" y="36" text-anchor="middle" class="title">外堂與內室</text>
+  <!-- Courtyard perimeter -->
+  <rect class="ink" x="78" y="64" width="444" height="178" rx="4"/>
+  <!-- Inner Room (室) - North / Top -->
+  <rect class="wash" x="150" y="72" width="300" height="58" rx="2"/>
+  <text x="300" y="99" text-anchor="middle" class="label">內室（臥房）</text>
+  <text x="300" y="118" text-anchor="middle" class="oc">stit</text>
+  <!-- Outer Hall (堂) - Middle -->
+  <rect class="wash" x="120" y="130" width="360" height="52" rx="2"/>
+  <line class="accent-line" x1="120" y1="182" x2="270" y2="182"/>
+  <line class="accent-line" x1="330" y1="182" x2="480" y2="182"/>
+  <!-- Steps down to courtyard -->
+  <rect class="ink-thin" x="274" y="182" width="52" height="6"/>
+  <rect class="ink-thin" x="274" y="188" width="52" height="6"/>
+  <text x="300" y="155" text-anchor="middle" class="label">外堂（議事）</text>
+  <text x="300" y="172" text-anchor="middle" class="oc">dāng</text>
+  <!-- Courtyard (庭) -->
+  <text x="300" y="218" text-anchor="middle" class="label">庭</text>
+  <text x="300" y="233" text-anchor="middle" class="oc">dēng</text>
+  <!-- Gate (門) - South / Bottom -->
+  <rect fill="#fbf7ef" stroke="#fbf7ef" stroke-width="4" x="268" y="236" width="64" height="12"/>
+  <line class="accent-line" x1="268" y1="242" x2="288" y2="242"/>
+  <line class="accent-line" x1="312" y1="242" x2="332" y2="242"/>
+  <text x="300" y="264" text-anchor="middle" class="label-sm">門　mə̄r</text>
+
+</svg>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100" role="img" aria-label="雅言自通 卷一・第一至十二課 封面">
+  <title>雅言自通 卷一・第一至十二課 封面</title>
+  <style>
+  .bg { fill: #fbf7ef; stroke: #c9bca5; stroke-width: 2; }
+  .border-inner { fill: none; stroke: #8c7a62; stroke-width: 1; stroke-dasharray: 4,3; }
+  .ink { fill: none; stroke: #2c221e; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .ink-thin { fill: none; stroke: #2c221e; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .wash { fill: #e9dfd0; stroke: #2c221e; stroke-width: 2; stroke-linejoin: round; }
+  .accent { fill: #8c3a2b; stroke: #2c221e; stroke-width: 1.6; stroke-linejoin: round; }
+  .accent-line { fill: none; stroke: #8c3a2b; stroke-width: 2.2; stroke-linecap: round; }
+  .title { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 19px; fill: #2c221e; font-weight: bold; }
+  .label { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 15px; fill: #2c221e; }
+  .label-sm { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 13px; fill: #4d3d33; }
+  .oc { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 12px; fill: #7a2e1d; }
+  .oc-lg { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 15px; fill: #7a2e1d; }
+</style>
+  <rect class="bg" x="3" y="3" width="794" height="1094" rx="6"/>
+  <rect class="border-inner" x="11" y="11" width="778" height="1078" rx="3"/>
+  
+  <rect fill="none" stroke="#8c3a2b" stroke-width="3" x="48" y="48" width="704" height="1004" rx="4"/>
+  <rect fill="none" stroke="#2c221e" stroke-width="1.5" x="62" y="62" width="676" height="976" rx="2"/>
+  <text x="400" y="155" text-anchor="middle" font-family="Noto Serif CJK TC, Songti TC, serif" font-size="24" fill="#5a3e2b" letter-spacing="8">先秦雅言直讀讀本</text>
+  <line class="accent-line" x1="220" y1="185" x2="580" y2="185"/>
+  <text x="400" y="295" text-anchor="middle" font-family="Noto Serif CJK TC, Songti TC, serif" font-size="78" fill="#2c221e" font-weight="bold" letter-spacing="18">雅言自通</text>
+  <text x="400" y="348" text-anchor="middle" class="oc-lg" font-size="24" letter-spacing="3">Grā'  ngan  sbits  hlōng</text>
+
+  <g transform="translate(400, 560)">
+    <path class="wash" d="M -98,-88 C -106,-142 -66,-142 -72,-88 Z"/>
+    <path class="wash" d="M 98,-88 C 106,-142 66,-142 72,-88 Z"/>
+    <path fill="#fbf7ef" stroke="#2c221e" stroke-width="2" d="M -89,-96 C -94,-126 -76,-126 -79,-96 Z"/>
+    <path fill="#fbf7ef" stroke="#2c221e" stroke-width="2" d="M 89,-96 C 94,-126 76,-126 79,-96 Z"/>
+    <ellipse class="wash" cx="0" cy="-78" rx="126" ry="18"/>
+    <path class="wash" d="M -116,-78 C -126,28 -78,94 0,94 C 78,94 126,28 116,-78 Z"/>
+    <path class="ink-thin" d="M -114,-44 L 114,-44"/>
+    <path class="ink-thin" d="M -110,-6 L 110,-6"/>
+    <path class="ink-thin" d="M -92,-25 L -78,-25 L -78,-37 L -62,-37 L -62,-13 L -46,-13 L -46,-25 L -32,-25 L -32,-37 L -16,-37 L -16,-13 L 0,-13 L 0,-25 L 16,-25 L 16,-37 L 32,-37 L 32,-13 L 48,-13 L 48,-25 L 62,-25 L 62,-37 L 78,-37 L 78,-13 L 94,-13"/>
+    <rect fill="#8c3a2b" x="-30" y="16" width="60" height="58" rx="5"/>
+    <text x="0" y="42" text-anchor="middle" font-family="Noto Serif CJK TC, Songti TC, serif" font-size="22" fill="#fbf7ef" font-weight="bold">卷一</text>
+    <text x="0" y="65" text-anchor="middle" font-family="Noto Serif CJK TC, Songti TC, serif" font-size="16" fill="#fbf7ef">十二課</text>
+    <path class="wash" d="M -76,78 L -98,218 C -98,230 -68,230 -66,218 L -48,88 Z"/>
+    <path class="wash" d="M 76,78 L 98,218 C 98,230 68,230 66,218 L 48,88 Z"/>
+    <path class="wash" d="M -18,93 L -16,226 C -16,238 16,238 16,226 L 18,93 Z"/>
+    <path class="ink-thin" d="M -175,238 Q 0,245 175,238"/>
+  </g>
+
+  <line class="accent-line" x1="250" y1="860" x2="550" y2="860"/>
+  <text x="400" y="910" text-anchor="middle" font-family="Noto Serif CJK TC, Songti TC, serif" font-size="30" fill="#2c221e" font-weight="bold" letter-spacing="4">卷一・第一至十二課</text>
+  <text x="400" y="952" text-anchor="middle" font-family="Noto Serif CJK TC, Songti TC, serif" font-size="21" fill="#5a3e2b" letter-spacing="3">虛詞築基・諧聲入門・先秦寓言</text>
+  <text x="400" y="998" text-anchor="middle" class="oc" font-size="15">白一平・沙加爾上古音系校訂本</text>
+
+</svg>

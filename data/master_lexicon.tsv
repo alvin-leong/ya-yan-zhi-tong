@@ -165,7 +165,7 @@
 丏	*kˤap-s	kāps	否	kāps(*kˤap-s)；gāp(*m-kˤap)	dphon-BS2015
 丐	*kˤat-s	kāts	否	kāts(*kˤat-s)；kāt(*kˤat)	dphon-BS2015
 丑	*[n̥]ruʔ	hnru'	否	hnru'(*[n̥]ruʔ)	BS2014
-且	*tsa	tsa	否	tsa(*tsa)；tsha'(*[tsʰ]Aʔ)	BS2014
+且	*[tsʰ]Aʔ	tsha'	是	tsha'(*[tsʰ]Aʔ：副詞／連詞：將要、況且)；tsa(*tsa：語氣詞)	poyin-curated
 丕	*pʰrə	phrə	否	phrə(*pʰrə)	BS2014
 世	*l̥ap-s	hlaps	否	hlaps(*l̥ap-s)	BS2014
 丘	*[k]ʷʰə	kwhə	否	kwhə(*[k]ʷʰə)	BS2014
@@ -341,7 +341,7 @@
 侜	*tˤriw	trīw	否	trīw(*tˤriw)	dphon-BS2015
 依	*ʔəj	'əj	否	'əj(*ʔəj)	BS2014
 侮	*m(r)oʔ	mro'	否	mro'(*m(r)oʔ)	BS2014
-侯	*[g]ˤ(r)o	grō	否	grō(*[g]ˤ(r)o)	BS2014
+侯	*[g]ˤo	gō	否	gō(*[g]ˤo：爵位：諸侯)；grō(*[g]ˤ(r)o)	override
 侲	*tər-s	tərs	否	tərs(*tər-s)	dphon-BS2015
 侵	*[tsʰ][i]m	tshim	否	tshim(*[tsʰ][i]m)	BS2014
 侶	*raʔ	ra'	否	ra'(*raʔ)	dphon-BS2015
@@ -376,12 +376,12 @@
 俾	*peʔ	pe'	否	pe'(*peʔ)	dphon-BS2015
 倅	*[tsʰ]ˤu[t]-s	tshūts	否	tshūts(*[tsʰ]ˤu[t]-s)	BS2014
 倈	*rˤək-s	rə̄ks	否	rə̄ks(*rˤək-s)	dphon-BS2015
-倉	*[s.r̥]ˤaŋ	shrāng	否	shrāng(*[s.r̥]ˤaŋ)；tshāng(*tsʰˤaŋ)	BS2014
+倉	*tsʰˤaŋ	tshāng	否	tshāng(*tsʰˤaŋ：名詞：糧倉（別於黃鸝 shrāng）)；shrāng(*[s.r̥]ˤaŋ)	override
 個	*kˤa[r]-s	kārs	否	kārs(*kˤa[r]-s)	BS2014
 倌	*kʷˤra[n]-s	kwrāns	否	kwrāns(*kʷˤra[n]-s)	BS2014
 倍	*[b]ˤəʔ	bə̄'	否	bə̄'(*[b]ˤəʔ)	BS2014
 倏	*liwk	liwk	否	liwk(*liwk)	BS2014
-倒	*tˤawʔ	tāw'	否	tāw'(*tˤawʔ)；tāws(*tˤawʔ-s)	BS2014
+倒	*tˤawʔ-s	tāws	是	tāws(*tˤawʔ-s：及物動詞：倒轉、傾倒)；tāw'(*tˤawʔ：不及物動詞：跌倒、傾覆)	poyin-curated
 倓	*lˤamʔ	lām'	否	lām'(*lˤamʔ)	dphon-BS2015
 倔	*[g]ut	gut	否	gut(*[g]ut)	BS2014
 倕	*doj	doj	否	doj(*doj)	dphon-BS2015
@@ -637,7 +637,7 @@
 制	*tet-s	tets	否	tets(*tet-s)	BS2014
 刷	*[s]r[o]t	srot	否	srot(*[s]r[o]t)	BS2014
 券	*C-qʷʰar-s	qwhars	否	qwhars(*C-qʷʰar-s)	dphon-BS2015
-刺	*[tsʰ]ek-s	tsheks	否	tsheks(*[tsʰ]ek-s)；tshek(*[tsʰ]ek)	BS2014
+刺	*[tsʰ]ek-s	tsheks	是	tsheks(*[tsʰ]ek-s：名詞：荊刺、尖刺)；tshek(*[tsʰ]ek：動詞：刺擊、穿刺)	poyin-curated
 刻	*[kʰ]ˤək	khə̄k	否	khə̄k(*[kʰ]ˤək)	BS2014
 剃	*lˤəjʔ-s	lə̄js	否	lə̄js(*lˤəjʔ-s)	dphon-BS2015
 剄	*[k]ˤeŋʔ	kēng'	否	kēng'(*[k]ˤeŋʔ)	BS2014
@@ -768,7 +768,7 @@
 午	*[m].qʰˤaʔ	Gā'	否	Gā'(*[m].qʰˤaʔ)	BS2014
 半	*pˤan-s	pāns	否	pāns(*pˤan-s)	BS2014
 卑	*pe	pe	否	pe(*pe)	BS2014
-卒	*[ts]ut	tsut	否	tsut(*[ts]ut)；tsūt(*[ts]ˤut)	BS2014
+卒	*[ts]ˤut	tsūt	是	tsūt(*[ts]ˤut：名詞：士卒、兵卒)；tsut(*[ts]ut：副詞／動詞：終於、終結)	poyin-curated
 卓	*tˤrawk	trāwk	否	trāwk(*tˤrawk)	BS2014
 協	*[ɢ]ˤep	Gēp	否	Gēp(*[ɢ]ˤep)	BS2014
 南	*nˤ[ə]m	nə̄m	否	nə̄m(*nˤ[ə]m)	BS2014
@@ -819,7 +819,7 @@
 厶	*məʔ	mə'	否	mə'(*məʔ)	dphon-BS2015
 厷	*kʷˤəŋ	kwə̄ng	否	kwə̄ng(*kʷˤəŋ)	dphon-BS2015
 厹	*gʷə	gwə	否	gwə(*gʷə)	dphon-BS2015
-去	*[k]ʰ(r)ap-s	khraps	否	khraps(*[k]ʰ(r)ap-s：動詞：離去)；khra'(*[kʰ](r)aʔ)	override
+去	*[k]ʰ(r)ap-s	khraps	是	khraps(*[k]ʰ(r)ap-s：動詞：離開)；khra'(*[kʰ](r)aʔ：動詞：除去、去除)	poyin-curated
 叀	*ɢʷˤ[i]j-s	Gwījs	否	Gwījs(*ɢʷˤ[i]j-s)	BS2014
 參	*tsʰˤum	tshūm	否	tshūm(*tsʰˤum：動詞：參驗、參雜（三讀 srum）)；hrə̄'(r̥ˤəʔ)；tshrum(*[tsʰr][u]m)；srum(*s.rum)	override
 又	*[ɢ]ʷəʔ-s	Gwəs	否	Gwəs(*[ɢ]ʷəʔ-s)	BS2014
@@ -829,7 +829,7 @@
 反	*Cə.panʔ	pan'	否	pan'(*Cə.panʔ：動詞：還也、返也)；brān'(*[b]ˤranʔ)	override
 叔	*s-tiwk	stiwk	否	stiwk(*s-tiwk)	BS2014
 叕	*trot-s	trots	否	trots(*trot-s)；trot(*trot)	BS2014
-取	*tsʰˤoʔ	tshō'	否	tshō'(*tsʰˤoʔ)；tsho'(*tsʰoʔ)；tshos(*[ts]ʰoʔ-s)	BS2014
+取	*tsʰoʔ	tsho'	否	tsho'(*tsʰoʔ：動詞：拿取、取得（別於 tshō'）)；tshō'(*tsʰˤoʔ)；tshos(*[ts]ʰoʔ-s)	override
 受	*[d]uʔ	du'	否	du'(*[d]uʔ)	BS2014
 叚	*Cə.kˤraʔ	krā'	否	krā'(*Cə.kˤraʔ)	BS2014
 叛	*m-pʰˤan-s	bāns	否	bāns(*m-pʰˤan-s)	dphon-BS2015
@@ -840,12 +840,12 @@
 叢	*dzˤoŋ	dzōng	否	dzōng(*dzˤoŋ)	BS2014
 口	*kʰˤ(r)oʔ	khrō'	否	khrō'(*kʰˤ(r)oʔ)	BS2014
 古	*kˤaʔ	kā'	否	kā'(*kˤaʔ)	BS2014
-句	*[k]ˤ(r)o	krō	否	krō(*[k]ˤ(r)o)；krōks(*[k]ˤ(r)ok-s)；kros(*[k](r)o-s)	BS2014
+句	*[k](r)o-s	kros	否	kros(*[k](r)o-s：名詞：句子、語句（別於彎曲 krō）)；krō(*[k]ˤ(r)o)；krōks(*[k]ˤ(r)ok-s)	override
 叨	*tʰˤaw	thāw	否	thāw(*tʰˤaw)	dphon-BS2015
 叩	*kʰˤ(r)oʔ	khrō'	否	khrō'(*kʰˤ(r)oʔ)；khrōs(*kʰˤ(r)oʔ-s)	BS2014
 只	*tsəʔ	tsə'	否	tsə'(*tsəʔ)	dphon-BS2015
 叫	*kˤewk-s	kēwks	否	kēwks(*kˤewk-s)	BS2014
-召	*[d]awʔ	daw'	否	daw'(*[d]awʔ)；draws(*[d]raw-s)	BS2014
+召	*[d]raw-s	draws	否	draws(*[d]raw-s：動詞：召喚（別於地名 daw'）)；daw'(*[d]awʔ)	override
 可	*[k]ʰˤa[j]ʔ	khāj'	否	khāj'(*[k]ʰˤa[j]ʔ)	BS2014
 台	*lə	lə	否	lə(*lə)	BS2014
 史	*s-rəʔ	srə'	否	srə'(*s-rəʔ)	BS2014
@@ -859,7 +859,7 @@
 吃	*qʰət-s	qhəts	否	qhəts(*qʰət-s)	dphon-BS2015
 各	*kˤak	kāk	否	kāk(*kˤak)	BS2014
 吅	*qʷʰar	qwhar	否	qwhar(*qʷʰar)	BS2014
-合	*kˤop	kōp	否	kōp(*kˤop)；gōp(*m-kˤop)	BS2014
+合	*m-kˤop	gōp	是	gōp(*m-kˤop：不及物動詞：符合、合適)；kōp(*kˤop：及物動詞：併合、會合)	poyin-curated
 吉	*C.qi[t]	qit	否	qit(*C.qi[t])	BS2014
 吊	*tˤiwk	tīwk	否	tīwk(*tˤiwk)；tēwks(*tˤewk-s)	dphon-BS2015
 同	*lˤoŋ	lōng	否	lōng(*lˤoŋ)	BS2014
@@ -916,7 +916,7 @@
 咆	*bˤru	brū	否	brū(*bˤru)	dphon-BS2015
 咈	*[m-p][u]t	but	否	but(*[m-p][u]t)	BS2014
 咋	*s-tˤrek	strēk	否	strēk(*s-tˤrek)；strēks(*s-tˤrek-s)	dphon-BS2015
-和	*[ɢ]ˤoj	Gōj	否	Gōj(*[ɢ]ˤoj)；Gōjs(*[ɢ]ˤoj-s)	BS2014
+和	*[ɢ]ˤoj	Gōj	是	Gōj(*[ɢ]ˤoj：形容詞：和諧、和平)；Gōjs(*[ɢ]ˤoj-s：動詞：唱和、應和)	poyin-curated
 咎	*[g](r)uʔ	gru'	否	gru'(*[g](r)uʔ)	BS2014
 咏	*[ɢ]ʷraŋ-s	Gwrangs	否	Gwrangs(*[ɢ]ʷraŋ-s)	BS2014
 咐	*proʔ	pro'	否	pro'(*proʔ)	dphon-BS2015
@@ -1006,11 +1006,11 @@
 喟	*[k]ʷʰˤrə[t]-s	kwhrə̄ts	否	kwhrə̄ts(*[k]ʷʰˤrə[t]-s)；kwhrəts(*[k]ʷʰrə[t]-s)	BS2014
 喢	*sˤrop	srōp	否	srōp(*sˤrop)；srop(*srop)	dphon-BS2015
 喧	*qʷʰar	qwhar	否	qwhar(*qʷʰar)	BS2014
-喪	*s-mˤaŋ	smāng	否	smāng(*s-mˤaŋ)；smāngs(*s-mˤaŋ-s)	BS2014
+喪	*s-mˤaŋ-s	smāngs	是	smāngs(*s-mˤaŋ-s：動詞：喪失、亡失)；smāng(*s-mˤaŋ：名詞：喪事、居喪)	poyin-curated
 喫	*qʰət-s	qhəts	否	qhəts(*qʰət-s)	dphon-BS2015
 喬	*[N-k](r)aw	graw	否	graw(*[N-k](r)aw)	BS2014
 喭	*ŋrar-s	ngrars	否	ngrars(*ŋrar-s)	dphon-BS2015
-單	*dar	dar	否	dar(*dar)；tār(*Cə.tˤar)	BS2014
+單	*Cə.tˤar	tār	否	tār(*Cə.tˤar：形容詞：單獨、單純（別於單于 dar）)；dar(*dar)	override
 喻	*lo-s	los	否	los(*lo-s)	BS2014
 喿	*C-sˤaw-s	sāws	否	sāws(*C-sˤaw-s)	dphon-BS2015
 嗀	*gˤrawk	grāwk	否	grāwk(*gˤrawk)	dphon-BS2015
@@ -1275,7 +1275,7 @@
 壁	*C.pˤek	pēk	否	pēk(*C.pˤek)	BS2014
 壃	*kaŋ	kang	否	kang(*kaŋ)	dphon-BS2015
 壄	*lAʔ	la'	否	la'(*lAʔ)	dphon-BS2015
-壇	*[d]anʔ	dan'	否	dan'(*[d]anʔ)；dān(*[d]ˤan)	BS2014
+壇	*[d]ˤan	dān	否	dān(*[d]ˤan：名詞：祭壇（別於 dan'）)；dan'(*[d]anʔ)	override
 壎	*qʰo[n]	qhon	否	qhon(*qʰo[n])	BS2014
 壏	*gˤramʔ	grām'	否	grām'(*gˤramʔ)；gām'(*gˤamʔ)	dphon-BS2015
 壑	*qʰˤak	qhāk	否	qhāk(*qʰˤak)	BS2014
@@ -1322,7 +1322,7 @@
 夨	*[ts]rək	tsrək	否	tsrək(*[ts]rək)	BS2014
 天	*l̥ˤi[n]	hlīn	否	hlīn(*l̥ˤi[n])	BS2014
 太	*l̥ˤa[t]-s	hlāts	否	hlāts(*l̥ˤa[t]-s)	BS2014
-夫	*p(r)a	pra	否	pra(*p(r)a)；ba(*[b]a)	BS2014
+夫	*[b]a	ba	是	ba(*[b]a：發語詞／指示代詞：那（別於男子 pra）)；pra(*p(r)a：名詞：男子、匹夫、大夫)	poyin-curated
 夬	*[k]ʷˤret-s	kwrēts	否	kwrēts(*[k]ʷˤret-s)	BS2014
 夭	*[ʔ](r)aw	'raw	否	'raw(*[ʔ](r)aw)	BS2014
 央	*ʔaŋ	'ang	否	'ang(*ʔaŋ)	BS2014
@@ -1332,7 +1332,7 @@
 夾	*kˤ<r>ep	krēp	否	krēp(*kˤ<r>ep)	BS2014
 奄	*ʔ(r)omʔ	'rom'	否	'rom'(*ʔ(r)omʔ)	BS2014
 奅	*bˤru	brū	否	brū(*bˤru)	dphon-BS2015
-奇	*[k](r)aj	kraj	否	kraj(*[k](r)aj)；graj(*N-k(r)aj)	BS2014
+奇	*N-k(r)aj	graj	否	graj(*N-k(r)aj：形容詞：奇異、奇妙（別於奇數 kraj）)；kraj(*[k](r)aj)	override
 奈	*nˤa[t]-s	nāts	否	nāts(*nˤa[t]-s)	BS2014
 奉	*m-pʰ(r)oŋʔ	brong'	否	brong'(*m-pʰ(r)oŋʔ)；phrong'(*pʰ(r)oŋʔ)	BS2014
 奊	*m-kˤit	gīt	否	gīt(*m-kˤit)	dphon-BS2015
@@ -1597,7 +1597,7 @@
 尃	*pʰra	phra	否	phra(*pʰra)	dphon-BS2015
 射	*Cə.lAk-s	laks	是	laks(*Cə.lAk-s：動詞：射箭、弓射)；lak(*Cə.lAk：及物動詞：射中)	poyin-curated
 尅	*kʰˤək	khə̄k	否	khə̄k(*kʰˤək)	dphon-BS2015
-將	*[ts]aŋ	tsang	否	tsang(*[ts]aŋ)；tsangs(*[ts]aŋ-s)	BS2014
+將	*[ts]aŋ	tsang	是	tsang(*[ts]aŋ：副詞／動詞：將要、持拿)；tsangs(*[ts]aŋ-s：動詞／名詞：率領、將領)	poyin-curated
 專	*ton	ton	否	ton(*ton)	BS2014
 尉	*ʔut-s	'uts	否	'uts(*ʔut-s)	dphon-BS2015
 尊	*[ts]ˤu[n]	tsūn	否	tsūn(*[ts]ˤu[n])	BS2014
@@ -1625,7 +1625,7 @@
 尹	*m-qurʔ	Gur'	否	Gur'(*m-qurʔ)	BS2014
 尺	*tʰAk	thak	否	thak(*tʰAk)	BS2014
 尻	*[k]ʰˤu	khū	否	khū(*[k]ʰˤu)	BS2014
-尼	*nˤərʔ	nə̄r'	否	nə̄r'(*nˤərʔ)；nə̄rs(*nˤərʔ-s)；nrəj(*nr[əj])	BS2014
+尼	*nr[əj]	nrəj	否	nrəj(*nr[əj]：人名：仲尼)；nə̄r'(*nˤərʔ)；nə̄rs(*nˤərʔ-s)	override
 尾	*[m]əjʔ	məj'	否	məj'(*[m]əjʔ)	BS2014
 尿	*kə.nˤewk-s	nēwks	否	nēwks(*kə.nˤewk-s)	BS2014
 局	*N-kʰ(r)ok	grok	否	grok(*N-kʰ(r)ok)	BS2014
@@ -1774,7 +1774,7 @@
 帾	*tˤaʔ	tā'	否	tā'(*tˤaʔ)	dphon-BS2015
 幃	*ɢʷəj	Gwəj	否	Gwəj(*ɢʷəj)	dphon-BS2015
 幄	*qˤrok	qrōk	否	qrōk(*qˤrok)	dphon-BS2015
-幅	*p<r>ək	prək	否	prək(*p<r>ək)；pək(*pək)	BS2014
+幅	*pək	pək	否	pək(*pək：名詞：布帛之寬度)；prək(*p<r>ək)	override
 幎	*mˤek	mēk	否	mēk(*mˤek)	dphon-BS2015
 幔	*mˤa[n]-s	māns	否	māns(*mˤa[n]-s)	BS2014
 幕	*mˤak	māk	否	māk(*mˤak)	BS2014
@@ -1793,7 +1793,7 @@
 幬	*lˤuʔ-s	lūs	否	lūs(*lˤuʔ-s)	dphon-BS2015
 幭	*mˤ[e]k	mēk	否	mēk(*mˤ[e]k)	BS2014
 干	*[k]ˤar	kār	否	kār(*[k]ˤar)	BS2014
-平	*[b]en	ben	否	ben(*[b]en)；breng(*breŋ)	BS2014
+平	*breŋ	breng	否	breng(*breŋ：形容詞／動詞：平坦、公平（別於 ben）)；ben(*[b]en)	override
 年	*C.nˤi[ŋ]	nīng	否	nīng(*C.nˤi[ŋ])	BS2014
 幵	*[k]ˤe[r]	kēr	否	kēr(*[k]ˤe[r])	BS2014
 并	*peŋ	peng	否	peng(*peŋ)；pengs(*peŋ-s)	BS2014
@@ -1828,7 +1828,7 @@
 庳	*N-peʔ	be'	否	be'(*N-peʔ)	BS2014
 庵	*ʔrom	'rom	否	'rom(*ʔrom)	dphon-BS2015
 庶	*s-tak-s	staks	否	staks(*s-tak-s)	BS2014
-康	*[kʰ]ˤaŋ	khāng	否	khāng(*[kʰ]ˤaŋ)；khrāng(*k-r̥ˤaŋ)；hrāng(*r̥ˤaŋ)	BS2014
+康	*k-r̥ˤaŋ	khrāng	否	khrāng(*k-r̥ˤaŋ：形容詞：安康、安寧（別於空虛 khāng）)；khāng(*[kʰ]ˤaŋ)；hrāng(*r̥ˤaŋ)	override
 庸	*loŋ	long	否	long(*loŋ)	BS2014
 庾	*[ɢ](r)oʔ	Gro'	否	Gro'(*[ɢ](r)oʔ)	BS2014
 廀	*sru	sru	否	sru(*sru)	dphon-BS2015
@@ -1950,9 +1950,9 @@
 得	*tˤək	tə̄k	否	tə̄k(*tˤək)	BS2014
 徘	*dzˤuj	dzūj	否	dzūj(*dzˤuj)	dphon-BS2015
 徙	*[s]ajʔ	saj'	否	saj'(*[s]ajʔ)	BS2014
-從	*[dz]oŋ	dzong	否	dzong(*[dz]oŋ)；tsong(*tsoŋ)；dzongs(*[dz]oŋ-s)	BS2014
+從	*[dz]oŋ	dzong	是	dzong(*[dz]oŋ：動詞：跟隨、順從)；dzongs(*[dz]oŋ-s：名詞：隨從)；tsong(*tsoŋ：形容詞：縱向)	poyin-curated
 徠	*rə	rə	否	rə(*rə)	dphon-BS2015
-御	*m-[qʰ](r)aʔ	Gra'	否	Gra'(*m-[qʰ](r)aʔ)；ngras(*[ŋ](r)a-s)	BS2014
+御	*[ŋ](r)a-s	ngras	否	ngras(*[ŋ](r)a-s：動詞／官名：駕馭、統御、右御)；Gra'(*m-[qʰ](r)aʔ)	override
 徧	*pˤe[n]-s	pēns	否	pēns(*pˤe[n]-s)	BS2014
 徨	*[ɢ]ʷˤaŋ	Gwāng	否	Gwāng(*[ɢ]ʷˤaŋ)	BS2014
 復	*m-p(r)uk	bruk	是	bruk(*m-p(r)uk：動詞：返回、恢復)；bruks(*[N]-pruk-s：副詞：再、又（-s 派生）)	poyin-curated
@@ -2577,7 +2577,7 @@
 攺	*C.qˤəʔ	qə̄'	否	qə̄'(*C.qˤəʔ)	BS2014
 攻	*kˤoŋ	kōng	否	kōng(*kˤoŋ)	BS2014
 攽	*prən	prən	否	prən(*prən)	dphon-BS2015
-放	*paŋʔ	pang'	否	pang'(*paŋʔ)；pangs(*paŋ-s)	BS2014
+放	*paŋ-s	pangs	否	pangs(*paŋ-s：動詞：放開、縱放（別於仿效 pang'）)；pang'(*paŋʔ)	override
 政	*teŋ-s	tengs	否	tengs(*teŋ-s)	BS2014
 敂	*kˤroʔ	krō'	否	krō'(*kˤroʔ)	dphon-BS2015
 敃	*mrənʔ	mrən'	否	mrən'(*mrənʔ)	dphon-BS2015
@@ -2594,7 +2594,7 @@
 敖	*[ŋ]ˤaw	ngāw	否	ngāw(*[ŋ]ˤaw)	BS2014
 敗	*pˤra[t]-s	prāts	是	prāts(*pˤra[t]-s：及物動詞：毀壞、擊敗（清音及物）)；brāts(*N-pˤra[t]-s：不及物動詞：毀壞、潰敗（濁音不及物）)	poyin-curated
 敘	*s-m-taʔ	smta'	否	smta'(*s-m-taʔ)	BS2014
-教	*s.[k]ˤraw	skrāw	否	skrāw(*s.[k]ˤraw)；skrāws(*s.kˤraw-s)	BS2014
+教	*s.[k]ˤraw	skrāw	是	skrāw(*s.[k]ˤraw：動詞：教導)；skrāws(*s.kˤraw-s：名詞：教化、政教)	poyin-curated
 敚	*Cə-lˤot	lōt	否	lōt(*Cə-lˤot)	dphon-BS2015
 敜	*nˤip	nīp	否	nīp(*nˤip)；tnep(*t-nep)；tnip(*t-nip)	dphon-BS2015
 敝	*[b]e[t]-s	bets	否	bets(*[b]e[t]-s)	BS2014
@@ -2640,7 +2640,7 @@
 新	*s.tsʰi[n]	stshin	否	stshin(*s.tsʰi[n])	BS2014
 斲	*Cə.tˤrok	trōk	否	trōk(*Cə.tˤrok)	BS2014
 斵	*Cə-tˤrok	trōk	否	trōk(*Cə-tˤrok)	dphon-BS2015
-斷	*N-tˤo[n]ʔ	dōn'	否	dōn'(*N-tˤo[n]ʔ)；tōn'(*tˤo[n]ʔ)；tōns(*tˤo[n]ʔ-s)	BS2014
+斷	*tˤo[n]ʔ	tōn'	是	tōn'(*tˤo[n]ʔ：及物動詞：砍斷、截斷)；dōn'(*N-tˤo[n]ʔ：不及物動詞：斷裂)；tōns(*tˤo[n]ʔ-s：動詞：決斷)	poyin-curated
 斸	*trok	trok	否	trok(*trok)	dphon-BS2015
 方	*C-paŋ	pang	否	pang(*C-paŋ)	BS2014
 於	*[ʔ]a	'a	否	'a(*[ʔ]a：介詞：在、於（別於嘆詞「烏」'ā）)；'ā(*[ʔ]ˤa)	override
@@ -2694,7 +2694,7 @@
 明	*mraŋ	mrang	否	mrang(*mraŋ)	BS2014
 昏	*m̥ˤu[n]	hmūn	否	hmūn(*m̥ˤu[n])	BS2014
 昒	*mˤut	mūt	否	mūt(*mˤut)	dphon-BS2015
-易	*lek-s	leks	否	leks(*lek-s：形容詞：容易（變易讀 lek）)；lek(*lek)	override
+易	*lek-s	leks	是	leks(*lek-s：形容詞：容易)；lek(*lek：動詞：改變、交換)	poyin-curated
 昔	*[s]Ak	sak	否	sak(*[s]Ak)	BS2014
 昕	*qʰər	qhər	否	qhər(*qʰər)	BS2014
 昚	*din-s	dins	否	dins(*din-s)	dphon-BS2015
@@ -2788,7 +2788,7 @@
 書	*s-ta	sta	否	sta(*s-ta)	BS2014
 曹	*N-tsˤu	dzū	否	dzū(*N-tsˤu)	BS2014
 曼	*mˤa[n]-s	māns	否	māns(*mˤa[n]-s)；mans(*ma[n]-s)	BS2014
-曾	*[dz]ˤəŋ	dzə̄ng	否	dzə̄ng(*[dz]ˤəŋ)；tsə̄ng(*[ts]ˤəŋ)	BS2014
+曾	*[ts]ˤəŋ	tsə̄ng	是	tsə̄ng(*[ts]ˤəŋ：姓氏：曾子)；dzə̄ng(*[dz]ˤəŋ：副詞：曾經)	poyin-curated
 替	*n̥ˤi[t]-s	hnīts	否	hnīts(*n̥ˤi[t]-s)	BS2014
 最	*[ts]ˤot-s	tsōts	否	tsōts(*[ts]ˤot-s)	BS2014
 朁	*nˤit-s	nīts	否	nīts(*nˤit-s)	dphon-BS2015
@@ -3127,7 +3127,7 @@
 樲	*nij-s	nijs	否	nijs(*nij-s)	dphon-BS2015
 樴	*tək	tək	否	tək(*tək)	BS2014
 樸	*pʰˤrok	phrōk	否	phrōk(*pʰˤrok)	BS2014
-樹	*m-toʔ	do'	否	do'(*m-toʔ)；dos(*m-toʔ-s)	BS2014
+樹	*m-toʔ-s	dos	是	dos(*m-toʔ-s：名詞：樹木)；do'(*m-toʔ：動詞：種植、樹立)	poyin-curated
 樺	*qʷʰˤra	qwhrā	否	qwhrā(*qʷʰˤra)；Gwhrā(*N-qʷʰˤra)；Gwrās(*ɢʷˤra-s)	dphon-BS2015
 樻	*gruj-s	grujs	否	grujs(*gruj-s)	dphon-BS2015
 樽	*[ts]ˤu[n]	tsūn	否	tsūn(*[ts]ˤu[n])	BS2014
@@ -3274,7 +3274,7 @@
 殲	*tsam	tsam	否	tsam(*tsam)；dzam'(*dzamʔ)	dphon-BS2015
 殳	*[d]o	do	否	do(*[d]o)	BS2014
 段	*tˤo[n]-s	tōns	否	tōns(*tˤo[n]-s)	BS2014
-殷	*ʔˤrə[r]	'rə̄r	否	'rə̄r(*ʔˤrə[r])；'ər(*ʔə[r])	BS2014
+殷	*ʔər	'ər	否	'ər(*ʔər：朝代名：殷商（別於暗紅 'rə̄r）)；'rə̄r(*ʔˤrə[r])	override
 殸	*[C.qʰ]ˤeŋ-s	qhēngs	否	qhēngs(*[C.qʰ]ˤeŋ-s)	BS2014
 殹	*qˤik-s	qīks	否	qīks(*qˤik-s)；qiks(*qik-s)	dphon-BS2015
 殺	*s<r>at	srat	否	srat(*s<r>at)；srats(*s<r>at-s)	BS2014
@@ -3294,7 +3294,7 @@
 每	*mˤəʔ	mə̄'	否	mə̄'(*mˤəʔ)	BS2014
 毒	*[d]ˤuk	dūk	否	dūk(*[d]ˤuk)；dūks(*m-[d]ˤuk-s)	BS2014
 毓	*m-quk	Guk	否	Guk(*m-quk)	BS2014
-比	*C.pijʔ	pij'	否	pij'(*C.pijʔ)；pijs(*pij-s)	BS2014
+比	*C.pijʔ	pij'	是	pij'(*C.pijʔ：動詞：比較)；pijs(*pij-s：動詞：結黨、比周、緊密相連)	poyin-curated
 毖	*pri[t]-s	prits	否	prits(*pri[t]-s)	BS2014
 毗	*[b]ij	bij	否	bij(*[b]ij)	BS2014
 毘	*bij	bij	否	bij(*bij)	dphon-BS2015
@@ -3409,7 +3409,7 @@
 泡	*bˤru	brū	否	brū(*bˤru)	dphon-BS2015
 波	*pˤaj	pāj	否	pāj(*pˤaj)	BS2014
 泣	*k-r̥əp	khrəp	否	khrəp(*k-r̥əp)	BS2014
-泥	*C.nˤ[əj]	nə̄j	否	nə̄j(*C.nˤ[əj])；nə̄rs(*nˤər(ʔ)-s)	BS2014
+泥	*nˤər(ʔ)-s	nə̄rs	是	nə̄rs(*nˤər(ʔ)-s：動詞：拘泥、執泥)；nə̄j(*C.nˤ[əj]：名詞：泥土)	poyin-curated
 注	*tro(ʔ)-s	tros	否	tros(*tro(ʔ)-s)	BS2014
 泫	*ɢʷˤenʔ	Gwēn'	否	Gwēn'(*ɢʷˤenʔ)	dphon-BS2015
 泬	*mˤik	mīk	否	mīk(*mˤik)	dphon-BS2015
@@ -3640,7 +3640,7 @@
 漲	*traŋ-s	trangs	否	trangs(*traŋ-s)	dphon-BS2015
 漳	*taŋ	tang	否	tang(*taŋ)	dphon-BS2015
 漵	*s-m-taʔ	smta'	否	smta'(*s-m-taʔ)	dphon-BS2015
-漸	*[ts]am	tsam	否	tsam(*[ts]am)；dzam'(*[dz]amʔ)	BS2014
+漸	*[dz]amʔ	dzam'	否	dzam'(*[dz]amʔ：副詞：漸漸、逐步)；tsam(*[ts]am)	override
 漻	*rˤiw	rīw	否	rīw(*rˤiw)	dphon-BS2015
 漾	*ɢraŋʔ-s	Grangs	否	Grangs(*ɢraŋʔ-s)	dphon-BS2015
 漿	*[ts]aŋ	tsang	否	tsang(*[ts]aŋ)	BS2014
@@ -3799,7 +3799,7 @@
 焜	*gˤur	gūr	否	gūr(*gˤur)；gūr'(*gˤurʔ)	dphon-BS2015
 焞	*tʰˤur	thūr	否	thūr(*tʰˤur)	BS2014
 焠	*[tsʰ]ˤu[t]-s	tshūts	否	tshūts(*[tsʰ]ˤu[t]-s)	BS2014
-無	*ma	ma	否	ma(*ma：動詞／副詞：無有)；mo(*mo)	override
+無	*ma	ma	是	ma(*ma：動詞：沒有)；mo(*mo：禁止副詞：不要、勿（通毋）)	poyin-curated
 焦	*S.tew	stew	否	stew(*S.tew)	BS2014
 焫	*not	not	否	not(*not)	BS2014
 焭	*ɢʷˤren	Gwrēn	否	Gwrēn(*ɢʷˤren)	dphon-BS2015
@@ -3893,7 +3893,7 @@
 爵	*[ts]ewk	tsewk	否	tsewk(*[ts]ewk)	BS2014
 父	*[N-p](r)aʔ	bra'	否	bra'(*[N-p](r)aʔ：名詞：父親)；pra'(*p(r)aʔ)	override
 爻	*N-kˤraw	grāw	否	grāw(*N-kˤraw)	BS2014
-爾	*nˤ[ə][r]ʔ	nə̄r'	否	nə̄r'(*nˤ[ə][r]ʔ)；nər'(*n[ə][r]ʔ)	BS2014
+爾	*n[ə][r]ʔ	nər'	否	nər'(*n[ə][r]ʔ：代詞：你、你們)；nə̄r'(*nˤ[ə][r]ʔ)	override
 牀	*k.dzraŋ	kdzrang	否	kdzrang(*k.dzraŋ)	BS2014
 牁	*kˤaj	kāj	否	kāj(*kˤaj)	dphon-BS2015
 牂	*tsˤaŋ	tsāng	否	tsāng(*tsˤaŋ)	dphon-BS2015
@@ -4030,7 +4030,7 @@
 獶	*nˤu	nū	否	nū(*nˤu)	BS2014
 獸	*s.tʰu(ʔ)-s	sthus	否	sthus(*s.tʰu(ʔ)-s)	BS2014
 獺	*r̥ˤat	hrāt	否	hrāt(*r̥ˤat)；mhrāt(*[m-r̥]ˤat)	BS2014
-獻	*s-ŋˤar	sngār	否	sngār(*s-ŋˤar)；hngars(*ŋ̊ar-s)	BS2014
+獻	*ŋ̊ar-s	hngars	否	hngars(*ŋ̊ar-s：動詞：進獻、呈獻（別於濾酒 sngār）)；sngār(*s-ŋˤar)	override
 獼	*m-nər	mnər	否	mnər(*m-nər)；mnər'(*m-nərʔ)	dphon-BS2015
 獾	*qʷʰˤar	qwhār	否	qwhār(*qʷʰˤar)	dphon-BS2015
 玁	*ramʔ	ram'	否	ram'(*ramʔ)；rams(*ram-s)	dphon-BS2015
@@ -4038,7 +4038,7 @@
 玄	*[ɢ]ʷˤi[n]	Gwīn	否	Gwīn(*[ɢ]ʷˤi[n])	BS2014
 玅	*mewʔ-s	mews	否	mews(*mewʔ-s)	dphon-BS2015
 玆	*tsə	tsə	否	tsə(*tsə)	dphon-BS2015
-率	*[r]ut-s	ruts	否	ruts(*[r]ut-s)；rut(*[r]ut)；sruts(*s-rut-s)；srut(*s-rut)	BS2014
+率	*s-rut-s	sruts	否	sruts(*s-rut-s：動詞：率領（別於鳥網 ruts）)；ruts(*[r]ut-s)；rut(*[r]ut)；srut(*s-rut)	override
 玈	*rˤa	rā	否	rā(*rˤa)	dphon-BS2015
 玉	*[ŋ](r)ok	ngrok	否	ngrok(*[ŋ](r)ok)	BS2014
 玊	*sok	sok	否	sok(*sok)	dphon-BS2015
@@ -4221,7 +4221,7 @@
 畮	*məʔ	mə'	否	mə'(*məʔ)	BS2014
 畯	*tsur-s	tsurs	否	tsurs(*tsur-s)	dphon-BS2015
 異	*ɢ(r)ək-s	Grəks	否	Grəks(*ɢ(r)ək-s)	BS2014
-當	*tˤaŋ	tāng	否	tāng(*tˤaŋ)；tāngs(*tˤaŋ-s)	BS2014
+當	*tˤaŋ	tāng	是	tāng(*tˤaŋ：動詞／助動詞：抵擋、相當、應當)；tāngs(*tˤaŋ-s：形容詞：恰當、合宜)	poyin-curated
 畷	*trot	trot	否	trot(*trot)	dphon-BS2015
 畸	*kraj	kraj	否	kraj(*kraj)	dphon-BS2015
 畹	*ʔonʔ	'on'	否	'on'(*ʔonʔ)	dphon-BS2015
@@ -4326,7 +4326,7 @@
 癶	*pat	pat	否	pat(*pat)	dphon-BS2015
 癸	*kʷijʔ	kwij'	否	kwij'(*kʷijʔ)	BS2014
 癹	*pˤat	pāt	否	pāt(*pˤat)	dphon-BS2015
-登	*k-tˤəŋ	ktə̄ng	否	ktə̄ng(*k-tˤəŋ)；tə̄ng(*tˤəŋ)	BS2014
+登	*tˤəŋ	tə̄ng	否	tə̄ng(*tˤəŋ：動詞：登上（別於禮器 ktə̄ng）)；ktə̄ng(*k-tˤəŋ)	override
 發	*Cə.pat	pat	否	pat(*Cə.pat)	BS2014
 白	*bˤrak	brāk	否	brāk(*bˤrak)	BS2014
 百	*pˤrak	prāk	否	prāk(*pˤrak)	BS2014
@@ -4365,12 +4365,12 @@
 益	*q[i]k	qik	否	qik(*q[i]k)	BS2014
 盍	*m-[k]ˤap	gāp	否	gāp(*m-[k]ˤap)	BS2014
 盒	*kˤop	kōp	否	kōp(*kˤop)；gōp(*m-kˤop)	dphon-BS2015
-盛	*[d]eŋ	deng	否	deng(*[d]eŋ)；dengs(*[d]eŋ-s)	BS2014
+盛	*[d]eŋ	deng	是	deng(*[d]eŋ：動詞：盛裝)；dengs(*[d]eŋ-s：形容詞：茂盛、豐盛)	poyin-curated
 盜	*[d]ˤaw(k)-s	dāwks	否	dāwks(*[d]ˤaw(k)-s)	BS2014
 盝	*[r]ˤok	rōk	否	rōk(*[r]ˤok)	BS2014
 盞	*[ts]rarʔ	tsrar'	否	tsrar'(*[ts]rarʔ)	BS2014
 盟	*mraŋ	mrang	否	mrang(*mraŋ)	BS2014
-盡	*tsi[n]ʔ	tsin'	否	tsin'(*tsi[n]ʔ)；dzin'(*m-tsi[n]ʔ)	BS2014
+盡	*m-tsi[n]ʔ	dzin'	否	dzin'(*m-tsi[n]ʔ：副詞／動詞：全都、窮盡)；tsin'(*tsi[n]ʔ)	override
 監	*[k]ˤram	krām	否	krām(*[k]ˤram)；krāms(*kˤram-s)	BS2014
 盤	*[b]ˤan	bān	否	bān(*[b]ˤan)	BS2014
 盥	*kˤon	kōn	否	kōn(*kˤon)；kōns(*kˤon-s)	dphon-BS2015
@@ -4385,7 +4385,7 @@
 盲	*mˤ<r>aŋ	mrāng	否	mrāng(*mˤ<r>aŋ)	BS2014
 直	*N-t<r>ək	drək	否	drək(*N-t<r>ək)	BS2014
 盷	*ɢʷˤin	Gwīn	否	Gwīn(*ɢʷˤin)	dphon-BS2015
-相	*[s]aŋ	sang	否	sang(*[s]aŋ)；sangs(*[s]aŋ-s)	BS2014
+相	*[s]aŋ	sang	是	sang(*[s]aŋ：副詞：互相)；sangs(*[s]aŋ-s：動詞／名詞：輔助、相貌、相國)	poyin-curated
 盻	*m-kˤek-s	gēks	否	gēks(*m-kˤek-s)	dphon-BS2015
 盾	*lˤu[n]ʔ	lūn'	否	lūn'(*lˤu[n]ʔ)	BS2014
 省	*[s]eŋʔ	seng'	否	seng'(*[s]eŋʔ)	BS2014
@@ -4692,7 +4692,7 @@
 稟	*p.rimʔ	prim'	否	prim'(*p.rimʔ)	BS2014
 稠	*[d]riw	driw	否	driw(*[d]riw)	BS2014
 稭	*kˤrit	krīt	否	krīt(*kˤrit)	dphon-BS2015
-種	*k.toŋʔ	ktong'	否	ktong'(*k.toŋʔ)；tongs(*(mə-)toŋʔ-s)	BS2014
+種	*k.toŋʔ	ktong'	是	ktong'(*k.toŋʔ：名詞：種子)；tongs(*(mə-)toŋʔ-s：動詞：種植)	poyin-curated
 稯	*[ts]ˤoŋ	tsōng	否	tsōng(*[ts]ˤoŋ)	BS2014
 稰	*s-raʔ	sra'	否	sra'(*s-raʔ)	dphon-BS2015
 稱	*tʰəŋ	thəng	否	thəng(*tʰəŋ)；thəngs(*mə-tʰəŋ-s)	BS2014
@@ -4985,7 +4985,7 @@
 紀	*k(r)əʔ	krə'	否	krə'(*k(r)əʔ)	BS2014
 紂	*[d]ruʔ	dru'	否	dru'(*[d]ruʔ)	BS2014
 紃	*s-du[n]	sdun	否	sdun(*s-du[n])	BS2014
-約	*[q]ewk-s	qewks	否	qewks(*[q]ewk-s)；qrewk(*[q](r)ewk)	BS2014
+約	*[q](r)ewk	qrewk	否	qrewk(*[q](r)ewk：動詞／形容詞：約束、簡約)；qewks(*[q]ewk-s)	override
 紅	*gˤoŋ	gōng	否	gōng(*gˤoŋ)	BS2014
 紆	*qʷ(r)a	qwra	否	qwra(*qʷ(r)a)	BS2014
 紇	*m-kˤit	gīt	否	gīt(*m-kˤit)	dphon-BS2015
@@ -5244,7 +5244,7 @@
 罳	*sə	sə	否	sə(*sə)	dphon-BS2015
 罵	*C.mˤra-s	mrās	否	mrās(*C.mˤra-s)	BS2014
 罶	*mə-ruʔ	ru'	否	ru'(*mə-ruʔ)	dphon-BS2015
-罷	*[b]ˤrajʔ	brāj'	否	brāj'(*[b]ˤrajʔ)；braj(*[b]raj)	BS2014
+罷	*[b]ˤrajʔ	brāj'	否	brāj'(*[b]ˤrajʔ：動詞：結束、散市)；braj(*[b]raj)	override
 罹	*[r]aj	raj	否	raj(*[r]aj)	BS2014
 罻	*ʔut-s	'uts	否	'uts(*ʔut-s)	dphon-BS2015
 罼	*pit	pit	否	pit(*pit)	dphon-BS2015
@@ -5365,7 +5365,7 @@
 聶	*nrep	nrep	否	nrep(*nrep)	BS2014
 職	*tək	tək	否	tək(*tək)	BS2014
 聸	*mə-tˤam	tām	否	tām(*mə-tˤam)；tāms(*mə-tˤam-s)	dphon-BS2015
-聽	*l̥ˤeŋ	hlēng	否	hlēng(*l̥ˤeŋ)；hlēngs(*l̥ˤeŋ-s)	BS2014
+聽	*l̥ˤeŋ	hlēng	是	hlēng(*l̥ˤeŋ：動詞：聽聞)；hlēngs(*l̥ˤeŋ-s：動詞：聽從、聽政)	poyin-curated
 聾	*C.rˤoŋ	rōng	否	rōng(*C.rˤoŋ)	BS2014
 聿	*[N.]rut	rut	否	rut(*[N.]rut)；mrut(*[m-]rut)	BS2014
 肂	*s-lij-s	slijs	否	slijs(*s-lij-s)	dphon-BS2015
@@ -5404,7 +5404,7 @@
 胅	*dˤit	dīt	否	dīt(*dˤit)	dphon-BS2015
 胈	*pˤot	pōt	否	pōt(*pˤot)	BS2014
 胉	*pʰˤak	phāk	否	phāk(*pʰˤak)	BS2014
-背	*m-pˤək-s	bə̄ks	否	bə̄ks(*m-pˤək-s)；pə̄ks(*pˤək-s)	BS2014
+背	*pˤək-s	pə̄ks	是	pə̄ks(*pˤək-s：名詞：背部)；bə̄ks(*m-pˤək-s：動詞：背離、違背)	poyin-curated
 胎	*l̥ˤə	hlə̄	否	hlə̄(*l̥ˤə)	BS2014
 胐	*kʰˤut	khūt	否	khūt(*kʰˤut)	dphon-BS2015
 胑	*ke	ke	否	ke(*ke)	BS2014
@@ -5429,7 +5429,7 @@
 胹	*nə	nə	否	nə(*nə)	dphon-BS2015
 胻	*gˤaŋ	gāng	否	gāng(*gˤaŋ)；grāng(*Cə-gˤraŋ)；grāngs(*gˤraŋ-s)	dphon-BS2015
 胼	*bˤer	bēr	否	bēr(*bˤer)	dphon-BS2015
-能	*nˤə	nə̄	否	nə̄(*nˤə)；nə̄ng(*nˤə(ŋ))；nə̄'(*nˤə(ʔ))	BS2014
+能	*nˤəŋ	nə̄ng	否	nə̄ng(*nˤəŋ：動詞：能夠（別於熊名 nə̄）)；nə̄(*nˤə)；nə̄'(*nˤə(ʔ))	override
 胾	*m-s-rəʔ-s	msrəs	否	msrəs(*m-s-rəʔ-s)	dphon-BS2015
 脀	*təŋ	təng	否	təng(*təŋ)	BS2014
 脂	*kij	kij	否	kij(*kij)	BS2014
@@ -5568,7 +5568,7 @@
 舊	*N-kʷəʔ-s	gwəs	否	gwəs(*N-kʷəʔ-s)	BS2014
 舋	*m̥rər-s	hmrərs	否	hmrərs(*m̥rər-s)	dphon-BS2015
 舌	*mə.lat	lat	否	lat(*mə.lat)	BS2014
-舍	*l̥Aʔ	hla'	否	hla'(*l̥Aʔ)；hlaks(*[l̥]Ak-s)	BS2014
+舍	*[l̥]Ak-s	hlaks	是	hlaks(*[l̥]Ak-s：名詞：館舍、屋舍)；hla'(*l̥Aʔ：動詞：捨棄、放下)	poyin-curated
 舐	*Cə.leʔ	le'	否	le'(*Cə.leʔ)	BS2014
 舑	*nam	nam	否	nam(*nam)	dphon-BS2015
 舒	*l̥a	hla	否	hla(*l̥a)	BS2014
@@ -5704,7 +5704,7 @@
 荓	*Cə-bˤeŋ	bēng	否	bēng(*Cə-bˤeŋ)	dphon-BS2015
 荔	*[r]ˤep-s	rēps	否	rēps(*[r]ˤep-s)	BS2014
 荚	*C-kˤrep	krēp	否	krēp(*C-kˤrep)；kēp(*kˤep)	dphon-BS2015
-荷	*[g]ˤaj	gāj	否	gāj(*[g]ˤaj)；gāj'(*[g]ˤajʔ)	BS2014
+荷	*[g]ˤajʔ	gāj'	是	gāj'(*[g]ˤajʔ：動詞：扛荷、肩負)；gāj(*[g]ˤaj：名詞：荷花)	poyin-curated
 荻	*lˤek	lēk	否	lēk(*lˤek)	dphon-BS2015
 荼	*lˤra	lrā	否	lrā(*lˤra)	BS2014
 莅	*C-rit-s	rits	否	rits(*C-rit-s)	dphon-BS2015
@@ -5934,7 +5934,7 @@
 藋	*dˤiw	dīw	否	dīw(*dˤiw)	dphon-BS2015
 藍	*[N-k.]rˤam	grām	否	grām(*[N-k.]rˤam)	BS2014
 藎	*N-tsinʔ-s	dzins	否	dzins(*N-tsinʔ-s)	dphon-BS2015
-藏	*m-tsʰˤaŋ	dzāng	否	dzāng(*m-tsʰˤaŋ)；dzāngs(*m-tsʰˤaŋ-s)	BS2014
+藏	*m-tsʰˤaŋ	dzāng	是	dzāng(*m-tsʰˤaŋ：動詞：收藏)；dzāngs(*m-tsʰˤaŋ-s：名詞：府藏)	poyin-curated
 藐	*mˤrawk	mrāwk	否	mrāwk(*mˤrawk)	dphon-BS2015
 藑	*ɢʷˤren	Gwrēn	否	Gwrēn(*ɢʷˤren)	dphon-BS2015
 藕	*C.ŋˤ(r)oʔ	ngrō'	否	ngrō'(*C.ŋˤ(r)oʔ)	BS2014
@@ -6188,7 +6188,7 @@
 衕	*dˤoŋʔ-s	dōngs	否	dōngs(*dˤoŋʔ-s)	dphon-BS2015
 街	*[k]ˤre	krē	否	krē(*[k]ˤre)	BS2014
 衙	*ŋraʔ	ngra'	否	ngra'(*ŋraʔ)；ngras(*ŋraʔ-s)	dphon-BS2015
-衛	*[ɢ]ʷ(r)a[t]-s	Gwrats	否	Gwrats(*[ɢ]ʷ(r)a[t]-s)	BS2014
+衛	*[ɢ]ʷat-s	Gwats	否	Gwats(*[ɢ]ʷat-s：國名：衛國)；Gwrats(*[ɢ]ʷ(r)a[t]-s)	override
 衝	*tʰoŋ	thong	否	thong(*tʰoŋ)	BS2014
 衡	*[g]ˤraŋ	grāng	否	grāng(*[g]ˤraŋ)	BS2014
 衢	*gro	gro	否	gro(*gro)	dphon-BS2015
@@ -6196,7 +6196,7 @@
 衤	*ʔrəj	'rəj	否	'rəj(*ʔrəj)；'rəjs(*ʔrəj-s)	dphon-BS2015
 表	*p(r)awʔ	praw'	否	praw'(*p(r)awʔ)	BS2014
 衫	*priw	priw	否	priw(*priw)；srām(*sˤram)	dphon-BS2015
-衰	*[s.r̥]ˤruj	shrrūj	否	shrrūj(*[s.r̥]ˤruj)；tshroj(*[tsʰ]roj)；sruj(*sruj)	BS2014
+衰	*sruj	sruj	否	sruj(*sruj：動詞：衰弱、衰退（別於喪服 shrrūj）)；shrrūj(*[s.r̥]ˤruj)；tshroj(*[tsʰ]roj)	override
 衵	*nik	nik	否	nik(*nik)	BS2014
 衷	*truŋ	trung	否	trung(*truŋ)；trungs(*truŋ-s)	dphon-BS2015
 衺	*sə-ɢA	Ga	否	Ga(*sə-ɢA)；la(*sə-la)；Gra(*ɢrA)	dphon-BS2015
@@ -6339,7 +6339,7 @@
 觝	*tˤijʔ	tīj'	否	tīj'(*tˤijʔ)	dphon-BS2015
 觟	*m-kˤrorʔ	grōr'	否	grōr'(*m-kˤrorʔ)	dphon-BS2015
 觡	*kˤrak	krāk	否	krāk(*kˤrak)	dphon-BS2015
-解	*kˤreʔ	krē'	否	krē'(*kˤreʔ)；grē'(*N-kˤreʔ)	BS2014
+解	*kˤreʔ	krē'	是	krē'(*kˤreʔ：動詞：剖開、解開)；grē'(*N-kˤreʔ：動詞：懂得、理解)	poyin-curated
 觥	*[k]ʷˤraŋ	kwrāng	否	kwrāng(*[k]ʷˤraŋ)	BS2014
 觭	*kʰrajʔ	khraj'	否	khraj'(*kʰrajʔ)	dphon-BS2015
 觳	*kʰˤrok	khrōk	否	khrōk(*kʰˤrok)	dphon-BS2015
@@ -6465,7 +6465,7 @@
 諆	*krə	krə	否	krə(*krə)	dphon-BS2015
 談	*lˤ[o]m	lōm	否	lōm(*lˤ[o]m)	BS2014
 諉	*nroj-s	nrojs	否	nrojs(*nroj-s)	BS2014
-請	*m-tsʰeŋ	dzeng	否	dzeng(*m-tsʰeŋ)；tsheng'(*[tsʰ]eŋʔ)	BS2014
+請	*[tsʰ]eŋʔ	tsheng'	否	tsheng'(*[tsʰ]eŋʔ：動詞：請求、請問)；dzeng(*m-tsʰeŋ)	override
 諏	*[ts]o	tso	否	tso(*[ts]o)	BS2014
 諐	*C-qʰran	qhran	否	qhran(*C-qʰran)	dphon-BS2015
 諑	*Cə-tˤrok	trōk	否	trōk(*Cə-tˤrok)	dphon-BS2015
@@ -6627,7 +6627,7 @@
 貧	*[b]rə[n]	brən	否	brən(*[b]rə[n])	BS2014
 貨	*qʷʰˤaj-s	qwhājs	否	qwhājs(*qʷʰˤaj-s)	BS2014
 貪	*r̥ˤ[ə]m	hrə̄m	否	hrə̄m(*r̥ˤ[ə]m)	BS2014
-貫	*kˤo[n]	kōn	否	kōn(*kˤo[n])；kōns(*kˤon-s)	BS2014
+貫	*kˤon-s	kōns	是	kōns(*kˤon-s：動詞：侍奉、貫穿)；kōn(*kˤo[n]：動詞：穿過)	poyin-curated
 責	*s-tˤrek	strēk	否	strēk(*s-tˤrek)；strēks(*s-tˤrek-s)	BS2014
 貯	*traʔ	tra'	否	tra'(*traʔ)	dphon-BS2015
 貰	*[l̥][a]p-s	hlaps	否	hlaps(*[l̥][a]p-s)	BS2014
@@ -6666,7 +6666,7 @@
 賤	*[dz][a][n]-s	dzans	否	dzans(*[dz][a][n]-s)	BS2014
 賥	*s-lut-s	sluts	否	sluts(*s-lut-s)	dphon-BS2015
 賦	*p(r)a-s	pras	否	pras(*p(r)a-s)	BS2014
-質	*[t]<r>ip-s	trips	否	trips(*[t]<r>ip-s)；tlit(*t-lit)	BS2014
+質	*t-lit	tlit	否	tlit(*t-lit：名詞：質地、本質（別於人質 trips）)；trips(*[t]<r>ip-s)	override
 賬	*traŋ-s	trangs	否	trangs(*traŋ-s)	dphon-BS2015
 賭	*mə.tˤaʔ	tā'	否	tā'(*mə.tˤaʔ)	BS2014
 賴	*rˤa[t]-s	rāts	否	rāts(*rˤa[t]-s)	BS2014
@@ -6864,7 +6864,7 @@
 載	*[ts]ˤəʔ	tsə̄'	否	tsə̄'(*[ts]ˤəʔ)；dzə̄s(*[m-ts]ˤəʔ-s)；tsə̄s(*[ts]ˤə[ʔ]-s)	BS2014
 輊	*trit-s	trits	否	trits(*trit-s)	dphon-BS2015
 輑	*kʰrun	khrun	否	khrun(*kʰrun)	dphon-BS2015
-輒	*t-nˤep	tnēp	否	tnēp(*t-nˤep)；trep(*[t]rep)	BS2014
+輒	*[t]rep	trep	否	trep(*[t]rep：副詞：立即、每每（別於 tnēp）)；tnēp(*t-nˤep)	override
 輓	*C-man-s	mans	否	mans(*C-man-s)	dphon-BS2015
 輔	*[b](r)aʔ	bra'	否	bra'(*[b](r)aʔ)	BS2014
 輕	*[kʰ]eŋ	kheng	否	kheng(*[kʰ]eŋ)	BS2014
@@ -7212,9 +7212,9 @@
 采	*s.r̥ˤəʔ	shrə̄'	否	shrə̄'(*s.r̥ˤəʔ)	BS2014
 釋	*l̥Ak	hlak	否	hlak(*l̥Ak)	BS2014
 里	*(mə.)rəʔ	rə'	否	rə'(*(mə.)rəʔ)	BS2014
-重	*N-t<r>oŋʔ	drong'	否	drong'(*N-t<r>oŋʔ：形容詞／動詞：沉重、重視（重複讀 drong）)；drong(*[m]-troŋ)；drongs(*N-t<r>oŋʔ-s)	override
+重	*N-t<r>oŋʔ	drong'	是	drong'(*N-t<r>oŋʔ：形容詞／動詞：沉重、重視)；drong(*[m]-troŋ：動詞／副詞：重複、多層)；drongs(*N-t<r>oŋʔ-s：名詞：重量、威重)	poyin-curated
 野	*lAʔ	la'	否	la'(*lAʔ：名詞：郊外原野)	override
-量	*[r]aŋ	rang	否	rang(*[r]aŋ)；rangs(*[r]aŋ-s)	BS2014
+量	*[r]aŋ	rang	是	rang(*[r]aŋ：動詞：丈量、衡量)；rangs(*[r]aŋ-s：名詞：度量、容量)	poyin-curated
 釐	*[r]ə	rə	否	rə(*[r]ə)	BS2014
 金	*k(r)[ə]m	krəm	否	krəm(*k(r)[ə]m)	BS2014
 釒	*krəm	krəm	否	krəm(*krəm)	dphon-BS2015
@@ -7427,7 +7427,7 @@
 閏	*nu[n]-s	nuns	否	nuns(*nu[n]-s)	BS2014
 閑	*N-kˤre[n]	grēn	否	grēn(*N-kˤre[n])；grān(*[g]ˤra[n])	BS2014
 閒	*kˤren	krēn	否	krēn(*kˤren)；grēn(*N-kˤren)	dphon-BS2015
-間	*kˤre[n]	krēn	否	krēn(*kˤre[n])；grēn(*N-kˤre[n])	BS2014
+間	*kˤre[n]	krēn	是	krēn(*kˤre[n]：名詞：中間、空隙)；krēns(*kˤre[n]-s：動詞：窺探、離間)；grēn(*N-kˤre[n]：形容詞：空閒)	poyin-curated
 閔	*mrə[n]ʔ	mrən'	否	mrən'(*mrə[n]ʔ)	BS2014
 閘	*ʔˤrep	'rēp	否	'rēp(*ʔˤrep)	dphon-BS2015
 閟	*pri[t]-s	prits	否	prits(*pri[t]-s)	BS2014
@@ -7454,7 +7454,7 @@
 闇	*qˤum-s	qūms	否	qūms(*qˤum-s)	dphon-BS2015
 闈	*ɢʷəj	Gwəj	否	Gwəj(*ɢʷəj)	dphon-BS2015
 闉	*ʔin	'in	否	'in(*ʔin)	dphon-BS2015
-闊	*[k]ʰˤot	khōt	否	khōt(*[k]ʰˤot)；kwhāt(*[k]ʷʰˤat)	BS2014
+闊	*[k]ʷʰˤat	kwhāt	否	kwhāt(*[k]ʷʰˤat：形容詞：寬闊、開闊)；khōt(*[k]ʰˤot)	override
 闋	*kʷʰˤi[t]	kwhīt	否	kwhīt(*kʷʰˤi[t])	BS2014
 闌	*[r]ˤan	rān	否	rān(*[r]ˤan)	BS2014
 闍	*la	la	否	la(*la)	dphon-BS2015
@@ -7498,7 +7498,7 @@
 陊	*lˤajʔ	lāj'	否	lāj'(*lˤajʔ)	dphon-BS2015
 陋	*[r]ˤo-s	rōs	否	rōs(*[r]ˤo-s)	BS2014
 陌	*[m]ˤrak	mrāk	否	mrāk(*[m]ˤrak)	BS2014
-降	*kˤruŋ-s	krūngs	否	krūngs(*kˤruŋ-s)；grūng(*m-kˤru[ŋ])	BS2014
+降	*kˤruŋ-s	krūngs	是	krūngs(*kˤruŋ-s：動詞：降落)；grūng(*m-kˤru[ŋ]：動詞：降服)	poyin-curated
 限	*[g]ˤrə[n]ʔ	grə̄n'	否	grə̄n'(*[g]ˤrə[n]ʔ)	BS2014
 陑	*nə	nə	否	nə(*nə)	dphon-BS2015
 陔	*kˤə	kə̄	否	kə̄(*kˤə)	dphon-BS2015
@@ -7721,7 +7721,7 @@
 頰	*C-kˤrep	krēp	否	krēp(*C-kˤrep)；kēp(*kˤep)	dphon-BS2015
 頴	*ɢʷeŋʔ	Gweng'	否	Gweng'(*ɢʷeŋʔ)	dphon-BS2015
 頷	*[ɢ]ˤ[ə]mʔ	Gə̄m'	否	Gə̄m'(*[ɢ]ˤ[ə]mʔ)	BS2014
-頸	*m-[k]eŋ	geng	否	geng(*m-[k]eŋ)；keng'(*[k]eŋʔ)	BS2014
+頸	*C.keŋʔ	keng'	否	keng'(*C.keŋʔ：名詞：脖頸)；geng(*m-[k]eŋ)	override
 頹	*N-rˤuj	rūj	否	rūj(*N-rˤuj)	dphon-BS2015
 頻	*[b]i[n]	bin	否	bin(*[b]i[n])	BS2014
 頽	*N-rˤuj	rūj	否	rūj(*N-rˤuj)	dphon-BS2015
@@ -7777,7 +7777,7 @@
 餅	*peŋʔ	peng'	否	peng'(*peŋʔ)	BS2014
 餈	*dzij	dzij	否	dzij(*dzij)	BS2014
 餉	*n̥aŋ(ʔ)-s	hnangs	否	hnangs(*n̥aŋ(ʔ)-s)	BS2014
-養	*[ɢ](r)aŋʔ	Grang'	否	Grang'(*[ɢ](r)aŋʔ)；Gang'(*[ɢ]aŋʔ)	BS2014
+養	*[ɢ]aŋʔ	Gang'	否	Gang'(*[ɢ]aŋʔ：動詞：奉養、養育（別於思念 Grang'）)；Grang'(*[ɢ](r)aŋʔ)	override
 餌	*[C.]nə(ʔ)-s	nəs	否	nəs(*[C.]nə(ʔ)-s)	BS2014
 餒	*nˤujʔ	nūj'	否	nūj'(*nˤujʔ)	BS2014
 餓	*ŋˤaj-s	ngājs	否	ngājs(*ŋˤaj-s)	BS2014
@@ -7988,13 +7988,13 @@
 魌	*kʰrə	khrə	否	khrə(*kʰrə)	dphon-BS2015
 魍	*maŋʔ	mang'	否	mang'(*maŋʔ)	dphon-BS2015
 魎	*p-raŋʔ	prang'	否	prang'(*p-raŋʔ)	dphon-BS2015
-魏	*N-qʰuj	Guj	否	Guj(*N-qʰuj)；Gujs(*N-qʰuj-s)	BS2014
+魏	*N-qʰuj-s	Gujs	否	Gujs(*N-qʰuj-s：國名：魏國)；Guj(*N-qʰuj)	override
 魑	*r̥aj	hraj	否	hraj(*r̥aj)	BS2014
 魗	*t-qʰuʔ	tqhu'	否	tqhu'(*t-qʰuʔ)	dphon-BS2015
 魚	*[r.ŋ]a	rnga	否	rnga(*[r.ŋ]a)	BS2014
 魝	*kˤit	kīt	否	kīt(*kˤit)	dphon-BS2015
 魡	*t-lˤewk	tlēwk	否	tlēwk(*t-lˤewk)	dphon-BS2015
-魯	*[r]ˤaʔ	rā'	否	rā'(*[r]ˤaʔ)；rngā'(*r.ŋˤaʔ)	BS2014
+魯	*r.ŋˤaʔ	rngā'	否	rngā'(*r.ŋˤaʔ：國名：魯國（別於愚魯 rā'）)；rā'(*[r]ˤaʔ)	override
 魴	*[b]aŋ	bang	否	bang(*[b]aŋ)	BS2014
 魾	*pʰrə	phrə	否	phrə(*pʰrə)；brə(*brə)	dphon-BS2015
 鮀	*dˤar	dār	否	dār(*dˤar)	dphon-BS2015

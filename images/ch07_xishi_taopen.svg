@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 278" width="600" height="278" role="img" aria-label="新鄭西市陶肆與銅錢麻履">
+  <title>新鄭西市陶肆與銅錢麻履</title>
+  <style>
+  .bg { fill: #fbf7ef; stroke: #c9bca5; stroke-width: 2; }
+  .border-inner { fill: none; stroke: #8c7a62; stroke-width: 1; stroke-dasharray: 4,3; }
+  .ink { fill: none; stroke: #2c221e; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .ink-thin { fill: none; stroke: #2c221e; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .wash { fill: #e9dfd0; stroke: #2c221e; stroke-width: 2; stroke-linejoin: round; }
+  .accent { fill: #8c3a2b; stroke: #2c221e; stroke-width: 1.6; stroke-linejoin: round; }
+  .accent-line { fill: none; stroke: #8c3a2b; stroke-width: 2.2; stroke-linecap: round; }
+  .title { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 19px; fill: #2c221e; font-weight: bold; }
+  .label { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 15px; fill: #2c221e; }
+  .label-sm { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 13px; fill: #4d3d33; }
+  .oc { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 12px; fill: #7a2e1d; }
+  .oc-lg { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 15px; fill: #7a2e1d; }
+</style>
+  <rect class="bg" x="3" y="3" width="594" height="272" rx="6"/>
+  <rect class="border-inner" x="11" y="11" width="578" height="256" rx="3"/>
+  
+  <text x="300" y="36" text-anchor="middle" class="title">新鄭西市：陶肆與錢幣</text>
+  <!-- Left: Market banner & stacked pottery basins (市肆・陶盆) -->
+  <g transform="translate(175, 150)">
+    <!-- Market pole & pennant -->
+    <line class="ink" x1="-108" y1="-64" x2="-108" y2="62"/>
+    <path class="wash" d="M -108,-60 L -54,-52 L -62,-22 L -108,-26 Z"/>
+    <text x="-84" y="-36" text-anchor="middle" class="label-sm">市</text>
+    <!-- Two stacked clay basins -->
+    <path class="wash" d="M -38,14 C -32,54 -14,66 26,66 C 66,66 84,54 90,14 Z"/>
+    <ellipse fill="#fbf7ef" stroke="#2c221e" stroke-width="2" cx="26" cy="14" rx="64" ry="12"/>
+    <path class="wash" d="M -26,-24 C -20,8 -4,18 26,18 C 56,18 72,8 78,-24 Z"/>
+    <ellipse fill="#fbf7ef" stroke="#2c221e" stroke-width="2" cx="26" cy="-24" rx="52" ry="10"/>
+    <text x="10" y="92" text-anchor="middle" class="label">西市陶盆</text>
+    <text x="10" y="109" text-anchor="middle" class="oc">də'  ・  bə̄n</text>
+  </g>
+  <!-- Right: Warring States bronze spade coins on cord (錢) & hemp sandals (履) -->
+  <g transform="translate(442, 150)">
+    <!-- Cord -->
+    <path class="accent-line" d="M -90,-36 Q 0,-56 90,-36"/>
+    <!-- Three Warring States spade coins (布幣/錢) -->
+    <g transform="translate(-52, -16)">
+      <path class="wash" d="M -6,-26 L 6,-26 L 8,-10 L 18,-6 L 16,28 L 4,28 L 2,12 L -2,12 L -4,28 L -16,28 L -18,-6 L -8,-10 Z"/>
+      <circle fill="#fbf7ef" stroke="#2c221e" stroke-width="1.4" cx="0" cy="-18" r="2.6"/>
+    </g>
+    <g transform="translate(0, -20)">
+      <path class="wash" d="M -6,-26 L 6,-26 L 8,-10 L 18,-6 L 16,28 L 4,28 L 2,12 L -2,12 L -4,28 L -16,28 L -18,-6 L -8,-10 Z"/>
+      <circle fill="#fbf7ef" stroke="#2c221e" stroke-width="1.4" cx="0" cy="-18" r="2.6"/>
+    </g>
+    <g transform="translate(52, -16)">
+      <path class="wash" d="M -6,-26 L 6,-26 L 8,-10 L 18,-6 L 16,28 L 4,28 L 2,12 L -2,12 L -4,28 L -16,28 L -18,-6 L -8,-10 Z"/>
+      <circle fill="#fbf7ef" stroke="#2c221e" stroke-width="1.4" cx="0" cy="-18" r="2.6"/>
+    </g>
+    <!-- Small hemp sandal below -->
+    <path class="ink" d="M -54,48 C -36,64 34,64 56,48 C 46,36 16,38 -12,40 C -34,42 -48,38 -54,48 Z"/>
+    <path class="ink-thin" d="M -32,44 C -22,26 8,24 22,42"/>
+    <text x="0" y="92" text-anchor="middle" class="label">銅錢與麻履</text>
+    <text x="0" y="109" text-anchor="middle" class="oc">dzan  ・  rij'</text>
+  </g>
+
+</svg>

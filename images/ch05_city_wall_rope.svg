@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 276" width="600" height="276" role="img" aria-label="以繩度新鄭城郭圖">
+  <title>以繩度新鄭城郭圖</title>
+  <style>
+  .bg { fill: #fbf7ef; stroke: #c9bca5; stroke-width: 2; }
+  .border-inner { fill: none; stroke: #8c7a62; stroke-width: 1; stroke-dasharray: 4,3; }
+  .ink { fill: none; stroke: #2c221e; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .ink-thin { fill: none; stroke: #2c221e; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .wash { fill: #e9dfd0; stroke: #2c221e; stroke-width: 2; stroke-linejoin: round; }
+  .accent { fill: #8c3a2b; stroke: #2c221e; stroke-width: 1.6; stroke-linejoin: round; }
+  .accent-line { fill: none; stroke: #8c3a2b; stroke-width: 2.2; stroke-linecap: round; }
+  .title { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 19px; fill: #2c221e; font-weight: bold; }
+  .label { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 15px; fill: #2c221e; }
+  .label-sm { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 13px; fill: #4d3d33; }
+  .oc { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 12px; fill: #7a2e1d; }
+  .oc-lg { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 15px; fill: #7a2e1d; }
+</style>
+  <rect class="bg" x="3" y="3" width="594" height="270" rx="6"/>
+  <rect class="border-inner" x="11" y="11" width="578" height="254" rx="3"/>
+  
+  <text x="300" y="36" text-anchor="middle" class="title">繩度城郭</text>
+  <!-- City gate tower -->
+  <g transform="translate(220, 148)">
+    <!-- Wall blocks -->
+    <rect class="wash" x="-132" y="-12" width="264" height="72" rx="2"/>
+    <!-- Gate arch -->
+    <path fill="#fbf7ef" stroke="#2c221e" stroke-width="2" d="M -26,60 L -26,18 C -26,-2 26,-2 26,18 L 26,60 Z"/>
+    <!-- Battlements -->
+    <path class="wash" d="M -132,-12 L -132,-26 L -108,-26 L -108,-12 L -84,-12 L -84,-26 L -60,-26 L -60,-12 L -36,-12 L -36,-26 L 36,-26 L 36,-12 L 60,-12 L 60,-26 L 84,-26 L 84,-12 L 108,-12 L 108,-26 L 132,-26 L 132,-12 Z"/>
+    <!-- Watchtower roof -->
+    <path class="wash" d="M -48,-26 L -40,-58 L 40,-58 L 48,-26 Z"/>
+    <path class="accent-line" d="M -66,-58 Q 0,-78 66,-58"/>
+    <text x="0" y="86" text-anchor="middle" class="label">新鄭城郭</text>
+    <text x="0" y="103" text-anchor="middle" class="oc">deng  ・  kwāk</text>
+  </g>
+  <!-- Measuring cord & stakes -->
+  <g transform="translate(465, 148)">
+    <line class="ink" x1="-58" y1="-26" x2="-58" y2="54"/>
+    <line class="ink" x1="58" y1="-26" x2="58" y2="54"/>
+    <path class="accent-line" stroke-width="2.6" d="M -58,0 C -26,14 26,-12 58,0"/>
+    <line class="ink-thin" x1="-28" y1="-4" x2="-28" y2="12"/>
+    <line class="ink-thin" x1="0" y1="-8" x2="0" y2="8"/>
+    <line class="ink-thin" x1="28" y1="-8" x2="28" y2="8"/>
+    <text x="0" y="86" text-anchor="middle" class="label">以繩度之</text>
+    <text x="0" y="103" text-anchor="middle" class="oc">mrəng  ・  dāk / dāks</text>
+  </g>
+
+</svg>

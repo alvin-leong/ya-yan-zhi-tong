@@ -191,7 +191,7 @@ def make_ch03() -> str:
     <path class="accent-line" d="M -88,-32 C -50,-56 50,-56 88,-32"/>
     <path class="ink-thin" d="M -88,-38 L -88,-22 M 88,-38 L 88,-22"/>
     <text x="0" y="98" text-anchor="middle" class="label">度（尺繩）</text>
-    <text x="0" y="115" text-anchor="middle" class="oc">dāks（← 度 dāk）</text>
+    <text x="0" y="115" text-anchor="middle" class="oc">dāks（度 dāk 之派生）</text>
   </g>
 """
     return wrap_svg(600, 275, "麻履與度尺", body)
@@ -659,12 +659,311 @@ def make_ch14() -> str:
     return wrap_svg(600, 275, "石邑百仞深澗與齊宣王強弓", body)
 
 
+def make_ch02_tang_shi() -> str:
+    body = """
+  <text x="300" y="36" text-anchor="middle" class="title">外堂與內室</text>
+  <!-- Courtyard perimeter -->
+  <rect class="ink" x="78" y="64" width="444" height="178" rx="4"/>
+  <!-- Inner Room (室) - North / Top -->
+  <rect class="wash" x="150" y="72" width="300" height="58" rx="2"/>
+  <text x="300" y="99" text-anchor="middle" class="label">內室（臥房）</text>
+  <text x="300" y="118" text-anchor="middle" class="oc">stit</text>
+  <!-- Outer Hall (堂) - Middle -->
+  <rect class="wash" x="120" y="130" width="360" height="52" rx="2"/>
+  <line class="accent-line" x1="120" y1="182" x2="270" y2="182"/>
+  <line class="accent-line" x1="330" y1="182" x2="480" y2="182"/>
+  <!-- Steps down to courtyard -->
+  <rect class="ink-thin" x="274" y="182" width="52" height="6"/>
+  <rect class="ink-thin" x="274" y="188" width="52" height="6"/>
+  <text x="300" y="155" text-anchor="middle" class="label">外堂（議事）</text>
+  <text x="300" y="172" text-anchor="middle" class="oc">dāng</text>
+  <!-- Courtyard (庭) -->
+  <text x="300" y="218" text-anchor="middle" class="label">庭</text>
+  <text x="300" y="233" text-anchor="middle" class="oc">dēng</text>
+  <!-- Gate (門) - South / Bottom -->
+  <rect fill="#fbf7ef" stroke="#fbf7ef" stroke-width="4" x="268" y="236" width="64" height="12"/>
+  <line class="accent-line" x1="268" y1="242" x2="288" y2="242"/>
+  <line class="accent-line" x1="312" y1="242" x2="332" y2="242"/>
+  <text x="300" y="264" text-anchor="middle" class="label-sm">門　mə̄r</text>
+"""
+    return wrap_svg(600, 278, "外堂與內室平面圖", body)
+
+
+def make_ch03_family_dialogue() -> str:
+    body = """
+  <text x="300" y="36" text-anchor="middle" class="title">堂上論學：吾汝與此彼</text>
+  <!-- Left: Bamboo slips (此書) -->
+  <g transform="translate(148, 146)">
+    <rect class="wash" x="-52" y="-44" width="16" height="88" rx="2"/>
+    <rect class="wash" x="-32" y="-44" width="16" height="88" rx="2"/>
+    <rect class="wash" x="-12" y="-44" width="16" height="88" rx="2"/>
+    <rect class="wash" x="8" y="-44" width="16" height="88" rx="2"/>
+    <rect class="wash" x="28" y="-44" width="16" height="88" rx="2"/>
+    <path class="accent-line" d="M -56,-22 L 48,-22 M -56,22 L 48,22"/>
+    <text x="-4" y="72" text-anchor="middle" class="label">此（書）</text>
+    <text x="-4" y="89" text-anchor="middle" class="oc">tshej'  sta</text>
+  </g>
+  <!-- Center: Scholar's low desk & mat (吾 / 汝) -->
+  <g transform="translate(300, 146)">
+    <rect class="wash" x="-56" y="4" width="112" height="14" rx="2"/>
+    <path class="ink-thin" d="M -42,18 L -42,46 M 42,18 L 42,46"/>
+    <line class="ink" x1="-58" y1="46" x2="58" y2="46"/>
+    <text x="-42" y="-44" text-anchor="middle" class="label-sm">吾</text>
+    <text x="-42" y="-28" text-anchor="middle" class="oc">ngā</text>
+    <text x="42" y="-44" text-anchor="middle" class="label-sm">汝</text>
+    <text x="42" y="-28" text-anchor="middle" class="oc">na'</text>
+    <path class="accent-line" d="M -26,-38 L 26,-38"/>
+    <text x="0" y="72" text-anchor="middle" class="label">堂案</text>
+    <text x="0" y="89" text-anchor="middle" class="oc">dāng  ・  'āns</text>
+  </g>
+  <!-- Right: Second bamboo slip scroll (彼書) -->
+  <g transform="translate(456, 146)">
+    <rect class="wash" x="-52" y="-40" width="15" height="80" rx="2"/>
+    <rect class="wash" x="-33" y="-40" width="15" height="80" rx="2"/>
+    <rect class="wash" x="-14" y="-40" width="15" height="80" rx="2"/>
+    <rect class="wash" x="5" y="-40" width="15" height="80" rx="2"/>
+    <rect class="wash" x="24" y="-40" width="15" height="80" rx="2"/>
+    <path class="ink-thin" d="M -56,-20 L 44,-20 M -56,20 L 44,20"/>
+    <text x="-6" y="72" text-anchor="middle" class="label">彼（書）</text>
+    <text x="-6" y="89" text-anchor="middle" class="oc">paj'  sta</text>
+  </g>
+"""
+    return wrap_svg(600, 268, "堂上論學：吾汝與此彼", body)
+
+
+def make_ch04_taopen_kuzhi() -> str:
+    body = """
+  <text x="300" y="38" text-anchor="middle" class="title">陶盆與枯枝</text>
+  <!-- Left: Cracked clay basin (陶盆, NO xiesheng arrow) -->
+  <g transform="translate(175, 148)">
+    <path class="wash" d="M -96,-24 C -86,46 -56,70 0,70 C 56,70 86,46 96,-24 Z"/>
+    <ellipse fill="#fbf7ef" stroke="#2c221e" stroke-width="2.2" cx="0" cy="-24" rx="96" ry="18"/>
+    <path class="accent-line" d="M -18,-8 L -8,14 L -22,34 L -10,56 L -16,69"/>
+    <path class="accent-line" d="M -8,14 L 18,28 L 28,48"/>
+    <path class="wash" d="M 74,56 L 110,48 L 102,74 L 76,70 Z"/>
+    <text x="0" y="98" text-anchor="middle" class="label">陶盆（盆折 det）</text>
+    <text x="0" y="115" text-anchor="middle" class="oc">lū  bə̄n</text>
+  </g>
+  <!-- Right: Snapped dry twig (枯枝) -->
+  <g transform="translate(445, 148)">
+    <!-- Left twig half -->
+    <path class="ink" stroke-width="4" d="M -94,28 L -10,-6"/>
+    <path class="ink-thin" d="M -62,15 L -74,-12 M -44,8 L -32,-18"/>
+    <!-- Right twig half angled downward after snapping -->
+    <path class="ink" stroke-width="4" d="M 10,-6 L 94,30"/>
+    <path class="ink-thin" d="M 42,8 L 58,-14 M 66,18 L 80,6"/>
+    <!-- Snap accent lines -->
+    <path class="accent-line" d="M -4,-28 L 0,-12 L 8,-24"/>
+    <path class="accent-line" d="M -6,12 L 0,2 L 6,14"/>
+    <text x="0" y="98" text-anchor="middle" class="label">枯枝（手折 tet）</text>
+    <text x="0" y="115" text-anchor="middle" class="oc">khā  ke</text>
+  </g>
+"""
+    return wrap_svg(600, 280, "陶盆與枯枝", body)
+
+
+def make_ch05_city_wall_rope() -> str:
+    body = """
+  <text x="300" y="36" text-anchor="middle" class="title">繩度城郭</text>
+  <!-- City gate tower -->
+  <g transform="translate(220, 148)">
+    <!-- Wall blocks -->
+    <rect class="wash" x="-132" y="-12" width="264" height="72" rx="2"/>
+    <!-- Gate arch -->
+    <path fill="#fbf7ef" stroke="#2c221e" stroke-width="2" d="M -26,60 L -26,18 C -26,-2 26,-2 26,18 L 26,60 Z"/>
+    <!-- Battlements -->
+    <path class="wash" d="M -132,-12 L -132,-26 L -108,-26 L -108,-12 L -84,-12 L -84,-26 L -60,-26 L -60,-12 L -36,-12 L -36,-26 L 36,-26 L 36,-12 L 60,-12 L 60,-26 L 84,-26 L 84,-12 L 108,-12 L 108,-26 L 132,-26 L 132,-12 Z"/>
+    <!-- Watchtower roof -->
+    <path class="wash" d="M -48,-26 L -40,-58 L 40,-58 L 48,-26 Z"/>
+    <path class="accent-line" d="M -66,-58 Q 0,-78 66,-58"/>
+    <text x="0" y="86" text-anchor="middle" class="label">新鄭城郭</text>
+    <text x="0" y="103" text-anchor="middle" class="oc">deng  ・  kwāk</text>
+  </g>
+  <!-- Measuring cord & stakes -->
+  <g transform="translate(465, 148)">
+    <line class="ink" x1="-58" y1="-26" x2="-58" y2="54"/>
+    <line class="ink" x1="58" y1="-26" x2="58" y2="54"/>
+    <path class="accent-line" stroke-width="2.6" d="M -58,0 C -26,14 26,-12 58,0"/>
+    <line class="ink-thin" x1="-28" y1="-4" x2="-28" y2="12"/>
+    <line class="ink-thin" x1="0" y1="-8" x2="0" y2="8"/>
+    <line class="ink-thin" x1="28" y1="-8" x2="28" y2="8"/>
+    <text x="0" y="86" text-anchor="middle" class="label">以繩度之</text>
+    <text x="0" y="103" text-anchor="middle" class="oc">mrəng  ・  dāk / dāks</text>
+  </g>
+"""
+    return wrap_svg(600, 276, "以繩度新鄭城郭圖", body)
+
+
+def make_ch06_hall_debate() -> str:
+    body = """
+  <text x="300" y="36" text-anchor="middle" class="title">外堂辨政：禮與法</text>
+  <!-- Left: Ritual tripod & bamboo slips (禮) -->
+  <g transform="translate(165, 148)">
+    <path class="wash" d="M -48,-24 L 48,-24 C 52,18 32,36 0,36 C -32,36 -52,18 -48,-24 Z"/>
+    <ellipse fill="#fbf7ef" stroke="#2c221e" stroke-width="2" cx="0" cy="-24" rx="48" ry="10"/>
+    <path class="ink" d="M -28,32 L -36,64 M 28,32 L 36,64 M 0,36 L 0,66"/>
+    <path class="ink-thin" d="M -40,-34 C -44,-54 -24,-54 -28,-34 M 40,-34 C 44,-54 24,-54 28,-34"/>
+    <text x="0" y="90" text-anchor="middle" class="label">禮（伯明）</text>
+    <text x="0" y="107" text-anchor="middle" class="oc">rīj'</text>
+  </g>
+  <!-- Center divider & tokens 夫 / 然 -->
+  <g transform="translate(300, 148)">
+    <line class="ink-thin" stroke-dasharray="4,4" x1="0" y1="-64" x2="0" y2="62"/>
+    <rect class="bg" x="-34" y="-36" width="68" height="28" rx="4"/>
+    <text x="0" y="-17" text-anchor="middle" class="label-sm">夫 ba</text>
+    <rect class="bg" x="-34" y="8" width="68" height="28" rx="4"/>
+    <text x="0" y="27" text-anchor="middle" class="label-sm">然 nan</text>
+  </g>
+  <!-- Right: Measuring square & tally slips (法) -->
+  <g transform="translate(435, 148)">
+    <path class="wash" d="M -52,-38 L 48,-38 L 48,-18 L -32,-18 L -32,56 L -52,56 Z"/>
+    <line class="ink-thin" x1="-12" y1="-38" x2="-12" y2="-28"/>
+    <line class="ink-thin" x1="8" y1="-38" x2="8" y2="-28"/>
+    <line class="ink-thin" x1="28" y1="-38" x2="28" y2="-28"/>
+    <rect class="wash" x="-4" y="0" width="54" height="54" rx="2"/>
+    <line class="accent-line" x1="6" y1="16" x2="40" y2="16"/>
+    <line class="accent-line" x1="6" y1="28" x2="40" y2="28"/>
+    <line class="accent-line" x1="6" y1="40" x2="40" y2="40"/>
+    <text x="0" y="90" text-anchor="middle" class="label">法（仲游）</text>
+    <text x="0" y="107" text-anchor="middle" class="oc">pkap</text>
+  </g>
+"""
+    return wrap_svg(600, 280, "外堂辨政：禮與法", body)
+
+
+def make_ch07_xishi_taopen() -> str:
+    body = """
+  <text x="300" y="36" text-anchor="middle" class="title">新鄭西市：陶肆與錢幣</text>
+  <!-- Left: Market banner & stacked pottery basins (市肆・陶盆) -->
+  <g transform="translate(175, 150)">
+    <!-- Market pole & pennant -->
+    <line class="ink" x1="-108" y1="-64" x2="-108" y2="62"/>
+    <path class="wash" d="M -108,-60 L -54,-52 L -62,-22 L -108,-26 Z"/>
+    <text x="-84" y="-36" text-anchor="middle" class="label-sm">市</text>
+    <!-- Two stacked clay basins -->
+    <path class="wash" d="M -38,14 C -32,54 -14,66 26,66 C 66,66 84,54 90,14 Z"/>
+    <ellipse fill="#fbf7ef" stroke="#2c221e" stroke-width="2" cx="26" cy="14" rx="64" ry="12"/>
+    <path class="wash" d="M -26,-24 C -20,8 -4,18 26,18 C 56,18 72,8 78,-24 Z"/>
+    <ellipse fill="#fbf7ef" stroke="#2c221e" stroke-width="2" cx="26" cy="-24" rx="52" ry="10"/>
+    <text x="10" y="92" text-anchor="middle" class="label">西市陶盆</text>
+    <text x="10" y="109" text-anchor="middle" class="oc">də'  ・  bə̄n</text>
+  </g>
+  <!-- Right: Warring States bronze spade coins on cord (錢) & hemp sandals (履) -->
+  <g transform="translate(442, 150)">
+    <!-- Cord -->
+    <path class="accent-line" d="M -90,-36 Q 0,-56 90,-36"/>
+    <!-- Three Warring States spade coins (布幣/錢) -->
+    <g transform="translate(-52, -16)">
+      <path class="wash" d="M -6,-26 L 6,-26 L 8,-10 L 18,-6 L 16,28 L 4,28 L 2,12 L -2,12 L -4,28 L -16,28 L -18,-6 L -8,-10 Z"/>
+      <circle fill="#fbf7ef" stroke="#2c221e" stroke-width="1.4" cx="0" cy="-18" r="2.6"/>
+    </g>
+    <g transform="translate(0, -20)">
+      <path class="wash" d="M -6,-26 L 6,-26 L 8,-10 L 18,-6 L 16,28 L 4,28 L 2,12 L -2,12 L -4,28 L -16,28 L -18,-6 L -8,-10 Z"/>
+      <circle fill="#fbf7ef" stroke="#2c221e" stroke-width="1.4" cx="0" cy="-18" r="2.6"/>
+    </g>
+    <g transform="translate(52, -16)">
+      <path class="wash" d="M -6,-26 L 6,-26 L 8,-10 L 18,-6 L 16,28 L 4,28 L 2,12 L -2,12 L -4,28 L -16,28 L -18,-6 L -8,-10 Z"/>
+      <circle fill="#fbf7ef" stroke="#2c221e" stroke-width="1.4" cx="0" cy="-18" r="2.6"/>
+    </g>
+    <!-- Small hemp sandal below -->
+    <path class="ink" d="M -54,48 C -36,64 34,64 56,48 C 46,36 16,38 -12,40 C -34,42 -48,38 -54,48 Z"/>
+    <path class="ink-thin" d="M -32,44 C -22,26 8,24 22,42"/>
+    <text x="0" y="92" text-anchor="middle" class="label">銅錢與麻履</text>
+    <text x="0" y="109" text-anchor="middle" class="oc">dzan  ・  rij'</text>
+  </g>
+"""
+    return wrap_svg(600, 278, "新鄭西市陶肆與銅錢麻履", body)
+
+
+def make_ch10_suoyi_shiyi() -> str:
+    body = """
+  <text x="300" y="36" text-anchor="middle" class="title">因果與時移：所以・是以</text>
+  <!-- Left box: Cause / Reason (所以) -->
+  <g transform="translate(155, 146)">
+    <rect class="wash" x="-112" y="-62" width="224" height="118" rx="6"/>
+    <text x="0" y="-32" text-anchor="middle" class="label">所以（原由／憑藉）</text>
+    <text x="0" y="-12" text-anchor="middle" class="oc">sqhra'  lə'</text>
+    <line class="ink-thin" x1="-88" y1="2" x2="88" y2="2"/>
+    <text x="0" y="24" text-anchor="middle" class="label-sm">釋耒守株・信死度</text>
+    <text x="0" y="44" text-anchor="middle" class="label-sm">知民情・因時而變</text>
+  </g>
+  <!-- Center connecting arrow (時移勢異) -->
+  <g transform="translate(300, 146)">
+    <line class="accent-line" stroke-width="3" x1="-26" y1="-4" x2="20" y2="-4"/>
+    <polygon fill="#8c3a2b" points="18,-11 32,-4 18,3"/>
+    <text x="0" y="-22" text-anchor="middle" class="label-sm">時移</text>
+    <text x="0" y="24" text-anchor="middle" class="oc">də</text>
+  </g>
+  <!-- Right box: Consequence (是以) -->
+  <g transform="translate(445, 146)">
+    <rect class="wash" x="-112" y="-62" width="224" height="118" rx="6"/>
+    <text x="0" y="-32" text-anchor="middle" class="label">是以（因此／結果）</text>
+    <text x="0" y="-12" text-anchor="middle" class="oc">de'  lə'</text>
+    <line class="ink-thin" x1="-88" y1="2" x2="88" y2="2"/>
+    <text x="0" y="24" text-anchor="middle" class="label-sm">田荒見笑・不得履</text>
+    <text x="0" y="44" text-anchor="middle" class="label-sm">天下歸之・邦國安</text>
+  </g>
+  <!-- Bottom caption -->
+  <text x="300" y="242" text-anchor="middle" class="label-sm">先言「所以」明其本因，後承「是以」斷其所終</text>
+"""
+    return wrap_svg(600, 270, "所以與是以因果對照圖", body)
+
+
+def make_ch12_baigong_gugou() -> str:
+    body = """
+  <text x="300" y="36" text-anchor="middle" class="title">百工鼓橐與鑄金</text>
+  <!-- Left: Bellows (橐) & bronze furnace (爐火) -->
+  <g transform="translate(175, 150)">
+    <!-- Leather bellows (橐) -->
+    <path class="wash" d="M -112,26 C -112,-14 -72,-28 -44,-14 L -44,34 C -72,44 -112,40 -112,26 Z"/>
+    <path class="ink-thin" d="M -92,-10 L -92,34 M -72,-14 L -72,36"/>
+    <!-- Air pipe -->
+    <rect class="wash" x="-44" y="6" width="38" height="12"/>
+    <!-- Clay melting furnace -->
+    <path class="wash" d="M -6,58 L -6,-18 C 12,-28 66,-28 84,-18 L 84,58 Z"/>
+    <!-- Flames -->
+    <path class="accent" d="M 18,-22 C 14,-48 30,-56 38,-72 C 48,-54 64,-44 58,-22 C 48,-30 30,-30 18,-22 Z"/>
+    <text x="-4" y="92" text-anchor="middle" class="label">鼓橐鎔金</text>
+    <text x="-4" y="109" text-anchor="middle" class="oc">kā'  ・  thāk  ・  Grong  ・  krəm</text>
+  </g>
+  <!-- Right: Cast bronze bell (鐘) & hammer (錘) -->
+  <g transform="translate(442, 150)">
+    <!-- Hanging bronze bell (編鐘) -->
+    <line class="ink" x1="-68" y1="-58" x2="68" y2="-58"/>
+    <line class="ink" x1="-18" y1="-58" x2="-18" y2="-34"/>
+    <path class="wash" d="M -42,-34 L 6,-34 L 20,44 C 2,36 -38,36 -56,44 Z"/>
+    <circle fill="#2c221e" cx="-30" cy="-14" r="3"/>
+    <circle fill="#2c221e" cx="-18" cy="-14" r="3"/>
+    <circle fill="#2c221e" cx="-6" cy="-14" r="3"/>
+    <circle fill="#2c221e" cx="-30" cy="4" r="3"/>
+    <circle fill="#2c221e" cx="-18" cy="4" r="3"/>
+    <circle fill="#2c221e" cx="-6" cy="4" r="3"/>
+    <!-- Hammer -->
+    <line class="ink" stroke-width="3" x1="36" y1="50" x2="72" y2="-16"/>
+    <rect class="accent" x="56" y="-26" width="32" height="16" rx="2" transform="rotate(28 72 -18)"/>
+    <text x="10" y="92" text-anchor="middle" class="label">鑄鐘成音</text>
+    <text x="10" y="109" text-anchor="middle" class="oc">tus  ・  tong  ・  deng  ・  qrəm</text>
+  </g>
+"""
+    return wrap_svg(600, 278, "百工鼓橐鎔金與鑄鐘圖", body)
+
+
 def main():
     assets = {
         "cover.svg": make_cover(),
+        "cover_ch1-6.svg": make_cover_variant("卷一・試讀本", "第一至六課　虛詞築基・直讀雅言", "試讀", "一至六"),
+        "cover_ch1-12.svg": make_cover_variant("卷一・第一至十二課", "虛詞築基・諧聲入門・先秦寓言", "卷一", "十二課"),
         "cover_ch1-14.svg": make_cover_variant("卷一・新鄭篇", "第一至十四課　直讀雅言・無注自通"),
         "cover_ch8-14.svg": make_cover_variant("卷一・續篇", "第八至十四課　韓非寓言與詩經原典", "雅言", "卷一"),
         "ch01_seven_states_ding.svg": make_ch01(),
+        "ch02_tang_shi.svg": make_ch02_tang_shi(),
+        "ch03_family_dialogue.svg": make_ch03_family_dialogue(),
+        "ch04_taopen_kuzhi.svg": make_ch04_taopen_kuzhi(),
+        "ch05_city_wall_rope.svg": make_ch05_city_wall_rope(),
+        "ch06_hall_debate.svg": make_ch06_hall_debate(),
+        "ch07_xishi_taopen.svg": make_ch07_xishi_taopen(),
+        "ch10_suoyi_shiyi.svg": make_ch10_suoyi_shiyi(),
+        "ch12_baigong_gugou.svg": make_ch12_baigong_gugou(),
         "ch02_taopen_jiance.svg": make_ch02(),
         "ch03_lv_duchi.svg": make_ch03(),
         "ch04_lei_zhu_tu.svg": make_ch04(),

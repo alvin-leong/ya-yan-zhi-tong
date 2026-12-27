@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280" role="img" aria-label="外堂辨政：禮與法">
+  <title>外堂辨政：禮與法</title>
+  <style>
+  .bg { fill: #fbf7ef; stroke: #c9bca5; stroke-width: 2; }
+  .border-inner { fill: none; stroke: #8c7a62; stroke-width: 1; stroke-dasharray: 4,3; }
+  .ink { fill: none; stroke: #2c221e; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+  .ink-thin { fill: none; stroke: #2c221e; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
+  .wash { fill: #e9dfd0; stroke: #2c221e; stroke-width: 2; stroke-linejoin: round; }
+  .accent { fill: #8c3a2b; stroke: #2c221e; stroke-width: 1.6; stroke-linejoin: round; }
+  .accent-line { fill: none; stroke: #8c3a2b; stroke-width: 2.2; stroke-linecap: round; }
+  .title { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 19px; fill: #2c221e; font-weight: bold; }
+  .label { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 15px; fill: #2c221e; }
+  .label-sm { font-family: "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif; font-size: 13px; fill: #4d3d33; }
+  .oc { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 12px; fill: #7a2e1d; }
+  .oc-lg { font-family: "Charis SIL", "Noto Serif", Georgia, serif; font-size: 15px; fill: #7a2e1d; }
+</style>
+  <rect class="bg" x="3" y="3" width="594" height="274" rx="6"/>
+  <rect class="border-inner" x="11" y="11" width="578" height="258" rx="3"/>
+  
+  <text x="300" y="36" text-anchor="middle" class="title">外堂辨政：禮與法</text>
+  <!-- Left: Ritual tripod & bamboo slips (禮) -->
+  <g transform="translate(165, 148)">
+    <path class="wash" d="M -48,-24 L 48,-24 C 52,18 32,36 0,36 C -32,36 -52,18 -48,-24 Z"/>
+    <ellipse fill="#fbf7ef" stroke="#2c221e" stroke-width="2" cx="0" cy="-24" rx="48" ry="10"/>
+    <path class="ink" d="M -28,32 L -36,64 M 28,32 L 36,64 M 0,36 L 0,66"/>
+    <path class="ink-thin" d="M -40,-34 C -44,-54 -24,-54 -28,-34 M 40,-34 C 44,-54 24,-54 28,-34"/>
+    <text x="0" y="90" text-anchor="middle" class="label">禮（伯明）</text>
+    <text x="0" y="107" text-anchor="middle" class="oc">rīj'</text>
+  </g>
+  <!-- Center divider & tokens 夫 / 然 -->
+  <g transform="translate(300, 148)">
+    <line class="ink-thin" stroke-dasharray="4,4" x1="0" y1="-64" x2="0" y2="62"/>
+    <rect class="bg" x="-34" y="-36" width="68" height="28" rx="4"/>
+    <text x="0" y="-17" text-anchor="middle" class="label-sm">夫 ba</text>
+    <rect class="bg" x="-34" y="8" width="68" height="28" rx="4"/>
+    <text x="0" y="27" text-anchor="middle" class="label-sm">然 nan</text>
+  </g>
+  <!-- Right: Measuring square & tally slips (法) -->
+  <g transform="translate(435, 148)">
+    <path class="wash" d="M -52,-38 L 48,-38 L 48,-18 L -32,-18 L -32,56 L -52,56 Z"/>
+    <line class="ink-thin" x1="-12" y1="-38" x2="-12" y2="-28"/>
+    <line class="ink-thin" x1="8" y1="-38" x2="8" y2="-28"/>
+    <line class="ink-thin" x1="28" y1="-38" x2="28" y2="-28"/>
+    <rect class="wash" x="-4" y="0" width="54" height="54" rx="2"/>
+    <line class="accent-line" x1="6" y1="16" x2="40" y2="16"/>
+    <line class="accent-line" x1="6" y1="28" x2="40" y2="28"/>
+    <line class="accent-line" x1="6" y1="40" x2="40" y2="40"/>
+    <text x="0" y="90" text-anchor="middle" class="label">法（仲游）</text>
+    <text x="0" y="107" text-anchor="middle" class="oc">pkap</text>
+  </g>
+
+</svg>

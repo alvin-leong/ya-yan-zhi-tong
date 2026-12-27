@@ -228,7 +228,7 @@ def check_simplified(text: str, context: str, errors: list):
         errors.append(f"Simplified-only character(s) {''.join(bad)} in {context}")
 
 
-def compile_chapter(ch_num: int, seen_prior: set):
+def compile_chapter(ch_num: int, seen_prior: set, narrative_only: bool = False):
     src_path = SRC_DIR / f"ch{ch_num:02d}.md"
     raw = src_path.read_text(encoding="utf-8")
     errors = []
@@ -237,10 +237,15 @@ def compile_chapter(ch_num: int, seen_prior: set):
     # Split narrative vs appendix at first standalone '---'
     parts = re.split(r"\n---\s*\n", raw, maxsplit=1)
     if len(parts) != 2:
-        errors.append(f"Chapter {ch_num}: Missing '---' separator between narrative and 《音韻與形態》/《習題》.")
-        narrative_md, appendix_md = raw, ""
+        if narrative_only:
+            narrative_md, appendix_md = raw, ""
+        else:
+            errors.append(f"Chapter {ch_num}: Missing '---' separator between narrative and 《音韻與形態》/《習題》.")
+            narrative_md, appendix_md = raw, ""
     else:
         narrative_md, appendix_md = parts
+        if narrative_only:
+            appendix_md = ""
 
     # Extract chapter title (# 第一課　...)
     nar_lines = narrative_md.strip().splitlines()
@@ -256,7 +261,7 @@ def compile_chapter(ch_num: int, seen_prior: set):
 
     # Split paragraphs (preserve blank-line boundaries)
     raw_paras = re.split(r"\n\s*\n", "\n".join(body_lines).strip())
-    taper_tier = 1 if ch_num <= 6 else (2 if ch_num <= 12 else 3)
+    taper_tier = 1 if ch_num <= 12 else (2 if ch_num <= 26 else 3)
 
     compiled_md_paras = []
     compiled_xhtml_paras = []
@@ -268,13 +273,15 @@ def compile_chapter(ch_num: int, seen_prior: set):
     warn_gloss_count = 0
     new_char_seen_in_ch = {}
 
-    # Check simplified across whole file (ignoring image paths)
-    check_simplified(re.sub(r"!\[[^\]]*\]\([^)]+\)", "", raw), f"ch{ch_num:02d}.md", errors)
+    # Check simplified across validated portion (ignoring image paths)
+    simp_target = narrative_md if narrative_only else raw
+    check_simplified(re.sub(r"!\[[^\]]*\]\([^)]+\)", "", simp_target), f"ch{ch_num:02d}.md", errors)
 
     # Check all CJK characters across appendix exist in lexicon too
-    for ch in set(CJK_RE.findall(appendix_md)):
-        if ch not in LEX:
-            errors.append(f"ch{ch_num:02d} appendix char '{ch}' missing from master_lexicon.json")
+    if not narrative_only:
+        for ch in set(CJK_RE.findall(appendix_md)):
+            if ch not in LEX:
+                errors.append(f"ch{ch_num:02d} appendix char '{ch}' missing from master_lexicon.json")
 
     for para in raw_paras:
         p = para.strip()
@@ -375,10 +382,15 @@ def compile_chapter(ch_num: int, seen_prior: set):
                     is_new = ch not in seen_prior
                     occ = new_char_seen_in_ch.get(ch, 0) + 1
                     new_char_seen_in_ch[ch] = occ
-                    if force_ruby or (is_new and occ <= 2):
+                    is_non_default_poyin = (
+                        rec["is_poyin"]
+                        and explicit_oc is not None
+                        and explicit_oc != rec["default_oc"]
+                    )
+                    if force_ruby or (is_new and occ <= 2) or is_non_default_poyin:
                         emit_ruby = True
                 else:
-                    # Part III (Ch. 13+): Pure unadapted text; emit ruby ONLY when explicitly flagged
+                    # Part IV (Ch. 27+): Pure unadapted text; emit ruby ONLY when explicitly flagged
                     if force_ruby:
                         emit_ruby = True
 
@@ -401,28 +413,39 @@ def compile_chapter(ch_num: int, seen_prior: set):
             compiled_xhtml_paras.append(f'<p class="narrative">{xhtml_line}</p>')
 
     # Check Zero-English on appendix (allow OC tokens & BS starred forms)
-    check_zero_english_text(appendix_md, f"ch{ch_num:02d} appendix", allow_oc_tokens=True, errors=errors)
+    if not narrative_only:
+        check_zero_english_text(appendix_md, f"ch{ch_num:02d} appendix", allow_oc_tokens=True, errors=errors)
 
-    # Check required structural sections
-    for req in ["《音韻與形態》", "《習題》", "習題甲", "習題乙", "習題丙"]:
-        if req not in appendix_md:
-            errors.append(f"ch{ch_num:02d}: Missing required section '{req}'.")
+        # Check required structural sections
+        for req in ["《虛詞與句式》", "《習題》", "習題甲", "習題乙", "習題丙"]:
+            if req not in appendix_md:
+                errors.append(f"ch{ch_num:02d}: Missing required section '{req}'.")
+        if "《音韻與形態》" not in appendix_md and "《音韻要點》" not in appendix_md:
+            errors.append(f"ch{ch_num:02d}: Missing required section '《音韻與形態》' or '《音韻要點》'.")
 
-    # Check syllabus metrics
-    if not (680 <= nar_han_count <= 960):
-        errors.append(f"ch{ch_num:02d}: Narrative char count {nar_han_count} out of range [680, 960].")
-    if warn_gloss_count < 6:
-        errors.append(f"ch{ch_num:02d}: Only {warn_gloss_count} '⚠️' cues (need >= 6).")
-    if morph_count < 6:
-        errors.append(f"ch{ch_num:02d}: Only {morph_count} '[[...]]' inline morph/xiesheng tags (need >= 6).")
+    # Check syllabus metrics (30-chapter v2 pacing)
+    if ch_num <= 5:
+        lo_ch, hi_ch = 480, 780
+    elif ch_num <= 10:
+        lo_ch, hi_ch = 580, 920
+    else:
+        lo_ch, hi_ch = 650, 1020
+    if not (lo_ch <= nar_han_count <= hi_ch):
+        errors.append(f"ch{ch_num:02d}: Narrative char count {nar_han_count} out of range [{lo_ch}, {hi_ch}].")
+    min_warn = 3 if ch_num <= 6 else 5
+    if warn_gloss_count < min_warn:
+        errors.append(f"ch{ch_num:02d}: Only {warn_gloss_count} '⚠️' cues (need >= {min_warn}).")
+    min_morph = 0 if ch_num <= 3 else (4 if ch_num <= 10 else 6)
+    if morph_count < min_morph:
+        errors.append(f"ch{ch_num:02d}: Only {morph_count} '[[...]]' inline morph/xiesheng tags (need >= {min_morph}).")
 
     ruby_pct = (rubied_count / nar_han_count * 100.0) if nar_han_count else 0.0
     if taper_tier == 1 and rubied_count != nar_han_count:
         errors.append(f"ch{ch_num:02d}: Expected 100% ruby coverage in Part I, got {ruby_pct:.1f}%.")
     if taper_tier == 2 and not (12.0 <= ruby_pct <= 55.0):
-        warnings.append(f"ch{ch_num:02d}: Part II taper ruby coverage {ruby_pct:.1f}% outside 12%-55% band.")
+        errors.append(f"ch{ch_num:02d}: Tier 2 taper ruby coverage {ruby_pct:.1f}% outside 12%-55% band.")
     if taper_tier == 3 and not (5.0 <= ruby_pct <= 28.0):
-        warnings.append(f"ch{ch_num:02d}: Part III taper ruby coverage {ruby_pct:.1f}% outside 5%-28% band.")
+        errors.append(f"ch{ch_num:02d}: Tier 3 taper ruby coverage {ruby_pct:.1f}% outside 5%-28% band.")
 
     rep_factor = (nar_han_count / len(nar_unique)) if nar_unique else 0.0
     new_pct = (len(nar_new_chars) / len(nar_unique) * 100.0) if nar_unique else 0.0
@@ -448,9 +471,10 @@ def compile_chapter(ch_num: int, seen_prior: set):
         "errors": errors,
         "warnings": warnings,
     }
-    (OUT_DIR / f"ch{ch_num:02d}.json").write_text(
-        json.dumps(compiled, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
+    if not narrative_only:
+        (OUT_DIR / f"ch{ch_num:02d}.json").write_text(
+            json.dumps(compiled, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
     return compiled, nar_unique
 
 
@@ -468,6 +492,7 @@ def main():
     parser.add_argument("target", nargs="?", help="Chapter file path (e.g. chapters/src/ch01.md)")
     parser.add_argument("--all", action="store_true", help="Validate and compile all chapters sequentially")
     parser.add_argument("--max-ch", type=int, default=None, help="Maximum chapter number with --all")
+    parser.add_argument("--narrative-only", action="store_true", help="Validate narrative DSL only without appendix checks or writing compiled JSON")
     args = parser.parse_args()
 
     if args.all or args.target == "--all":
@@ -499,7 +524,7 @@ def main():
             print(f"CH {n:02d}: MISSING {sp}")
             total_errors += 1
             continue
-        res, uniq = compile_chapter(n, seen_prior)
+        res, uniq = compile_chapter(n, seen_prior, narrative_only=args.narrative_only)
         seen_prior.update(uniq)
         status = "PASS" if not res["errors"] else "FAIL"
         print(
