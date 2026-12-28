@@ -1,4 +1,4 @@
-# Neon vs. DeepSeek Empirical Comparison Notes (Waves 1–2)
+# Neon vs. DeepSeek vs. Helium Empirical Comparison Notes
 
 Archived from the Wave 2 worker terminal (`structworker_63e20dee-3a4d-4c48-a6bc-8a2fd47ef3d1`) and consolidated with Wave 1 (`reviews/v2_wave1_review_ch01_06.md`) and Wave 2 (`reviews/v2_wave2_review_ch07_12.md`) audit outcomes.
 
@@ -66,3 +66,64 @@ These findings directly motivated the 5-stage hybrid workflow in [WAVE_WORKFLOW.
 3. **Cross-model review backed by deterministic semantic/structural lint** — `audit_grammar.py --polyphones --semantic` catches unregexed formulas, `弗` explicit-object violations, quote imbalances, `{oc}` brace leaks, late glosses, 甲/乙類 mismatches, unattested `諧聲族` chars, SVG errors, and cryptic exercise prompts before model review.
 4. **Evidence-based verification protocol** — every Checker OC objection must cite `query_lexicon.py` or `raw_baxtersagart.tsv`; Neon arbitrates Stage 4b and locks one unambiguous fix list; Tier 2 (Ch. 13–26) checks tapered ruby (`12%–55%`, auto-ruby on non-default `poyin`, `{^}`/`{oc}!` on teaching defaults & rhymes); Tier 3 (Ch. 27–30 unadapted *Han Feizi*) budgets two review rounds.
 5. **Do not revert to a single-model pipeline** — the complementary two-model workflow beats either model alone on every measured dimension.
+
+---
+
+## 4. Pan-Sinosphere Exercise Redesign Trial (Ch. 7–11): DeepSeek Flash Evaluation
+
+### Context & Automated Surface
+- Neon rewrote Ch. 1–6 `## 《習題》` (`302393c`) to the pan-Sinosphere Ørberg/SLA format (Kanbun-neutral rubrics, fresh `### 餘話` colloquia, multi-`pòyīn` `擇音`, phonological `辨異`, `辨是非`, `辨義`, spaced `溫故`, and syllabus-gated 雅言問答).
+- DeepSeek (`deepseek/deepseek-flash`, `ctx_41321042c501`) trialed `## 《習題》` for Ch. 7–11 (`chapters/src/ch07.md`–`ch11.md`).
+- **Automated surface (all green):** `validate_chapter.py` 30/30 PASS, `audit_grammar.py` 0 errors / 0 warnings, `build_book.py` exit 0, `verify_outputs.py` 6/6 PASS, pre-`《習題》` text byte-identical, 0 banned Mandarin/exam strings, 0 `{oc}` brace leaks, and 0 premature `←` in Ch. 7–10.
+
+### Concrete Defects Behind the Green Gates
+
+1. **Unsolvable phonology drill**
+   - `Ch. 8 辨韻 2.1.3`: `〔他 hlāj・山 sngrar・歎 hnār・賣 mrājs〕` asks for 1 odd-one-out between 歌部 (`-āj`) and 元部 (`-ar/-ār`), but contains **2 歌部** (`他`, `賣`) and **2 元部** (`山`, `歎`) — no single answer exists.
+
+2. **Classical Chinese grammar, logic & continuity breakdowns in `### 餘話` & drills**
+   - `Ch. 8 餘話`: `汝寧信己頭之度，無自欺也！` omits a rhetorical question particle (`乎`/`哉`), inverting Old Servant's criticism into *"you should rather trust your own head's measure."*
+   - `Ch. 9 餘話`: Intransitive `復` used transitively (`四人乃復家`, should be `反家` / `復於家`), plus a self-contradictory moral — Old Servant warns `不可泥也`, the fisherman ignores him with `昨歲此池多魚，今日復試之` yet catches fish, the pole-sitter vanishes after line 2, and Zhongyou ends with `此與守株者何異？`, rhetorically equating the diligent fisherman with the stump-watcher.
+   - `Ch. 7 餘話` & `擇音 1.4`: Merchant addresses young girl 季女 as `君` (`君既買布`) when 伯明 bought the cloth; awkward military/formal `行列甚整` for a family of four walking to market.
+   - `Ch. 11 擇音 1.2`: Modern/medieval disyllable `應當` instead of Classical `應` / `當`.
+   - `Ch. 9 習題甲 3.2.3`: `老僕守株` (out-of-character; Old Servant never guarded a stump).
+
+3. **Ungated premature syntax & vocabulary** (since `audit_grammar.py` only scans narrative)
+   - `Ch. 11 餘話` & `習題丙 Q5`: Premature **Ch. 17** `以…為…` (`以實器為重`, `以何事為重`) and **Ch. 22** `諾`.
+   - `Ch. 10 習題丙 Q1`: Off-syllabus `以是觀之` / `何者為重`.
+
+4. **Broken Markdown / EPUB XHTML rendering across all 5 chapters (11+ lines)**
+   - Wrapped whole `辨是非` and `溫故` sentences in outer backticks while also backticking inner OC readings (e.g. `` `「野兔不復見也」之「見」＝看見，讀 `kēns`。` ``).
+   - Compiled EPUB XHTML (`yayan_zitong_vol1_ch1-30_preview.epub`) splits `<code>` tags mid-sentence (`<code>...讀 </code>kēns<code>。</code>`) and renders normal prose items as monospace code blocks.
+
+5. **Pedagogical / SLA complexity weaknesses**
+   - **Redundant `辨是非` + `辨義`**: Across Ch. 8–11, tested the same 3–4 lexical false friends back-to-back (`反`, `釋`, `泥`, `是以`, `徒`, `替`, `或`, `陷`, `有司`) instead of using `辨是非` for text/argument comprehension and `辨義` for lexical traps.
+   - **Copy-pasted `溫故`**: Reused Neon's exact Ch. 5/6 sentences verbatim across multiple chapters (`明王好好政，民惡惡法` in Ch. 7 & 8; `夫一夫無分` in Ch. 8 & 11; `既買陶盆，遂東行` in Ch. 7 & 9).
+   - **Ambiguous transformation prompts**: `Ch. 8 習題甲 3.4–3.5` listed 4 example patterns (`V之以N`, `何以`, `何為`, `何不`) then bare sentences (`汝先作冠 → ＿＿＿＿`) matching both `何為` and `何不`; `Ch. 7` & `Ch. 9 溫故` omitted target pattern labels entirely.
+   - **Mechanical busywork & Kanbun friction**: `Ch. 11 配聲 2.1` merely had learners write `工` 3× and `各` 4× in sequence; `Ch. 11 配聲 2.2.5` (`流音聲母（本讀）`) weakly separated `落 rāk` from `路 rāks`; `Ch. 10 辨是非 1.2` marked `「是以」＝用此` as `×`, clashing with literal Kanbun reading (`ここをもって`).
+
+### Pattern & Next Benchmark
+This reinforces the Waves 1–2 finding: DeepSeek passes mechanical gates cleanly while introducing subtle semantic, logical, phonology, and rendering errors once tasks require higher Classical complexity and non-redundant SLA design.
+
+**Next benchmark:** Let **Gemini Helium** revise Ch. 7–11 `## 《習題》` directly to evaluate whether Helium maintains Classical prose coherence, accurate phonology drills, clean EPUB formatting, and genuine SLA complexity progression.
+
+---
+
+## 5. Gemini Helium Revision Benchmark (Ch. 7–11): DeepSeek vs. Helium
+
+### Scope & Outcome
+- **Model tested:** `Gemini Helium (High)` revising DeepSeek's Ch. 7–11 `## 《習題》` sections (`chapters/src/ch07.md`–`ch11.md`) while keeping pre-`《習題》` text byte-identical.
+- **Automated surface (all green):** `validate_chapter.py` 30/30 PASS, `audit_grammar.py --max-ch 30 --polyphones --semantic` 0 errors / 0 warnings, `build_book.py --max-ch 30` exit 0, `verify_outputs.py --max-ch 30` 6/6 PASS, 0 future-particle violations in `## 《習題》`, 0 invalid OC readings, 0 missing lexicon chars, and 0 banned Mandarin/cryptic strings.
+
+### Key Improvements Over DeepSeek Flash
+1. **Proactive gating discipline:** Beyond fixing DeepSeek's Ch. 11 premature `以…為…` (Ch. 17) and `諾` (Ch. 22), Helium independently caught and removed Ch. 7 premature `獨`/`復`/`未` and cryptic `何在`, Ch. 8 premature `所` in rubrics, Ch. 10 `為「之所以…」` regex collision with Ch. 24 `為…所`, and Ch. 11 `-ks` English-check collision.
+2. **Coherent Classical prose & argumentation:** Rewrote Ch. 7 `餘話` (natural speaker/addressee, no longer calling 季女 `君`), Ch. 8 `餘話` (`汝寧信己頭之死度，而不問母乎！無自欺也！`), Ch. 9 `餘話` (coherent two-fisherman arc with grammatical `反家`), and Ch. 11 `餘話`/`擇音` (`然！吾當務實器，不敢復空譽也` + authentic Classical `應` vs `當`).
+3. **Zero phonology or EPUB defects:** All 16 `辨異`/`辨韻` quartets (plus 2 Ch. 8 rhyme-choice pools) verified strictly 3-vs-1 against `master_lexicon.json`; zero outer/nested backticks and zero broken `<code>` splits in `yayan_zitong_vol1_ch1-30_preview.epub` (`OEBPS/ch07.xhtml`–`ch11.xhtml`).
+4. **Genuine SLA quality:** De-duplicated `辨是非` (narrative/argument comprehension) vs `辨義` (lexical traps), wrote fresh non-cloned `溫故` sentences across Ch. 7–11, disambiguated every transformation prompt with single-target labels, upgraded Ch. 11 `配聲` to mixed-order cross-family classification (`路・江・客・鴻・落・攻・格`) and cleanly disambiguated `辨特徵` (`清不送氣`, `無 -s 尾（-k 塞音尾）`, `帶 -s 後綴`), and replaced Kanbun-hostile `「是以」＝用此` with a clean `所以` false-friend trap.
+
+### Minor Non-Blocking Polish Notes (2)
+1. `Ch. 9 餘話`: `荷魚而歸` uses `荷` ("shoulder-carry") slightly playfully for fish.
+2. `Ch. 11 配聲`: `鴻 gōng ← ＿＿` can validly accept either `工 kōng` or `江 krōng` per the chapter's own table note (`從江得聲，江從工得聲`).
+
+### Conclusion & Workflow Decision
+Helium demonstrates strong Classical coherence, phonology rigor, and SLA progression — suitable for directly authoring Ch. 12–30 `## 《習題》` in waves (Ch. 12–16, 17–21, 22–26, 27–30) with Neon spot-checking each wave.
